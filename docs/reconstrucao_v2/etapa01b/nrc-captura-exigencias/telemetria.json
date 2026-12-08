@@ -1,0 +1,1447 @@
+[
+  {
+    "date": "2013-01-01",
+    "day": 0,
+    "pen": 1,
+    "animals": 82,
+    "attempts": [
+      {
+        "instance": {
+          "scipy": "1.18.1",
+          "method": "SLSQP",
+          "solver_options_passed": {},
+          "slsqp_defaults": {
+            "ftol": 1e-06,
+            "maxiter": 100,
+            "eps": 1.4901161193847656e-08
+          },
+          "standard": "NRC",
+          "category": "GROWING",
+          "body_weight_kg": 350.37368617371885,
+          "enteric_methane_g": null,
+          "urine_nitrogen_kg": null,
+          "requirements": {
+            "maintenance_energy": 6.84740650244517,
+            "growth_energy": 0.0,
+            "pregnancy_energy": 0.1073466288399588,
+            "lactation_energy": 0.0,
+            "metabolizable_protein": 283.15052240667666,
+            "calcium": 5.811162351597008,
+            "phosphorus": 6.722422322823184,
+            "process_based_phosphorus": 0.0,
+            "dry_matter": 7.407965908894033,
+            "activity_energy": 0.0,
+            "essential_amino_acids": {
+              "histidine": 0.0,
+              "isoleucine": 0.0,
+              "leucine": 0.0,
+              "lysine": 0.0,
+              "methionine": 0.0,
+              "phenylalanine": 0.0,
+              "threonine": 0.0,
+              "thryptophan": 0.0,
+              "valine": 0.0
+            }
+          },
+          "initial_dmi_kg": 7.407965908894033,
+          "initial_protein_g": 283.15052240667666,
+          "dmi_constraint_fraction": 0.3,
+          "feeds": [
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 44,
+                "Fd_Category": "ENERGY_SOURCE",
+                "feed_type": "CONC",
+                "DM": 88.1,
+                "ash": 1.5,
+                "CP": 9.4,
+                "N_A": 23.9,
+                "N_B": 72.5,
+                "N_C": 3.6,
+                "Kd": 4.9,
+                "dRUP": 90,
+                "ADICP": 0.3,
+                "NDICP": 0.7,
+                "ADF": 3.4,
+                "NDF": 9.5,
+                "lignin": 0.9,
+                "starch": 70.367,
+                "EE": 4.2,
+                "calcium": 0.04,
+                "phosphorus": 0.3,
+                "magnesium": 0.12,
+                "potassium": 0.42,
+                "sodium": 0.02,
+                "chlorine": 0.08,
+                "sulfur": 0.1,
+                "is_fat": false,
+                "is_wetforage": false,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 88.69,
+                "DE": 3.85,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.005,
+                "purchase_cost": 0.5,
+                "buffer": 0.15,
+                "non_fiber_carb": 76.1,
+                "PAF": 1.0
+              }
+            },
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 50,
+                "Fd_Category": "GRAIN_CROP_FORAGE",
+                "feed_type": "FORAGE",
+                "DM": 23.5,
+                "ash": 4.8,
+                "CP": 9.7,
+                "N_A": 57.8,
+                "N_B": 23.7,
+                "N_C": 18.5,
+                "Kd": 4.0,
+                "dRUP": 70,
+                "ADICP": 0.9,
+                "NDICP": 1.4,
+                "ADF": 34.1,
+                "NDF": 54.1,
+                "lignin": 3.5,
+                "starch": 30.176,
+                "EE": 2.5,
+                "calcium": 0.29,
+                "phosphorus": 0.24,
+                "magnesium": 0.19,
+                "potassium": 1.3,
+                "sodium": 0.01,
+                "chlorine": 0.3,
+                "sulfur": 0.14,
+                "is_fat": false,
+                "is_wetforage": true,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 65.6,
+                "DE": 2.87,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.0001,
+                "purchase_cost": 0.01,
+                "buffer": 0.15,
+                "non_fiber_carb": 30.3,
+                "PAF": 1.0
+              }
+            },
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 95,
+                "Fd_Category": "GRASS_LEGUME_FORAGE",
+                "feed_type": "FORAGE",
+                "DM": 84.7,
+                "ash": 7.9,
+                "CP": 13.3,
+                "N_A": 31.0,
+                "N_B": 52.1,
+                "N_C": 16.9,
+                "Kd": 7.25,
+                "dRUP": 60,
+                "ADICP": 1.3,
+                "NDICP": 4.4,
+                "ADF": 42.1,
+                "NDF": 62.5,
+                "lignin": 5.5,
+                "starch": 2.535,
+                "EE": 2.3,
+                "calcium": 0.73,
+                "phosphorus": 0.27,
+                "magnesium": 0.21,
+                "potassium": 2.09,
+                "sodium": 0.1,
+                "chlorine": 0.71,
+                "sulfur": 0.29,
+                "is_fat": false,
+                "is_wetforage": false,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 57.05,
+                "DE": 2.55,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.0001,
+                "purchase_cost": 0.01,
+                "buffer": 0.15,
+                "non_fiber_carb": 18.4,
+                "PAF": 1.0
+              }
+            },
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 104,
+                "Fd_Category": "GRASS_LEGUME_FORAGE",
+                "feed_type": "FORAGE",
+                "DM": 43.3,
+                "ash": 10.8,
+                "CP": 19.0,
+                "N_A": 58.1,
+                "N_B": 34.2,
+                "N_C": 7.7,
+                "Kd": 10.4,
+                "dRUP": 65,
+                "ADICP": 1.7,
+                "NDICP": 2.7,
+                "ADF": 35.4,
+                "NDF": 47.0,
+                "lignin": 7.3,
+                "starch": 2.097,
+                "EE": 2.1,
+                "calcium": 1.14,
+                "phosphorus": 0.34,
+                "magnesium": 0.28,
+                "potassium": 2.88,
+                "sodium": 0.01,
+                "chlorine": 0.6,
+                "sulfur": 0.25,
+                "is_fat": false,
+                "is_wetforage": true,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 55.28,
+                "DE": 2.55,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.0001,
+                "purchase_cost": 0.01,
+                "buffer": 0.15,
+                "non_fiber_carb": 23.8,
+                "PAF": 1.0
+              }
+            },
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 110,
+                "Fd_Category": "GRASS_LEGUME_FORAGE",
+                "feed_type": "FORAGE",
+                "DM": 42.9,
+                "ash": 10.8,
+                "CP": 21.9,
+                "N_A": 57.3,
+                "N_B": 35.3,
+                "N_C": 7.4,
+                "Kd": 12.2,
+                "dRUP": 65,
+                "ADICP": 1.8,
+                "NDICP": 3.1,
+                "ADF": 35.2,
+                "NDF": 43.2,
+                "lignin": 7.3,
+                "starch": 1.973,
+                "EE": 2.2,
+                "calcium": 1.36,
+                "phosphorus": 0.35,
+                "magnesium": 0.28,
+                "potassium": 3.0,
+                "sodium": 0.02,
+                "chlorine": 0.61,
+                "sulfur": 0.28,
+                "is_fat": false,
+                "is_wetforage": true,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 56.75,
+                "DE": 2.65,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.0001,
+                "purchase_cost": 0.01,
+                "buffer": 0.15,
+                "non_fiber_carb": 25.0,
+                "PAF": 1.0
+              }
+            }
+          ],
+          "quantity_units": "kg MS/animal/dia",
+          "price_units": "UM/kg MS",
+          "constraints": [
+            {
+              "name": "NE_maintenance_and_activity_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "NE_growth_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "calcium_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "phosphorus_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "protein_constraint_lower",
+              "type": "ineq"
+            },
+            {
+              "name": "protein_constraint_upper",
+              "type": "ineq"
+            },
+            {
+              "name": "NDF_constraint_lower",
+              "type": "ineq"
+            },
+            {
+              "name": "NDF_constraint_upper",
+              "type": "ineq"
+            },
+            {
+              "name": "forage_NDF_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "fat_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "DMI_constraint_upper",
+              "type": "ineq"
+            },
+            {
+              "name": "DMI_constraint_lower",
+              "type": "ineq"
+            }
+          ],
+          "x0": [
+            1.0,
+            2.4373090607513834,
+            5.512650768804697,
+            3.835860132471499,
+            9.218681499315618
+          ],
+          "bounds": [
+            [
+              0,
+              100
+            ],
+            [
+              0,
+              100
+            ],
+            [
+              0,
+              100
+            ],
+            [
+              0,
+              100
+            ],
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        "result": {
+          "x": [
+            4.440892098500626e-16,
+            0.09416762251533803,
+            0.22129186887414473,
+            0.15337282728142737,
+            4.716743817554915
+          ],
+          "fun": 0.051855761362258466,
+          "jac": [
+            0.5,
+            0.01000000024214387,
+            0.01000000024214387,
+            0.01000000024214387,
+            0.01000000024214387
+          ],
+          "nit": 4,
+          "nfev": 24,
+          "njev": 4,
+          "status": 0,
+          "message": "Optimization terminated successfully",
+          "success": true,
+          "multipliers": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.010000000242143729
+          ]
+        },
+        "elapsed_seconds": 0.06633040000451729,
+        "raw_evaluation": {
+          "objective": 0.051855761362258466,
+          "independent_cost": 0.051855761362258466,
+          "constraints": {
+            "NE_maintenance_and_activity_constraint": 0.19982624120034842,
+            "NE_growth_constraint": 4.049259780467301,
+            "calcium_constraint": 14.52424251775225,
+            "phosphorus_constraint": 4.703856918262294,
+            "protein_constraint_lower": 105.39008159174489,
+            "protein_constraint_upper": 36.18517961159347,
+            "NDF_constraint_lower": 19.333948618993247,
+            "NDF_constraint_upper": 0.6660513810067528,
+            "forage_NDF_constraint": 29.333948618993247,
+            "fat_constraint": 4.793242372690457,
+            "DMI_constraint_upper": 4.444779545336417,
+            "DMI_constraint_lower": 2.6645352591003757e-15
+          },
+          "lower_slacks": [
+            4.440892098500626e-16,
+            0.09416762251533803,
+            0.22129186887414473,
+            0.15337282728142737,
+            4.716743817554915
+          ],
+          "upper_slacks": [
+            100.0,
+            99.90583237748466,
+            99.77870813112585,
+            99.84662717271857,
+            95.28325618244509
+          ],
+          "strictly_feasible": true
+        },
+        "rounded_evaluation": {
+          "objective": 0.05185577,
+          "independent_cost": 0.05185577,
+          "constraints": {
+            "NE_maintenance_and_activity_constraint": 0.19982746479291347,
+            "NE_growth_constraint": 4.049260499423514,
+            "calcium_constraint": 14.524244468402994,
+            "phosphorus_constraint": 4.703858509176816,
+            "protein_constraint_lower": 105.39014982477215,
+            "protein_constraint_upper": 36.185111378566205,
+            "NDF_constraint_lower": 19.33394983817616,
+            "NDF_constraint_upper": 0.6660501618238399,
+            "forage_NDF_constraint": 29.333949838176167,
+            "fat_constraint": 4.793242352779643,
+            "DMI_constraint_upper": 4.4447786815622425,
+            "DMI_constraint_lower": 8.637741775174845e-07
+          },
+          "lower_slacks": [
+            0.0,
+            0.094168,
+            0.221292,
+            0.153373,
+            4.716744
+          ],
+          "upper_slacks": [
+            100.0,
+            99.905832,
+            99.778708,
+            99.846627,
+            95.283256
+          ],
+          "strictly_feasible": true
+        }
+      }
+    ],
+    "previous_ration": {},
+    "user_defined": false,
+    "applied_ration": {
+      "44": 0.0,
+      "50": 0.094168,
+      "95": 0.221292,
+      "104": 0.153373,
+      "110": 4.716744
+    },
+    "applied_evaluation": {
+      "total_energy": null,
+      "maintenance_energy": 0.19982746479290547,
+      "lactation_energy": null,
+      "growth_energy": 4.0492604994235135,
+      "metabolizable_protein": 0.0,
+      "calcium": 14.524244468403037,
+      "phosphorus": 4.7038585091768,
+      "dry_matter": 0.0,
+      "ndf_percent": 0.0,
+      "forage_ndf_percent": 29.333949838176153,
+      "fat_percent": 4.793242352779645
+    },
+    "approved": false,
+    "selection": "solver"
+  },
+  {
+    "date": "2013-01-01",
+    "day": 0,
+    "pen": 2,
+    "animals": 20,
+    "attempts": [
+      {
+        "instance": {
+          "scipy": "1.18.1",
+          "method": "SLSQP",
+          "solver_options_passed": {},
+          "slsqp_defaults": {
+            "ftol": 1e-06,
+            "maxiter": 100,
+            "eps": 1.4901161193847656e-08
+          },
+          "standard": "NRC",
+          "category": "CLOSE_UP",
+          "body_weight_kg": 690.4604302263267,
+          "enteric_methane_g": null,
+          "urine_nitrogen_kg": null,
+          "requirements": {
+            "maintenance_energy": 10.212389764610275,
+            "growth_energy": 0.35020970936627666,
+            "pregnancy_energy": 3.59914784148907,
+            "lactation_energy": 0.0,
+            "metabolizable_protein": 789.8937895687692,
+            "calcium": 19.590871448594136,
+            "phosphorus": 16.269837685849257,
+            "process_based_phosphorus": 0.0,
+            "dry_matter": 12.421390863242449,
+            "activity_energy": 0.01455843072471567,
+            "essential_amino_acids": {
+              "histidine": 0.0,
+              "isoleucine": 0.0,
+              "leucine": 0.0,
+              "lysine": 0.0,
+              "methionine": 0.0,
+              "phenylalanine": 0.0,
+              "threonine": 0.0,
+              "thryptophan": 0.0,
+              "valine": 0.0
+            }
+          },
+          "initial_dmi_kg": 12.421390863242449,
+          "initial_protein_g": 789.8937895687692,
+          "dmi_constraint_fraction": 0.3,
+          "feeds": [
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 44,
+                "Fd_Category": "ENERGY_SOURCE",
+                "feed_type": "CONC",
+                "DM": 88.1,
+                "ash": 1.5,
+                "CP": 9.4,
+                "N_A": 23.9,
+                "N_B": 72.5,
+                "N_C": 3.6,
+                "Kd": 4.9,
+                "dRUP": 90,
+                "ADICP": 0.3,
+                "NDICP": 0.7,
+                "ADF": 3.4,
+                "NDF": 9.5,
+                "lignin": 0.9,
+                "starch": 70.367,
+                "EE": 4.2,
+                "calcium": 0.04,
+                "phosphorus": 0.3,
+                "magnesium": 0.12,
+                "potassium": 0.42,
+                "sodium": 0.02,
+                "chlorine": 0.08,
+                "sulfur": 0.1,
+                "is_fat": false,
+                "is_wetforage": false,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 88.69,
+                "DE": 3.85,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.005,
+                "purchase_cost": 0.5,
+                "buffer": 0.15,
+                "non_fiber_carb": 76.1,
+                "PAF": 1.0
+              }
+            },
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 50,
+                "Fd_Category": "GRAIN_CROP_FORAGE",
+                "feed_type": "FORAGE",
+                "DM": 23.5,
+                "ash": 4.8,
+                "CP": 9.7,
+                "N_A": 57.8,
+                "N_B": 23.7,
+                "N_C": 18.5,
+                "Kd": 4.0,
+                "dRUP": 70,
+                "ADICP": 0.9,
+                "NDICP": 1.4,
+                "ADF": 34.1,
+                "NDF": 54.1,
+                "lignin": 3.5,
+                "starch": 30.176,
+                "EE": 2.5,
+                "calcium": 0.29,
+                "phosphorus": 0.24,
+                "magnesium": 0.19,
+                "potassium": 1.3,
+                "sodium": 0.01,
+                "chlorine": 0.3,
+                "sulfur": 0.14,
+                "is_fat": false,
+                "is_wetforage": true,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 65.6,
+                "DE": 2.87,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.0001,
+                "purchase_cost": 0.01,
+                "buffer": 0.15,
+                "non_fiber_carb": 30.3,
+                "PAF": 1.0
+              }
+            },
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 95,
+                "Fd_Category": "GRASS_LEGUME_FORAGE",
+                "feed_type": "FORAGE",
+                "DM": 84.7,
+                "ash": 7.9,
+                "CP": 13.3,
+                "N_A": 31.0,
+                "N_B": 52.1,
+                "N_C": 16.9,
+                "Kd": 7.25,
+                "dRUP": 60,
+                "ADICP": 1.3,
+                "NDICP": 4.4,
+                "ADF": 42.1,
+                "NDF": 62.5,
+                "lignin": 5.5,
+                "starch": 2.535,
+                "EE": 2.3,
+                "calcium": 0.73,
+                "phosphorus": 0.27,
+                "magnesium": 0.21,
+                "potassium": 2.09,
+                "sodium": 0.1,
+                "chlorine": 0.71,
+                "sulfur": 0.29,
+                "is_fat": false,
+                "is_wetforage": false,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 57.05,
+                "DE": 2.55,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.0001,
+                "purchase_cost": 0.01,
+                "buffer": 0.15,
+                "non_fiber_carb": 18.4,
+                "PAF": 1.0
+              }
+            },
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 104,
+                "Fd_Category": "GRASS_LEGUME_FORAGE",
+                "feed_type": "FORAGE",
+                "DM": 43.3,
+                "ash": 10.8,
+                "CP": 19.0,
+                "N_A": 58.1,
+                "N_B": 34.2,
+                "N_C": 7.7,
+                "Kd": 10.4,
+                "dRUP": 65,
+                "ADICP": 1.7,
+                "NDICP": 2.7,
+                "ADF": 35.4,
+                "NDF": 47.0,
+                "lignin": 7.3,
+                "starch": 2.097,
+                "EE": 2.1,
+                "calcium": 1.14,
+                "phosphorus": 0.34,
+                "magnesium": 0.28,
+                "potassium": 2.88,
+                "sodium": 0.01,
+                "chlorine": 0.6,
+                "sulfur": 0.25,
+                "is_fat": false,
+                "is_wetforage": true,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 55.28,
+                "DE": 2.55,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.0001,
+                "purchase_cost": 0.01,
+                "buffer": 0.15,
+                "non_fiber_carb": 23.8,
+                "PAF": 1.0
+              }
+            },
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 110,
+                "Fd_Category": "GRASS_LEGUME_FORAGE",
+                "feed_type": "FORAGE",
+                "DM": 42.9,
+                "ash": 10.8,
+                "CP": 21.9,
+                "N_A": 57.3,
+                "N_B": 35.3,
+                "N_C": 7.4,
+                "Kd": 12.2,
+                "dRUP": 65,
+                "ADICP": 1.8,
+                "NDICP": 3.1,
+                "ADF": 35.2,
+                "NDF": 43.2,
+                "lignin": 7.3,
+                "starch": 1.973,
+                "EE": 2.2,
+                "calcium": 1.36,
+                "phosphorus": 0.35,
+                "magnesium": 0.28,
+                "potassium": 3.0,
+                "sodium": 0.02,
+                "chlorine": 0.61,
+                "sulfur": 0.28,
+                "is_fat": false,
+                "is_wetforage": true,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 56.75,
+                "DE": 2.65,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.0001,
+                "purchase_cost": 0.01,
+                "buffer": 0.15,
+                "non_fiber_carb": 25.0,
+                "PAF": 1.0
+              }
+            }
+          ],
+          "quantity_units": "kg MS/animal/dia",
+          "price_units": "UM/kg MS",
+          "constraints": [
+            {
+              "name": "NE_maintenance_and_activity_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "NE_growth_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "calcium_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "phosphorus_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "protein_constraint_lower",
+              "type": "ineq"
+            },
+            {
+              "name": "protein_constraint_upper",
+              "type": "ineq"
+            },
+            {
+              "name": "NDF_constraint_lower",
+              "type": "ineq"
+            },
+            {
+              "name": "NDF_constraint_upper",
+              "type": "ineq"
+            },
+            {
+              "name": "forage_NDF_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "fat_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "DMI_constraint_upper",
+              "type": "ineq"
+            },
+            {
+              "name": "DMI_constraint_lower",
+              "type": "ineq"
+            }
+          ],
+          "x0": [
+            1.0,
+            5.08240891592894,
+            8.79326255146476,
+            8.640269344285882,
+            2.7624740282204097
+          ],
+          "bounds": [
+            [
+              0,
+              100
+            ],
+            [
+              0,
+              100
+            ],
+            [
+              0,
+              100
+            ],
+            [
+              0,
+              100
+            ],
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        "result": {
+          "x": [
+            1.3049973414102039e-14,
+            1.7238161909304832,
+            3.652633751016765e-14,
+            2.0547804102303975e-13,
+            8.71485039544645
+          ],
+          "fun": 0.10438666586377827,
+          "jac": [
+            0.5000000000000001,
+            0.009999999776482582,
+            0.009999999776482582,
+            0.009999999776482582,
+            0.009999999776482582
+          ],
+          "nit": 25,
+          "nfev": 150,
+          "njev": 25,
+          "status": 0,
+          "message": "Optimization terminated successfully",
+          "success": true,
+          "multipliers": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.00012880035423706678,
+            0.0,
+            0.0,
+            0.0006232970241626924,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "elapsed_seconds": 0.3315288000158034,
+        "raw_evaluation": {
+          "objective": 0.10438666586377827,
+          "independent_cost": 0.10438666586377827,
+          "constraints": {
+            "NE_maintenance_and_activity_constraint": 4.3350689562585565,
+            "NE_growth_constraint": 8.139718596512678,
+            "calcium_constraint": 17.465438250937687,
+            "phosphorus_constraint": 5.899208869220548,
+            "protein_constraint_lower": 0.0023699233147453924,
+            "protein_constraint_upper": 394.9445248610699,
+            "NDF_constraint_lower": 19.99999967674649,
+            "NDF_constraint_upper": 3.2325350929340857e-07,
+            "forage_NDF_constraint": 29.999999676746484,
+            "fat_constraint": 4.7504587244932175,
+            "DMI_constraint_upper": 5.709141535837997,
+            "DMI_constraint_lower": 1.7436929821074738
+          },
+          "lower_slacks": [
+            1.3049973414102039e-14,
+            1.7238161909304832,
+            3.652633751016765e-14,
+            2.0547804102303975e-13,
+            8.71485039544645
+          ],
+          "upper_slacks": [
+            99.99999999999999,
+            98.27618380906952,
+            99.99999999999996,
+            99.9999999999998,
+            91.28514960455355
+          ],
+          "strictly_feasible": true
+        },
+        "rounded_evaluation": {
+          "objective": 0.10438666,
+          "independent_cost": 0.10438666,
+          "constraints": {
+            "NE_maintenance_and_activity_constraint": 4.335068119501475,
+            "NE_growth_constraint": 8.139718102737016,
+            "calcium_constraint": 17.465436471405866,
+            "phosphorus_constraint": 5.899207690150742,
+            "protein_constraint_lower": 0.0023239218724029342,
+            "protein_constraint_upper": 394.94457086251225,
+            "NDF_constraint_lower": 19.99999957849021,
+            "NDF_constraint_upper": 4.215097888504715e-07,
+            "forage_NDF_constraint": 29.99999957849021,
+            "fat_constraint": 4.7504587271975165,
+            "DMI_constraint_upper": 5.7091421222151855,
+            "DMI_constraint_lower": 1.7436923957302852
+          },
+          "lower_slacks": [
+            0.0,
+            1.723816,
+            0.0,
+            0.0,
+            8.71485
+          ],
+          "upper_slacks": [
+            100.0,
+            98.276184,
+            100.0,
+            100.0,
+            91.28515
+          ],
+          "strictly_feasible": true
+        }
+      }
+    ],
+    "previous_ration": {},
+    "user_defined": false,
+    "applied_ration": {
+      "44": 0.0,
+      "50": 1.723816,
+      "95": 0.0,
+      "104": 0.0,
+      "110": 8.71485
+    },
+    "applied_evaluation": {
+      "total_energy": null,
+      "maintenance_energy": 4.33506811950147,
+      "lactation_energy": null,
+      "growth_energy": 8.139718102737016,
+      "metabolizable_protein": 0.0,
+      "calcium": 17.465436471405866,
+      "phosphorus": 5.899207690150735,
+      "dry_matter": 0.0,
+      "ndf_percent": 0.0,
+      "forage_ndf_percent": 29.999999578490197,
+      "fat_percent": 4.750458727197518
+    },
+    "approved": false,
+    "selection": "solver"
+  },
+  {
+    "date": "2013-01-01",
+    "day": 0,
+    "pen": 3,
+    "animals": 76,
+    "attempts": [
+      {
+        "instance": {
+          "scipy": "1.18.1",
+          "method": "SLSQP",
+          "solver_options_passed": {},
+          "slsqp_defaults": {
+            "ftol": 1e-06,
+            "maxiter": 100,
+            "eps": 1.4901161193847656e-08
+          },
+          "standard": "NRC",
+          "category": "LAC_COW",
+          "body_weight_kg": 632.3039290330852,
+          "enteric_methane_g": null,
+          "urine_nitrogen_kg": null,
+          "requirements": {
+            "maintenance_energy": 10.044666609092559,
+            "growth_energy": 0.4861444783003782,
+            "pregnancy_energy": 0.3135575095405326,
+            "lactation_energy": 31.448122133059535,
+            "metabolizable_protein": 2843.456937966303,
+            "calcium": 72.7071609827518,
+            "phosphorus": 65.76085204612939,
+            "process_based_phosphorus": 0.0,
+            "dry_matter": 25.874660753542745,
+            "activity_energy": 0.017073059672858302,
+            "essential_amino_acids": {
+              "histidine": 0.0,
+              "isoleucine": 0.0,
+              "leucine": 0.0,
+              "lysine": 0.0,
+              "methionine": 0.0,
+              "phenylalanine": 0.0,
+              "threonine": 0.0,
+              "thryptophan": 0.0,
+              "valine": 0.0
+            }
+          },
+          "initial_dmi_kg": 25.874660753542745,
+          "initial_protein_g": 2843.456937966303,
+          "dmi_constraint_fraction": 0.3,
+          "feeds": [
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 23,
+                "Fd_Category": "BY_PRODUCT_OTHER",
+                "feed_type": "CONC",
+                "DM": 90.2,
+                "ash": 2.5,
+                "CP": 95.5,
+                "N_A": 10.1,
+                "N_B": 60.9,
+                "N_C": 29.0,
+                "Kd": 1.9,
+                "dRUP": 80,
+                "ADICP": 0.0,
+                "NDICP": 0.0,
+                "ADF": 0.0,
+                "NDF": 0.0,
+                "lignin": 0.0,
+                "starch": 0.0,
+                "EE": 1.2,
+                "calcium": 0.3,
+                "phosphorus": 0.3,
+                "magnesium": 0.03,
+                "potassium": 0.33,
+                "sodium": 0.4,
+                "chlorine": 0.33,
+                "sulfur": 0.77,
+                "is_fat": false,
+                "is_wetforage": false,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 65.86,
+                "DE": 3.76,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.001,
+                "purchase_cost": 0.1,
+                "buffer": 0.15,
+                "non_fiber_carb": 0.8,
+                "PAF": 1.0
+              }
+            },
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 44,
+                "Fd_Category": "ENERGY_SOURCE",
+                "feed_type": "CONC",
+                "DM": 88.1,
+                "ash": 1.5,
+                "CP": 9.4,
+                "N_A": 23.9,
+                "N_B": 72.5,
+                "N_C": 3.6,
+                "Kd": 4.9,
+                "dRUP": 90,
+                "ADICP": 0.3,
+                "NDICP": 0.7,
+                "ADF": 3.4,
+                "NDF": 9.5,
+                "lignin": 0.9,
+                "starch": 70.367,
+                "EE": 4.2,
+                "calcium": 0.04,
+                "phosphorus": 0.3,
+                "magnesium": 0.12,
+                "potassium": 0.42,
+                "sodium": 0.02,
+                "chlorine": 0.08,
+                "sulfur": 0.1,
+                "is_fat": false,
+                "is_wetforage": false,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 88.69,
+                "DE": 3.85,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.005,
+                "purchase_cost": 0.5,
+                "buffer": 0.15,
+                "non_fiber_carb": 76.1,
+                "PAF": 1.0
+              }
+            },
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 50,
+                "Fd_Category": "GRAIN_CROP_FORAGE",
+                "feed_type": "FORAGE",
+                "DM": 23.5,
+                "ash": 4.8,
+                "CP": 9.7,
+                "N_A": 57.8,
+                "N_B": 23.7,
+                "N_C": 18.5,
+                "Kd": 4.0,
+                "dRUP": 70,
+                "ADICP": 0.9,
+                "NDICP": 1.4,
+                "ADF": 34.1,
+                "NDF": 54.1,
+                "lignin": 3.5,
+                "starch": 30.176,
+                "EE": 2.5,
+                "calcium": 0.29,
+                "phosphorus": 0.24,
+                "magnesium": 0.19,
+                "potassium": 1.3,
+                "sodium": 0.01,
+                "chlorine": 0.3,
+                "sulfur": 0.14,
+                "is_fat": false,
+                "is_wetforage": true,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 65.6,
+                "DE": 2.87,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.0001,
+                "purchase_cost": 0.01,
+                "buffer": 0.15,
+                "non_fiber_carb": 30.3,
+                "PAF": 1.0
+              }
+            },
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 104,
+                "Fd_Category": "GRASS_LEGUME_FORAGE",
+                "feed_type": "FORAGE",
+                "DM": 43.3,
+                "ash": 10.8,
+                "CP": 19.0,
+                "N_A": 58.1,
+                "N_B": 34.2,
+                "N_C": 7.7,
+                "Kd": 10.4,
+                "dRUP": 65,
+                "ADICP": 1.7,
+                "NDICP": 2.7,
+                "ADF": 35.4,
+                "NDF": 47.0,
+                "lignin": 7.3,
+                "starch": 2.097,
+                "EE": 2.1,
+                "calcium": 1.14,
+                "phosphorus": 0.34,
+                "magnesium": 0.28,
+                "potassium": 2.88,
+                "sodium": 0.01,
+                "chlorine": 0.6,
+                "sulfur": 0.25,
+                "is_fat": false,
+                "is_wetforage": true,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 55.28,
+                "DE": 2.55,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.0001,
+                "purchase_cost": 0.01,
+                "buffer": 0.15,
+                "non_fiber_carb": 23.8,
+                "PAF": 1.0
+              }
+            },
+            {
+              "type": "NRCFeed",
+              "fields": {
+                "rufas_id": 110,
+                "Fd_Category": "GRASS_LEGUME_FORAGE",
+                "feed_type": "FORAGE",
+                "DM": 42.9,
+                "ash": 10.8,
+                "CP": 21.9,
+                "N_A": 57.3,
+                "N_B": 35.3,
+                "N_C": 7.4,
+                "Kd": 12.2,
+                "dRUP": 65,
+                "ADICP": 1.8,
+                "NDICP": 3.1,
+                "ADF": 35.2,
+                "NDF": 43.2,
+                "lignin": 7.3,
+                "starch": 1.973,
+                "EE": 2.2,
+                "calcium": 1.36,
+                "phosphorus": 0.35,
+                "magnesium": 0.28,
+                "potassium": 3.0,
+                "sodium": 0.02,
+                "chlorine": 0.61,
+                "sulfur": 0.28,
+                "is_fat": false,
+                "is_wetforage": true,
+                "units": "KILOGRAMS",
+                "limit": 100,
+                "lower_limit": 0,
+                "TDN": 56.75,
+                "DE": 2.65,
+                "amount_available": 0.0,
+                "on_farm_cost": 0.0001,
+                "purchase_cost": 0.01,
+                "buffer": 0.15,
+                "non_fiber_carb": 25.0,
+                "PAF": 1.0
+              }
+            }
+          ],
+          "quantity_units": "kg MS/animal/dia",
+          "price_units": "UM/kg MS",
+          "constraints": [
+            {
+              "name": "NE_total_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "NE_maintenance_and_activity_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "NE_lactation_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "NE_growth_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "calcium_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "phosphorus_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "protein_constraint_lower",
+              "type": "ineq"
+            },
+            {
+              "name": "protein_constraint_upper",
+              "type": "ineq"
+            },
+            {
+              "name": "NDF_constraint_lower",
+              "type": "ineq"
+            },
+            {
+              "name": "NDF_constraint_upper",
+              "type": "ineq"
+            },
+            {
+              "name": "forage_NDF_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "fat_constraint",
+              "type": "ineq"
+            },
+            {
+              "name": "DMI_constraint_upper",
+              "type": "ineq"
+            },
+            {
+              "name": "DMI_constraint_lower",
+              "type": "ineq"
+            }
+          ],
+          "x0": [
+            1.0,
+            7.9000618200311346,
+            4.149424235513451,
+            9.3424839368252,
+            5.077376758096564
+          ],
+          "bounds": [
+            [
+              0,
+              100
+            ],
+            [
+              0,
+              100
+            ],
+            [
+              0,
+              100
+            ],
+            [
+              0,
+              100
+            ],
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        "result": {
+          "x": [
+            0.2552795058626534,
+            7.407880179419405e-13,
+            6.566493652883376,
+            6.974224036255887e-13,
+            26.81528582085755
+          ],
+          "fun": 0.35934574532405195,
+          "jac": [
+            0.09999999776482582,
+            0.5,
+            0.009999997913837433,
+            0.009999997913837433,
+            0.009999997913837433
+          ],
+          "nit": 25,
+          "nfev": 151,
+          "njev": 25,
+          "status": 0,
+          "message": "Optimization terminated successfully",
+          "success": true,
+          "multipliers": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.00014952251303590184,
+            0.0,
+            0.0,
+            0.0009678405288806886,
+            0.0,
+            0.0,
+            0.0027601926385580357,
+            0.0
+          ]
+        },
+        "elapsed_seconds": 0.27771120000397786,
+        "raw_evaluation": {
+          "objective": 0.35934574532405195,
+          "independent_cost": 0.35934574532405195,
+          "constraints": {
+            "NE_total_constraint": 5.17603593914383,
+            "NE_maintenance_and_activity_constraint": 37.30678832337329,
+            "NE_lactation_constraint": 15.723920086209628,
+            "NE_growth_constraint": 27.264018754405278,
+            "calcium_constraint": 42.871557754910896,
+            "phosphorus_constraint": 4.927609405735026,
+            "protein_constraint_lower": -9.231371222995222e-11,
+            "protein_constraint_upper": 1421.728468983244,
+            "NDF_constraint_lower": 19.999999999995573,
+            "NDF_constraint_upper": 4.426681243785424e-12,
+            "forage_NDF_constraint": 29.999999999995367,
+            "fat_constraint": 4.749024420029009,
+            "DMI_constraint_upper": 5.542233338928781e-13,
+            "DMI_constraint_lower": 15.524796452125095
+          },
+          "lower_slacks": [
+            0.2552795058626534,
+            7.407880179419405e-13,
+            6.566493652883376,
+            6.974224036255887e-13,
+            26.81528582085755
+          ],
+          "upper_slacks": [
+            99.74472049413734,
+            99.99999999999926,
+            93.43350634711662,
+            99.9999999999993,
+            73.18471417914245
+          ],
+          "strictly_feasible": false
+        },
+        "rounded_evaluation": {
+          "objective": 0.3593458,
+          "independent_cost": 0.3593458,
+          "constraints": {
+            "NE_total_constraint": 5.176037786088521,
+            "NE_maintenance_and_activity_constraint": 37.30679025262461,
+            "NE_lactation_constraint": 15.723921933154319,
+            "NE_growth_constraint": 27.264020025287937,
+            "calcium_constraint": 42.871559677248214,
+            "phosphorus_constraint": 4.927611377870605,
+            "protein_constraint_lower": 0.0003807760231211432,
+            "protein_constraint_upper": 1421.7280882071286,
+            "NDF_constraint_lower": 19.99999942325519,
+            "NDF_constraint_upper": 5.76744810132368e-07,
+            "forage_NDF_constraint": 29.99999942325519,
+            "fat_constraint": 4.7490244331698435,
+            "DMI_constraint_upper": -1.020394428508098e-06,
+            "DMI_constraint_lower": 15.524797472520078
+          },
+          "lower_slacks": [
+            0.25528,
+            0.0,
+            6.566494,
+            0.0,
+            26.815286
+          ],
+          "upper_slacks": [
+            99.74472,
+            100.0,
+            93.433506,
+            100.0,
+            73.184714
+          ],
+          "strictly_feasible": false
+        }
+      }
+    ],
+    "previous_ration": {},
+    "user_defined": false,
+    "applied_ration": {
+      "23": 0.25528,
+      "44": 0.0,
+      "50": 6.566494,
+      "104": 0.0,
+      "110": 26.815286
+    },
+    "applied_evaluation": {
+      "total_energy": 5.176037786088585,
+      "maintenance_energy": 37.306790252624545,
+      "lactation_energy": 15.723921933154383,
+      "growth_energy": 27.264020025287962,
+      "metabolizable_protein": 0.0,
+      "calcium": 42.87155967724806,
+      "phosphorus": 4.9276113778705195,
+      "dry_matter": 1.0203944427189526e-06,
+      "ndf_percent": 0.0,
+      "forage_ndf_percent": 29.99999942325514,
+      "fat_percent": 4.749024433169842
+    },
+    "approved": false,
+    "selection": "solver"
+  }
+]

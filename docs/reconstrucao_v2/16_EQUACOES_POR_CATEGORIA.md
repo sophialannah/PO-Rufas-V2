@@ -1,0 +1,23 @@
+# Equações por categoria e por etapa
+
+O RuFaS declara seis classes fisiológicas e cinco agrupamentos de formulação. `Pen.average_nutrition_requirements` agrega as exigências individuais e o solver trata essa média como parâmetro durante cada tentativa.
+
+| Classe individual | Grupo de formulação | Cálculo de exigências | Solver |
+| --- | --- | --- | --- |
+| CALF | CALF | `CalfRationManager`, ingestão por leite/ração inicial e energia de manutenção e ganho | Escolha configurada de dieta, sem SLSQP |
+| HEIFER_I e HEIFER_II | GROWING, ou GROWING_AND_CLOSE_UP | NRC ou NASEM, peso, maturidade, crescimento, consumo e gestação quando presentes | NRC 12 ou NASEM 11 |
+| HEIFER_III e DRY_COW | CLOSE_UP, ou GROWING_AND_CLOSE_UP | NRC ou NASEM, gestação e manutenção. Vacas secas têm expressão própria de ingestão no NRC. | NRC 12 ou NASEM 11 |
+| LAC_COW | LAC_COW | NRC ou NASEM, leite, peso, estágio de lactação, gestação, atividade e demais entradas | NRC 14 ou NASEM 11 |
+
+1. **Exigências.** `Animal.calculate_nutrition_requirements` escolhe a calculadora, fornece estado fisiológico e usa variáveis da dieta anterior quando disponíveis. Há ramos para DMI, manutenção, crescimento, gestação, lactação, atividade, proteína, Ca e P. Aminoácidos essenciais são calculados no padrão NASEM como resultados do modelo. Ca e P dos bezerros recebem zero no objeto de exigências, com marcação TODO no código upstream.
+2. **Objetivo.** O vetor em kg MS/animal/dia entra em `RationOptimizer.objective` com o preço de compra por kg MS. O produto escalar é linear.
+3. **Restrições do SLSQP.** O código liga os callbacks de DMI, energia, proteína, Ca/P absorvíveis, FDN total, FDN de forragem e EE. A escolha depende do grupo e padrão. O catálogo com expressão, unidade, aplicabilidade e exemplos está nos documentos 07 e 09.
+4. **Limites.** `Feed.lower_limit` e `Feed.limit` formam a caixa. O cenário de dieta definida pode restringi-la aos intervalos da participação alvo vezes a DMI inicial. Isso produz limites fixos por tentativa, mesmo quando uma nova tentativa recalcula o alvo.
+5. **Avaliação posterior.** `NutritionEvaluator` avalia a oferta da dieta efetivamente aplicada. Usa o requisito corrente no limite superior de proteína e a banda geral de 30% de DMI. A implementação de gordura retorna (7-%EE), mas `_are_clamped_values_acceptable` exige resultado igual a zero. Logo, 3,69% de EE produz margem positiva para o solver e parecer de gordura falso. O relatório de “lactation_energy_acceptable” também consulta `total_energy`, enquanto `is_valid_cow_ration` verifica os dois campos. Esses critérios foram observados e preservados.
+6. **Depois do consumo.** `Nutrients.perform_daily_phosphorus_update` calcula perdas endógenas, retenção e excreção de P. `Growth`, `MilkProduction` e o fluxo reprodutivo atualizam peso, leite e gestação. Podem mudar o estado da próxima formulação. São etapas biológicas separadas da região viável daquela chamada.
+
+O [anexo de expressões implementadas](etapa01b/expressoes-originais.md) transcreve os ramos exatos dos dois calculadores, bezerros, aminoácidos, fósforo e avaliador, incluindo âncoras para definições de símbolos, unidades e referências do código. [Ofertas nutricionais](07_MODELO_MATEMATICO_ORIGINAL.md) · [Restrições e exemplos](09_RESTRICOES_NUTRICIONAIS.md)
+
+**Exemplos por origem.** Uma vaca de 600 kg sem gestação requer aproximadamente 9,70 Mcal/dia de manutenção pelo NRC e 12,12 Mcal/dia pelo NASEM. A potência de peso 0,75 é não linear no peso, mas o resultado é constante em relação a (x) na tentativa. Para o curral NASEM de lactação observado, a DMI inicial é 24,70621659 kg e a banda de 30% admite 17,29435161 a 32,11808157 kg. O ótimo bruto fornece cerca de 26,34202644 kg. No curral de bezerros do cenário, 3 kg MS/dia com participações de 50% resultam em 1,5 kg MS de cada um dos dois ingredientes. Os valores e seis classes efetivamente presentes na execução podem ser inspecionados no CSV. [Referência NASEM](etapa01b/nasem-controle-validado/saida.csv)
+
+As capturas de exigências registraram os argumentos e o retorno da primeira chamada de cada função observada por classe fisiológica. São 52 exemplos no NRC e 68 no NASEM, cobrindo as seis classes, incluindo os dois cálculos de bezerros. As saídas científicas com e sem essa captura também coincidem byte a byte. Nos JSONs, a chave reúne classe, padrão, arquivo e função. O primeiro exemplo de lactante pode anteceder a atualização leiteira. A instância do solver contém a média do curral na formulação. [Exemplos NRC](etapa01b/nrc-captura-exigencias/exigencias.json) · [Exemplos NASEM](etapa01b/nasem-captura-exigencias/exigencias.json)

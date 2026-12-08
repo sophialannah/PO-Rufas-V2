@@ -1,0 +1,9 @@
+# Validação independente
+
+O verificador reconstrói o problema após o solver e avalia a saída contra as funções originais. Para cada desigualdade usa `max(0, −resíduo)`. Para igualdade usaria o valor absoluto. Os limites inferior e superior de cada ingrediente têm folgas próprias. Os resultados são comparados em suas unidades originais com 10⁻⁶ kg MS, 10⁻⁶ g, 10⁻⁶ Mcal ou 10⁻⁶ p.p., conforme o protocolo. O máximo normalizado é o maior quociente entre uma violação e sua tolerância. Reporta-se também o máximo por unidade e a viabilidade estrita. Uma quantidade não finita ou com dimensão incorreta é rejeitada. Um callback indefinido implica candidato inviável.
+
+O custo independente soma as parcelas de cada alimento e é confrontado com o objetivo nativo. A massa natural exportada usa (y_i=x_i/f_i) com fração seca válida e fica fora do objetivo. O experimento compara vetores brutos. Um segundo parecer avalia o arredondamento nativo de seis casas sem retroagir ao solver.
+
+O parecer nutricional usa `NutritionSupplyCalculator` e `NutritionEvaluator` originais na dieta reavaliada com peso, metano e nitrogênio urinário médios congelados na instância. É um parecer **representativo do curral**. O simulador efetivo calcula suprimento por animal e agrega depois. A captura não contém todos os estados individuais para refazer essa agregação para qualquer dieta alternativa. O parecer posterior também tem critérios diferentes dos callbacks, inclusive quanto a gordura e, em NASEM, às parcelas de energia.
+
+Convergência é a saída do algoritmo. Viabilidade é a verificação dos resíduos. Economia mede o objetivo de candidatos comparáveis. Evidência de estacionariedade vem das métricas de otimalidade e requer regularidade. Uma garantia global exigiria prova adicional. [Resíduos e folgas](etapa02a/restricoes.csv) · [Oferta e exigências](etapa02a/nutrientes.csv)

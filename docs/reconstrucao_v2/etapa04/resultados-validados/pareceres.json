@@ -1,0 +1,3736 @@
+[
+  {
+    "instance": "nrc-automatico",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "dry_matter"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter",
+      "calcium",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter",
+      "calcium"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "calcium",
+      "phosphorus",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-01-curral1",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-01-curral1",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": false,
+    "nutrition_reasons": null,
+    "nutrition_approved": null,
+    "context": "unavailable",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-01-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-01-curral2",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-01-curral2",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-01-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-31-curral1",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-31-curral1",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": false,
+    "nutrition_reasons": null,
+    "nutrition_approved": null,
+    "context": "unavailable",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-31-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-31-curral2",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-31-curral2",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": false,
+    "nutrition_reasons": null,
+    "nutrition_approved": null,
+    "context": "unavailable",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-31-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-31-curral3",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-31-curral3",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-01-31-curral3",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-03-02-curral1",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-03-02-curral1",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": false,
+    "nutrition_reasons": null,
+    "nutrition_approved": null,
+    "context": "unavailable",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-03-02-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-03-02-curral2",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-03-02-curral2",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-03-02-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-03-02-curral3",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-03-02-curral3",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-03-02-curral3",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-04-01-curral1",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-04-01-curral1",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": false,
+    "nutrition_reasons": null,
+    "nutrition_approved": null,
+    "context": "unavailable",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-04-01-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-04-01-curral2",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-04-01-curral2",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-04-01-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-04-01-curral3",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-04-01-curral3",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-04-01-curral3",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-05-01-curral1",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-05-01-curral1",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": false,
+    "nutrition_reasons": null,
+    "nutrition_approved": null,
+    "context": "unavailable",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-05-01-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-05-01-curral2",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-05-01-curral2",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-05-01-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-05-01-curral3",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-05-01-curral3",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nasem-2013-05-01-curral3",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "maintenance_energy",
+      "growth_energy",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-01-curral1",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "ndf_percent",
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-01-curral1",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "ndf_percent",
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-01-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "ndf_percent",
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-01-curral2",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-01-curral2",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-01-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-31-curral1",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-31-curral1",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "dry_matter",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-31-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-31-curral2",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-31-curral2",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-31-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-31-curral3",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "dry_matter",
+      "calcium",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-31-curral3",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter",
+      "calcium"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-01-31-curral3",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "calcium",
+      "phosphorus",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-03-02-curral1",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-03-02-curral1",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-03-02-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-03-02-curral2",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-03-02-curral2",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-03-02-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-03-02-curral3",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter",
+      "calcium",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-03-02-curral3",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter",
+      "calcium"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-03-02-curral3",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "calcium",
+      "phosphorus",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-04-01-curral1",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-04-01-curral1",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "dry_matter",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-04-01-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-04-01-curral2",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-04-01-curral2",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-04-01-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-04-01-curral3",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter",
+      "calcium",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-04-01-curral3",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter",
+      "calcium"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-04-01-curral3",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "calcium",
+      "phosphorus",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-05-01-curral1",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-05-01-curral1",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "dry_matter",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-05-01-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "calcium",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-05-01-curral2",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-05-01-curral2",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-05-01-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-05-01-curral3",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter",
+      "calcium",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-05-01-curral3",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter",
+      "calcium"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-2013-05-01-curral3",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "metabolizable_protein",
+      "fat_percent",
+      "calcium",
+      "phosphorus",
+      "total_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-01-curral1",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-01-curral1",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-01-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter",
+      "maintenance_energy"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-01-curral2",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-01-curral2",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-01-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-31-curral1",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-31-curral1",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-31-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-31-curral2",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-31-curral2",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-31-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-31-curral3",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-31-curral3",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-01-31-curral3",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-03-02-curral1",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "phosphorus"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-03-02-curral1",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-03-02-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-03-02-curral2",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-03-02-curral2",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-03-02-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-03-02-curral3",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-03-02-curral3",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-03-02-curral3",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-04-01-curral1",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": false,
+    "nutrition_reasons": null,
+    "nutrition_approved": null,
+    "context": "unavailable",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-04-01-curral1",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": false,
+    "nutrition_reasons": null,
+    "nutrition_approved": null,
+    "context": "unavailable",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-04-01-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": false,
+    "nutrition_reasons": null,
+    "nutrition_approved": null,
+    "context": "unavailable",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-04-01-curral2",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-04-01-curral2",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-04-01-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-04-01-curral3",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-04-01-curral3",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-04-01-curral3",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": false,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "ndf_percent",
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-05-01-curral1",
+    "method": "SLSQP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": false,
+    "nutrition_reasons": null,
+    "nutrition_approved": null,
+    "context": "unavailable",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-05-01-curral1",
+    "method": "trust-constr",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": false,
+    "nutrition_reasons": null,
+    "nutrition_approved": null,
+    "context": "unavailable",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-05-01-curral1",
+    "method": "HiGHS-SLP",
+    "math_raw": false,
+    "math_processed": false,
+    "nutrition_available": false,
+    "nutrition_reasons": null,
+    "nutrition_approved": null,
+    "context": "unavailable",
+    "policy": {
+      "A": {
+        "accept_candidate": false,
+        "reason": "native_failure_route"
+      },
+      "B": {
+        "accept_candidate": false,
+        "reason": "processed_infeasible"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-05-01-curral2",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-05-01-curral2",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-05-01-curral2",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-05-01-curral3",
+    "method": "SLSQP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-05-01-curral3",
+    "method": "trust-constr",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  },
+  {
+    "instance": "nrc-automatico-2013-05-01-curral3",
+    "method": "HiGHS-SLP",
+    "math_raw": true,
+    "math_processed": true,
+    "nutrition_available": true,
+    "nutrition_reasons": [
+      "fat_percent",
+      "dry_matter"
+    ],
+    "nutrition_approved": false,
+    "context": "individual_frozen",
+    "policy": {
+      "A": {
+        "accept_candidate": true,
+        "reason": "solver_success"
+      },
+      "B": {
+        "accept_candidate": true,
+        "reason": "feasible_processed"
+      },
+      "C": {
+        "accept_candidate": false,
+        "reason": "requires_processed_feasibility_inventory_and_positive_opinion"
+      }
+    }
+  }
+]

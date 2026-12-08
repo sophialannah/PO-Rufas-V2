@@ -1,0 +1,17 @@
+# Parecer da Etapa 02B para Sophia
+
+**APTO COM RESSALVAS para desenvolver e testar o próximo método em instâncias isoladas.** A referência científica está preservada, a dieta nativa foi reproduzida com o contexto individual e o protocolo de validação está fundamentado. A integração ao ciclo de simulação fica condicionada à revisão do protocolo de aceitação, manejo de dietas anteriores e atendimento de estoque.
+
+- No NRC automático, o teto de DMI era 33,63705897960557 kg MS/animal/dia. A soma das quantidades arredondadas foi 33,63706 kg MS. A violação de cerca de 1,02 mg por animal/dia ultrapassou por pouco a tolerância numérica comum. É um efeito da aplicação do arredondamento individual em um vetor praticamente no teto.
+- A dieta aplicada no curral 3 no primeiro dia foi 0,255280 kg MS do alimento 23, 6,566494 do 50 e 26,815286 do 110. Os IDs 44 e 104 ficaram com zero. Esse mapa coincide com a construção oficial, a seleção e o relatório científico. O custo aplicado foi 0,3593458 USD/animal/dia.
+- O avaliador em médias preservou o resultado booleano negativo, mas divergiu na oferta de proteína. O novo replay reproduziu o cálculo individual e o parecer nativo. O parecer exige um campo de gordura igual a zero mesmo com margem positiva no teto do solver. A DMI aplicada também ficou ligeiramente fora da banda. A escolha da dieta já havia ocorrido quando o parecer foi registrado.
+- A instância NRC com dieta definida é comprovadamente inviável. Todo vetor dentro da caixa fornece no máximo 53,3852 g de Ca absorvível, ante 72,0972 g exigidos.
+- O Trust-Constr do NRC automático de referência encerrou por raio pequeno perto do limiar de 60% de TDN. O salto do desconto de 0,96985909 para 1 alterou a regularidade local. Um pequeno passo já mostrou custo menor, e o ponto inicial trocado aproximou o custo da referência. Esses dados indicam sensibilidade de busca, sem comprovar mínimos distintos.
+- O conjunto ampliado contém 42 problemas novos e arquiva 73 tentativas nativas em 45 eventos de curral. A comparação conserva custos, unidades, equações, resíduos e estados por etapa.
+- Cada método encontrou 12 vetores brutos viáveis. Após arredondar, foram 11 de SLSQP e 12 de Trust-Constr. O SLSQP foi mais rápido pela mediana em todos os cenários e o Trust-Constr foi mais barato em oito dos 12 pares brutos viáveis. Nenhum dos 40 pareceres nativos reproduzidos ou das 74 candidatas reavaliadas individualmente foi aprovado.
+- O HiGHS sequencial tem justificativa para subproblemas locais e restauração, desde que cada candidata seja testada nas funções originais e no contexto da aplicação. A especificação descreve como reconhecer fronteiras de regime e estagnação.
+- Passaram 31 testes acadêmicos e 540 testes oficiais pertinentes à ração, nutrientes e currais. Os três controles científicos coincidiram byte a byte com as execuções instrumentadas.
+
+As pendências operacionais incluem a reprodução do atendimento de estoque em um ensaio futuro autorizado, a política de aceitação depois do arredondamento e a interpretação do parecer nutricional. Os cenários desta etapa não medem ingestão observada em fazenda. O núcleo científico está idêntico a HEAD. Os dados, logs, testes e módulos novos estão no índice.
+
+[Resultados ampliados](44_COMPARACAO_AMPLIADA_SLSQP_TRUST_CONSTR.md) · [Teste e comandos](46_TESTES_ETAPA_02B.md) · [Especificação matemática](45_ESPECIFICACAO_MATEMATICA_HIGHS_SEQUENCIAL.md)

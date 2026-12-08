@@ -1,0 +1,787 @@
+{
+  "groups": {
+    "desenvolvimento": {
+      "SLSQP": {
+        "raw": 2,
+        "rounded": 1,
+        "converged": 2,
+        "median_seconds": 0.1463219000142999,
+        "median_iqr": 0.0253800000064075
+      },
+      "trust-constr": {
+        "raw": 2,
+        "rounded": 2,
+        "converged": 2,
+        "median_seconds": 0.8358774000080302,
+        "median_iqr": 0.1179227999818977
+      },
+      "HiGHS-SLP": {
+        "raw": 2,
+        "rounded": 1,
+        "converged": 1,
+        "median_seconds": 0.13647579998360015,
+        "median_iqr": 0.028052300011040643
+      }
+    },
+    "validacao": {
+      "SLSQP": {
+        "raw": 12,
+        "rounded": 11,
+        "converged": 12,
+        "median_seconds": 0.08896820000001071,
+        "median_iqr": 0.010857650006926178
+      },
+      "trust-constr": {
+        "raw": 12,
+        "rounded": 12,
+        "converged": 12,
+        "median_seconds": 1.7348719500150764,
+        "median_iqr": 0.1041597000148613
+      },
+      "HiGHS-SLP": {
+        "raw": 12,
+        "rounded": 10,
+        "converged": 8,
+        "median_seconds": 0.19740694999927655,
+        "median_iqr": 0.008617750000041724
+      }
+    },
+    "nrc_automatico": {
+      "SLSQP": {
+        "raw": 13,
+        "rounded": 11,
+        "converged": 13,
+        "median_seconds": 0.05811300000004849,
+        "median_iqr": 0.011886599999911596
+      },
+      "trust-constr": {
+        "raw": 13,
+        "rounded": 13,
+        "converged": 13,
+        "median_seconds": 0.20272640000007414,
+        "median_iqr": 0.032331600000020444
+      },
+      "HiGHS-SLP": {
+        "raw": 13,
+        "rounded": 10,
+        "converged": 8,
+        "median_seconds": 0.09045979999996234,
+        "median_iqr": 0.023791199999891433
+      }
+    },
+    "nrc_definido": {
+      "SLSQP": {
+        "raw": 0,
+        "rounded": 0,
+        "converged": 0,
+        "median_seconds": 0.2508011999889277,
+        "median_iqr": 0.031688099999996666
+      },
+      "trust-constr": {
+        "raw": 0,
+        "rounded": 0,
+        "converged": 0,
+        "median_seconds": 7.319914100022288,
+        "median_iqr": 0.1659172999999896
+      },
+      "HiGHS-SLP": {
+        "raw": 0,
+        "rounded": 0,
+        "converged": 0,
+        "median_seconds": 0.0005611999949906021,
+        "median_iqr": 0.00015840000003208843
+      }
+    },
+    "nasem": {
+      "SLSQP": {
+        "raw": 1,
+        "rounded": 1,
+        "converged": 1,
+        "median_seconds": 0.0881193999957759,
+        "median_iqr": 0.005300700024235994
+      },
+      "trust-constr": {
+        "raw": 1,
+        "rounded": 1,
+        "converged": 1,
+        "median_seconds": 8.634425800002646,
+        "median_iqr": 0.21653749997494742
+      },
+      "HiGHS-SLP": {
+        "raw": 1,
+        "rounded": 1,
+        "converged": 1,
+        "median_seconds": 0.25068570001167245,
+        "median_iqr": 0.02837870002258569
+      }
+    }
+  },
+  "slp": {
+    "highs_calls": 768,
+    "lp_solved": 768,
+    "lp_infeasible": 0,
+    "highs_internal_iterations": 941,
+    "evaluations": 10714,
+    "restoration_iterations": 481,
+    "accepted": 170,
+    "rejected": 598,
+    "slsqp_calls": 0,
+    "trust_constr_calls": 0,
+    "crossed_branch": 6,
+    "crossed_branch_accepted": 4,
+    "rejected_infeasible_during_cost": 134,
+    "best_safe_alternative_exists": 14,
+    "candidates_with_nutrition": 716,
+    "candidates_nutrition_approved": 0
+  },
+  "economic": {
+    "todos__SLSQP__raw": {
+      "pairs": [
+        {
+          "instance": "nrc-automatico",
+          "left": 0.35934574532405195,
+          "right": 0.36769746398919984,
+          "delta": 0.00835171866514789
+        },
+        {
+          "instance": "nasem",
+          "left": 3.326863172045716,
+          "right": 3.326863172052683,
+          "delta": 6.967315613337632e-12
+        },
+        {
+          "instance": "nrc-automatico-2013-01-01-curral1",
+          "left": 0.051855761362258466,
+          "right": 0.051855761362258224,
+          "delta": -2.42861286636753e-16
+        },
+        {
+          "instance": "nrc-automatico-2013-01-01-curral2",
+          "left": 0.10438666586377827,
+          "right": 0.8137647934648061,
+          "delta": 0.7093781276010278
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral1",
+          "left": 0.08032519120217203,
+          "right": 0.29713690469527615,
+          "delta": 0.21681171349310413
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral2",
+          "left": 0.13226256187573773,
+          "right": 0.1316340066069617,
+          "delta": -0.0006285552687760321
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral3",
+          "left": 0.40028108824207603,
+          "right": 0.5288396616140757,
+          "delta": 0.12855857337199966
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral1",
+          "left": 0.09152182357753742,
+          "right": 0.09129344785813091,
+          "delta": -0.00022837571940650947
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral2",
+          "left": 0.14566871202038734,
+          "right": 0.14507427956760793,
+          "delta": -0.0005944324527794032
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral3",
+          "left": 0.36223892142452285,
+          "right": 0.3622183756008384,
+          "delta": -2.0545823684436915e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-04-01-curral2",
+          "left": 0.1534991392809104,
+          "right": 0.15280033960257838,
+          "delta": -0.0006987996783320294
+        },
+        {
+          "instance": "nrc-automatico-2013-04-01-curral3",
+          "left": 0.35862215959518473,
+          "right": 0.35856112333709833,
+          "delta": -6.10362580863999e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral2",
+          "left": 0.15862763838471378,
+          "right": 0.1578604765178268,
+          "delta": -0.0007671618668869673
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral3",
+          "left": 0.36244590794808834,
+          "right": 0.3622882019354347,
+          "delta": -0.0001577060126536356
+        }
+      ],
+      "excluded": {
+        "ambos": 31
+      },
+      "left_cheaper": 4,
+      "right_cheaper": 8,
+      "equivalent": 2
+    },
+    "todos__SLSQP__rounded": {
+      "pairs": [
+        {
+          "instance": "nasem",
+          "left": 3.32686342,
+          "right": 3.32686342,
+          "delta": 0.0
+        },
+        {
+          "instance": "nrc-automatico-2013-01-01-curral1",
+          "left": 0.05185577,
+          "right": 0.05185576,
+          "delta": -1.0000000001675335e-08
+        },
+        {
+          "instance": "nrc-automatico-2013-01-01-curral2",
+          "left": 0.10438666,
+          "right": 0.81376483,
+          "delta": 0.70937817
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral1",
+          "left": 0.08032519,
+          "right": 0.29713667,
+          "delta": 0.21681148
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral2",
+          "left": 0.13226257,
+          "right": 0.13163401,
+          "delta": -0.0006285600000000002
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral1",
+          "left": 0.09152182,
+          "right": 0.09129345000000001,
+          "delta": -0.00022836999999999164
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral2",
+          "left": 0.14566872,
+          "right": 0.14507428,
+          "delta": -0.0005944400000000016
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral3",
+          "left": 0.36223891999999996,
+          "right": 0.3622184,
+          "delta": -2.051999999996834e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-04-01-curral2",
+          "left": 0.15349914,
+          "right": 0.15280034,
+          "delta": -0.0006987999999999994
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral2",
+          "left": 0.15862764,
+          "right": 0.15786048,
+          "delta": -0.000767159999999989
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral3",
+          "left": 0.36244590000000004,
+          "right": 0.36228823,
+          "delta": -0.00015767000000005416
+        }
+      ],
+      "excluded": {
+        "ambos": 33,
+        "HiGHS-SLP": 1
+      },
+      "left_cheaper": 2,
+      "right_cheaper": 7,
+      "equivalent": 2
+    },
+    "todos__trust-constr__raw": {
+      "pairs": [
+        {
+          "instance": "nrc-automatico",
+          "left": 0.9388005019593106,
+          "right": 0.36769746398919984,
+          "delta": -0.5711030379701107
+        },
+        {
+          "instance": "nasem",
+          "left": 3.3271176099479036,
+          "right": 3.326863172052683,
+          "delta": -0.0002544378952205051
+        },
+        {
+          "instance": "nrc-automatico-2013-01-01-curral1",
+          "left": 0.05185833526423195,
+          "right": 0.051855761362258224,
+          "delta": -2.573901973723647e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-01-01-curral2",
+          "left": 0.10439378882529965,
+          "right": 0.8137647934648061,
+          "delta": 0.7093710046395065
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral1",
+          "left": 0.0803301875580773,
+          "right": 0.29713690469527615,
+          "delta": 0.21680671713719885
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral2",
+          "left": 0.13164181680731113,
+          "right": 0.1316340066069617,
+          "delta": -7.810200349428476e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral3",
+          "left": 0.39955274757324827,
+          "right": 0.5288396616140757,
+          "delta": 0.12928691404082743
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral1",
+          "left": 0.09130051370412501,
+          "right": 0.09129344785813091,
+          "delta": -7.065845994094766e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral2",
+          "left": 0.1450806073408201,
+          "right": 0.14507427956760793,
+          "delta": -6.3277732121613806e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral3",
+          "left": 0.3622498104435505,
+          "right": 0.3622183756008384,
+          "delta": -3.143484271206365e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-04-01-curral2",
+          "left": 0.15280881637799792,
+          "right": 0.15280033960257838,
+          "delta": -8.476775419541394e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-04-01-curral3",
+          "left": 0.3585695160658665,
+          "right": 0.35856112333709833,
+          "delta": -8.392728768180646e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral2",
+          "left": 0.15789242697886202,
+          "right": 0.1578604765178268,
+          "delta": -3.195046103521282e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral3",
+          "left": 0.3623191148478897,
+          "right": 0.3622882019354347,
+          "delta": -3.09129124549945e-05
+        }
+      ],
+      "excluded": {
+        "ambos": 31
+      },
+      "left_cheaper": 3,
+      "right_cheaper": 11,
+      "equivalent": 0
+    },
+    "todos__trust-constr__rounded": {
+      "pairs": [
+        {
+          "instance": "nasem",
+          "left": 3.32711694,
+          "right": 3.32686342,
+          "delta": -0.00025351999999978503
+        },
+        {
+          "instance": "nrc-automatico-2013-01-01-curral1",
+          "left": 0.0518582,
+          "right": 0.05185576,
+          "delta": -2.439999999999387e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-01-01-curral2",
+          "left": 0.10439368,
+          "right": 0.81376483,
+          "delta": 0.70937115
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral1",
+          "left": 0.08033033,
+          "right": 0.29713667,
+          "delta": 0.21680634
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral2",
+          "left": 0.13164162,
+          "right": 0.13163401,
+          "delta": -7.609999999991235e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral1",
+          "left": 0.09130052999999999,
+          "right": 0.09129345000000001,
+          "delta": -7.07999999997877e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral2",
+          "left": 0.14508037000000001,
+          "right": 0.14507428,
+          "delta": -6.09000000001414e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral3",
+          "left": 0.36224968,
+          "right": 0.3622184,
+          "delta": -3.12800000000224e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-04-01-curral2",
+          "left": 0.15280881,
+          "right": 0.15280034,
+          "delta": -8.469999999982658e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral2",
+          "left": 0.15789235,
+          "right": 0.15786048,
+          "delta": -3.186999999998941e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral3",
+          "left": 0.36231902000000005,
+          "right": 0.36228823,
+          "delta": -3.079000000005827e-05
+        }
+      ],
+      "excluded": {
+        "HiGHS-SLP": 3,
+        "ambos": 31
+      },
+      "left_cheaper": 2,
+      "right_cheaper": 9,
+      "equivalent": 0
+    },
+    "validacao__SLSQP__raw": {
+      "pairs": [
+        {
+          "instance": "nrc-automatico-2013-01-01-curral1",
+          "left": 0.051855761362258466,
+          "right": 0.051855761362258224,
+          "delta": -2.42861286636753e-16
+        },
+        {
+          "instance": "nrc-automatico-2013-01-01-curral2",
+          "left": 0.10438666586377827,
+          "right": 0.8137647934648061,
+          "delta": 0.7093781276010278
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral1",
+          "left": 0.08032519120217203,
+          "right": 0.29713690469527615,
+          "delta": 0.21681171349310413
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral2",
+          "left": 0.13226256187573773,
+          "right": 0.1316340066069617,
+          "delta": -0.0006285552687760321
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral3",
+          "left": 0.40028108824207603,
+          "right": 0.5288396616140757,
+          "delta": 0.12855857337199966
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral1",
+          "left": 0.09152182357753742,
+          "right": 0.09129344785813091,
+          "delta": -0.00022837571940650947
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral2",
+          "left": 0.14566871202038734,
+          "right": 0.14507427956760793,
+          "delta": -0.0005944324527794032
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral3",
+          "left": 0.36223892142452285,
+          "right": 0.3622183756008384,
+          "delta": -2.0545823684436915e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-04-01-curral2",
+          "left": 0.1534991392809104,
+          "right": 0.15280033960257838,
+          "delta": -0.0006987996783320294
+        },
+        {
+          "instance": "nrc-automatico-2013-04-01-curral3",
+          "left": 0.35862215959518473,
+          "right": 0.35856112333709833,
+          "delta": -6.10362580863999e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral2",
+          "left": 0.15862763838471378,
+          "right": 0.1578604765178268,
+          "delta": -0.0007671618668869673
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral3",
+          "left": 0.36244590794808834,
+          "right": 0.3622882019354347,
+          "delta": -0.0001577060126536356
+        }
+      ],
+      "excluded": {
+        "ambos": 30
+      },
+      "left_cheaper": 3,
+      "right_cheaper": 8,
+      "equivalent": 1
+    },
+    "validacao__SLSQP__rounded": {
+      "pairs": [
+        {
+          "instance": "nrc-automatico-2013-01-01-curral1",
+          "left": 0.05185577,
+          "right": 0.05185576,
+          "delta": -1.0000000001675335e-08
+        },
+        {
+          "instance": "nrc-automatico-2013-01-01-curral2",
+          "left": 0.10438666,
+          "right": 0.81376483,
+          "delta": 0.70937817
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral1",
+          "left": 0.08032519,
+          "right": 0.29713667,
+          "delta": 0.21681148
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral2",
+          "left": 0.13226257,
+          "right": 0.13163401,
+          "delta": -0.0006285600000000002
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral1",
+          "left": 0.09152182,
+          "right": 0.09129345000000001,
+          "delta": -0.00022836999999999164
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral2",
+          "left": 0.14566872,
+          "right": 0.14507428,
+          "delta": -0.0005944400000000016
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral3",
+          "left": 0.36223891999999996,
+          "right": 0.3622184,
+          "delta": -2.051999999996834e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-04-01-curral2",
+          "left": 0.15349914,
+          "right": 0.15280034,
+          "delta": -0.0006987999999999994
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral2",
+          "left": 0.15862764,
+          "right": 0.15786048,
+          "delta": -0.000767159999999989
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral3",
+          "left": 0.36244590000000004,
+          "right": 0.36228823,
+          "delta": -0.00015767000000005416
+        }
+      ],
+      "excluded": {
+        "ambos": 31,
+        "HiGHS-SLP": 1
+      },
+      "left_cheaper": 2,
+      "right_cheaper": 7,
+      "equivalent": 1
+    },
+    "validacao__trust-constr__raw": {
+      "pairs": [
+        {
+          "instance": "nrc-automatico-2013-01-01-curral1",
+          "left": 0.05185833526423195,
+          "right": 0.051855761362258224,
+          "delta": -2.573901973723647e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-01-01-curral2",
+          "left": 0.10439378882529965,
+          "right": 0.8137647934648061,
+          "delta": 0.7093710046395065
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral1",
+          "left": 0.0803301875580773,
+          "right": 0.29713690469527615,
+          "delta": 0.21680671713719885
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral2",
+          "left": 0.13164181680731113,
+          "right": 0.1316340066069617,
+          "delta": -7.810200349428476e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral3",
+          "left": 0.39955274757324827,
+          "right": 0.5288396616140757,
+          "delta": 0.12928691404082743
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral1",
+          "left": 0.09130051370412501,
+          "right": 0.09129344785813091,
+          "delta": -7.065845994094766e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral2",
+          "left": 0.1450806073408201,
+          "right": 0.14507427956760793,
+          "delta": -6.3277732121613806e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral3",
+          "left": 0.3622498104435505,
+          "right": 0.3622183756008384,
+          "delta": -3.143484271206365e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-04-01-curral2",
+          "left": 0.15280881637799792,
+          "right": 0.15280033960257838,
+          "delta": -8.476775419541394e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-04-01-curral3",
+          "left": 0.3585695160658665,
+          "right": 0.35856112333709833,
+          "delta": -8.392728768180646e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral2",
+          "left": 0.15789242697886202,
+          "right": 0.1578604765178268,
+          "delta": -3.195046103521282e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral3",
+          "left": 0.3623191148478897,
+          "right": 0.3622882019354347,
+          "delta": -3.09129124549945e-05
+        }
+      ],
+      "excluded": {
+        "ambos": 30
+      },
+      "left_cheaper": 3,
+      "right_cheaper": 9,
+      "equivalent": 0
+    },
+    "validacao__trust-constr__rounded": {
+      "pairs": [
+        {
+          "instance": "nrc-automatico-2013-01-01-curral1",
+          "left": 0.0518582,
+          "right": 0.05185576,
+          "delta": -2.439999999999387e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-01-01-curral2",
+          "left": 0.10439368,
+          "right": 0.81376483,
+          "delta": 0.70937115
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral1",
+          "left": 0.08033033,
+          "right": 0.29713667,
+          "delta": 0.21680634
+        },
+        {
+          "instance": "nrc-automatico-2013-01-31-curral2",
+          "left": 0.13164162,
+          "right": 0.13163401,
+          "delta": -7.609999999991235e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral1",
+          "left": 0.09130052999999999,
+          "right": 0.09129345000000001,
+          "delta": -7.07999999997877e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral2",
+          "left": 0.14508037000000001,
+          "right": 0.14507428,
+          "delta": -6.09000000001414e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-03-02-curral3",
+          "left": 0.36224968,
+          "right": 0.3622184,
+          "delta": -3.12800000000224e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-04-01-curral2",
+          "left": 0.15280881,
+          "right": 0.15280034,
+          "delta": -8.469999999982658e-06
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral2",
+          "left": 0.15789235,
+          "right": 0.15786048,
+          "delta": -3.186999999998941e-05
+        },
+        {
+          "instance": "nrc-automatico-2013-05-01-curral3",
+          "left": 0.36231902000000005,
+          "right": 0.36228823,
+          "delta": -3.079000000005827e-05
+        }
+      ],
+      "excluded": {
+        "ambos": 30,
+        "HiGHS-SLP": 2
+      },
+      "left_cheaper": 2,
+      "right_cheaper": 8,
+      "equivalent": 0
+    }
+  }
+}

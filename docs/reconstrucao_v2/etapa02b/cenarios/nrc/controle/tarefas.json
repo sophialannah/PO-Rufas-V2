@@ -1,0 +1,23 @@
+{
+  "parallel_workers": 1,
+  "tasks": [
+    {
+      "task_type": "SIMULATION_SINGLE_RUN",
+      "metadata_file_path": "docs/reconstrucao_v2/etapa02b/cenarios/nrc/controle/simulacao.json",
+      "output_prefix": "animals_only",
+      "log_verbosity": "logs",
+      "random_seeds": [
+        42
+      ],
+      "exclude_info_maps": false,
+      "cross_validation_file_paths": [
+        "input/metadata/cross_validation/animal_cross_validation.json",
+        "input/metadata/cross_validation/weather_cross_validation.json"
+      ],
+      "filters_directory": "C:/Users/carne/AppData/Local/Temp/rufas-02b-_kzm3l2g/filtros",
+      "csv_output_directory": "C:/Users/carne/AppData/Local/Temp/rufas-02b-_kzm3l2g/csv",
+      "json_output_directory": "C:/Users/carne/AppData/Local/Temp/rufas-02b-_kzm3l2g/json",
+      "logs_directory": "C:/Users/carne/AppData/Local/Temp/rufas-02b-_kzm3l2g/logs"
+    }
+  ]
+}

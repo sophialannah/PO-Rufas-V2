@@ -1,0 +1,15 @@
+# Protocolo de comparação científica
+
+## Experimento A · Mesma instância
+
+Congele o commit, versões, biblioteca, padrão, estado animal, população, data, IDs e ordem dos ingredientes, preços, unidade, limites, exigências, vetor inicial e callbacks em JSON auditado. Use o mesmo vetor inicial em métodos que o aceitem. Registre a primeira candidata efetivamente avaliada quando a API do método não aceitar a inicialização. Comece com a instância NRC automática e mantenha NASEM em série separada. Inclua casos de falha nativa para avaliar robustez. Fixe o objetivo como USD/animal/dia em kg MS.
+
+- **Viabilidade.** Registre (g_j(x)), folgas de caixa e unidade para cada candidata, antes e depois de arredondar. Publique o julgamento estrito e, em coluna separada, a margem de auditoria comum. Pré-registre margens absolutas de 10⁻⁶ kg MS para limites e DMI, 10⁻⁶ Mcal, 10⁻⁶ g e 10⁻⁶ p.p. apenas para a comparação numérica. Mantenha as funções e opções nativas intactas. Mostre a maior violação por unidade. A avaliação posterior do RuFaS fica em coluna própria.
+- **Convergência.** Guarde sucesso, status, mensagem, número de iterações/avaliações e critério de encerramento. Status é específico do método. Candidatas de interrupção podem ser analisadas como pontos, com classificação de viabilidade independente.
+- **Custo e equivalência.** Compare custos somente para pares viáveis pelo mesmo critério e mesma função. Reporte diferença absoluta, relativa quando a base for positiva e os resíduos. Considere equivalência econômica numérica de 10⁻⁶ USD/animal/dia neste ensaio e mantenha disponíveis os valores completos. Vetores diferentes podem ter custos equivalentes, portanto compare composição e margens em separado.
+- **Tempo.** Use a mesma máquina, dependências, limites de recurso e política de paralelismo. Registre um aquecimento e pelo menos cinco medições por instância e método, alternando a ordem determinística. Publique mediana e dispersão de tempo do solver e tempo total, identificando falhas.
+- **Reprodutibilidade.** Anote versões, argumentos, hashes, semente, ambiente e capturas. Para interfaces determinísticas, reproduza ao menos uma instância com igualdade ou diferença justificada para todos os campos científicos relevantes.
+
+## Experimento B · Estratégia no ciclo de simulação
+
+Inicie após o aceite do A. Use o mesmo padrão, ingredientes, preços, semente, estado inicial e manejo. Aplique a mesma política documentada de fallback para falha e registre cada acionamento. Utilize um ensaio curto antes de expandir a janela. Controle compra, uso de estoque, consumo, desempenho e estado reprodutivo, além da frequência e duração das reformulações. Defina custo total com a mesma população, janela e unidade. Mantenha custo de consumo estimado e despesas de aquisição separados. Compare a trajetória com a linha de base nativa e sinalize divergências de estado que alterem as instâncias posteriores. Uma estratégia mais barata só é comparável se suas dietas e a dinâmica forem verificadas no protocolo comum.

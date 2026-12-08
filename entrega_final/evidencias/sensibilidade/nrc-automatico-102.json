@@ -1,0 +1,2080 @@
+{
+  "methods": {
+    "SLSQP": {
+      "raw": {
+        "objective": 0.3952054321270728,
+        "independent_cost": 0.3952054321270728,
+        "cost_delta": 0.0,
+        "strictly_feasible": false,
+        "feasible": true,
+        "max_violation_by_unit": {
+          "kg MS": 0,
+          "g": 1.2077725841663778e-07,
+          "Mcal": 4.744293846670189e-11,
+          "p.p.": 1.6709691408323124e-09
+        },
+        "max_normalized_violation": 0.12077725841663778,
+        "residuals": [
+          {
+            "name": "min_23",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.7129543733858975,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_23",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 99.2870456266141,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_44",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_44",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 100.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_50",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_50",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 100.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_104",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 23.048413163814693,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_104",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 76.9515868361853,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_110",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 7.785488595861347,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_110",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 92.21451140413865,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_total_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": -4.744293846670189e-11,
+            "violation": 4.744293846670189e-11,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_maintenance_and_activity_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 31.447926533202292,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_lactation_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 10.547884147018355,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_growth_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 22.881391830996584,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "calcium_constraint",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 39.16652338070335,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "phosphorus_constraint",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 3.329193637171187,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "protein_constraint_lower",
+            "unit": "g",
+            "type": "ineq",
+            "residual": -1.2077725841663778e-07,
+            "violation": 1.2077725841663778e-07,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "protein_constraint_upper",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 1421.728469103929,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NDF_constraint_lower",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 20.00000000167097,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NDF_constraint_upper",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": -1.6709691408323124e-09,
+            "violation": 1.6709691408323124e-09,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "forage_NDF_constraint",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 30.000000001670962,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "fat_constraint",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 4.8956607427706444,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "DMI_constraint_upper",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 2.090202846543633,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "DMI_constraint_lower",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 13.434593605582016,
+            "violation": 0,
+            "tolerance": 1e-06
+          }
+        ],
+        "ingredients": [
+          {
+            "id": 23,
+            "kg_ms": 0.7129543733858975,
+            "kg_mn": 0.7904150480996647,
+            "preco_usd_kg_ms": 0.1,
+            "custo_usd": 0.07129543733858976,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 44,
+            "kg_ms": 0.0,
+            "kg_mn": 0.0,
+            "preco_usd_kg_ms": 0.5,
+            "custo_usd": 0.0,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 50,
+            "kg_ms": 0.0,
+            "kg_mn": 0.0,
+            "preco_usd_kg_ms": 0.01,
+            "custo_usd": 0.0,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 104,
+            "kg_ms": 23.048413163814693,
+            "kg_mn": 53.229591602343405,
+            "preco_usd_kg_ms": 0.01,
+            "custo_usd": 0.23048413163814693,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 110,
+            "kg_ms": 7.785488595861347,
+            "kg_mn": 18.147992064944866,
+            "preco_usd_kg_ms": 0.012,
+            "custo_usd": 0.09342586315033616,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          }
+        ],
+        "requirements": {
+          "maintenance_energy": 10.044666609092559,
+          "growth_energy": 0.4861444783003782,
+          "pregnancy_energy": 0.3135575095405326,
+          "lactation_energy": 31.448122133059535,
+          "metabolizable_protein": 2843.456937966303,
+          "calcium": 72.7071609827518,
+          "phosphorus": 65.76085204612939,
+          "process_based_phosphorus": 0.0,
+          "dry_matter": 25.874660753542745,
+          "activity_energy": 0.017073059672858302,
+          "essential_amino_acids": {
+            "histidine": 0.0,
+            "isoleucine": 0.0,
+            "leucine": 0.0,
+            "lysine": 0.0,
+            "methionine": 0.0,
+            "phenylalanine": 0.0,
+            "threonine": 0.0,
+            "thryptophan": 0.0,
+            "valine": 0.0
+          }
+        },
+        "nutrition_at_pen_means": {
+          "approved": false,
+          "supply": {
+            "metabolizable_energy": 68.71047859872004,
+            "maintenance_energy": 41.50966620196771,
+            "lactation_energy": 42.30956378961842,
+            "growth_energy": 23.367536309296963,
+            "metabolizable_protein": 2843.4569378455258,
+            "calcium": 111.87368436345515,
+            "phosphorus": 69.09004568330057,
+            "dry_matter": 31.546856133061937,
+            "wet_matter": 72.16799871538794,
+            "ndf_supply": 14.196085260405008,
+            "forage_ndf_supply": 14.196085260405008,
+            "fat_supply": 0.663852878029689,
+            "crude_protein": 6.765091930201959,
+            "adf_supply": 10.899630245733595,
+            "digestible_energy_supply": 82.085706790691,
+            "tdn_supply": 17.62897932542003,
+            "lignin_supply": 2.2508748284563507,
+            "ash_supply": 3.34788524937966,
+            "potassium_supply": 0.8997117064258771,
+            "starch_supply": 0.6369329140415385,
+            "byproduct_supply": 0.7129543733858975,
+            "nitrogen_supply": 1.0824147088323135
+          },
+          "evaluation": {
+            "total_energy": -4.744293846670189e-11,
+            "maintenance_energy": 31.447926533202292,
+            "lactation_energy": 10.547884147018355,
+            "growth_energy": 22.881391830996584,
+            "metabolizable_protein": -1.2077725841663778e-07,
+            "calcium": 39.16652338070335,
+            "phosphorus": 3.329193637171187,
+            "dry_matter": 0.0,
+            "ndf_percent": 1.6709620354049548e-09,
+            "forage_ndf_percent": 30.000000001670962,
+            "fat_percent": 4.8956607427706444
+          },
+          "report": {
+            "is_valid_heifer_ration": false,
+            "is_valid_cow_ration": false,
+            "total_energy_acceptable": false,
+            "maintenance_energy_acceptable": true,
+            "lactation_energy_acceptable": false,
+            "growth_energy_acceptable": true,
+            "metabolizable_protein_acceptable": false,
+            "calcium_acceptable": true,
+            "phosphorus_acceptable": true,
+            "dry_matter_acceptable": true,
+            "ndf_percent_acceptable": true,
+            "forage_ndf_percent_acceptable": true,
+            "fat_percent_acceptable": false
+          }
+        }
+      },
+      "rounded": {
+        "objective": 0.39520539800000004,
+        "independent_cost": 0.395205398,
+        "cost_delta": -5.551115123125783e-17,
+        "strictly_feasible": false,
+        "feasible": false,
+        "max_violation_by_unit": {
+          "kg MS": 0,
+          "g": 0.0002314769453732879,
+          "Mcal": 4.656846712691731e-07,
+          "p.p.": 5.008423045183008e-07
+        },
+        "max_normalized_violation": 231.4769453732879,
+        "residuals": [
+          {
+            "name": "min_23",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.712954,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_23",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 99.287046,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_44",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_44",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 100.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_50",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_50",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 100.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_104",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 23.048413,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_104",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 76.951587,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_110",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 7.785489,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_110",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 92.214511,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_total_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": -4.656846712691731e-07,
+            "violation": 4.656846712691731e-07,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_maintenance_and_activity_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 31.44792601186738,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_lactation_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 10.547883681381126,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_growth_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 22.881391431519308,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "calcium_constraint",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 39.166523797248175,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "phosphorus_constraint",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 3.3291934018706115,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "protein_constraint_lower",
+            "unit": "g",
+            "type": "ineq",
+            "residual": -0.0002314769453732879,
+            "violation": 0.0002314769453732879,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "protein_constraint_upper",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 1421.7287004600971,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NDF_constraint_lower",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 20.000000500842305,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NDF_constraint_upper",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": -5.008423045183008e-07,
+            "violation": 5.008423045183008e-07,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "forage_NDF_constraint",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 30.000000500842305,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "fat_constraint",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 4.895660730818944,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "DMI_constraint_upper",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 2.0902029796055714,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "DMI_constraint_lower",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 13.434593472520078,
+            "violation": 0,
+            "tolerance": 1e-06
+          }
+        ],
+        "ingredients": [
+          {
+            "id": 23,
+            "kg_ms": 0.712954,
+            "kg_mn": 0.7904146341463414,
+            "preco_usd_kg_ms": 0.1,
+            "custo_usd": 0.0712954,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 44,
+            "kg_ms": 0.0,
+            "kg_mn": 0.0,
+            "preco_usd_kg_ms": 0.5,
+            "custo_usd": 0.0,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 50,
+            "kg_ms": 0.0,
+            "kg_mn": 0.0,
+            "preco_usd_kg_ms": 0.01,
+            "custo_usd": 0.0,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 104,
+            "kg_ms": 23.048413,
+            "kg_mn": 53.22959122401848,
+            "preco_usd_kg_ms": 0.01,
+            "custo_usd": 0.23048413,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 110,
+            "kg_ms": 7.785489,
+            "kg_mn": 18.14799300699301,
+            "preco_usd_kg_ms": 0.012,
+            "custo_usd": 0.09342586800000001,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          }
+        ],
+        "requirements": {
+          "maintenance_energy": 10.044666609092559,
+          "growth_energy": 0.4861444783003782,
+          "pregnancy_energy": 0.3135575095405326,
+          "lactation_energy": 31.448122133059535,
+          "metabolizable_protein": 2843.456937966303,
+          "calcium": 72.7071609827518,
+          "phosphorus": 65.76085204612939,
+          "process_based_phosphorus": 0.0,
+          "dry_matter": 25.874660753542745,
+          "activity_energy": 0.017073059672858302,
+          "essential_amino_acids": {
+            "histidine": 0.0,
+            "isoleucine": 0.0,
+            "leucine": 0.0,
+            "lysine": 0.0,
+            "methionine": 0.0,
+            "phenylalanine": 0.0,
+            "threonine": 0.0,
+            "thryptophan": 0.0,
+            "valine": 0.0
+          }
+        },
+        "nutrition_at_pen_means": {
+          "approved": false,
+          "supply": {
+            "metabolizable_energy": 68.7104779004,
+            "maintenance_energy": 41.5096656806328,
+            "lactation_energy": 42.309563323981195,
+            "growth_energy": 23.367535909819686,
+            "metabolizable_protein": 2843.456706489358,
+            "calcium": 111.87368477999999,
+            "phosphorus": 69.090045448,
+            "dry_matter": 31.546856000000002,
+            "wet_matter": 72.16799886515783,
+            "ndf_supply": 14.196085358000001,
+            "forage_ndf_supply": 14.196085358000001,
+            "fat_supply": 0.663852879,
+            "crude_protein": 6.765091631000001,
+            "adf_supply": 10.899630329999999,
+            "digestible_energy_supply": 82.08570603999999,
+            "tdn_supply": 17.6289792183,
+            "lignin_supply": 2.2508748460000003,
+            "ash_supply": 3.3478852660000005,
+            "potassium_supply": 0.8997117125999999,
+            "starch_supply": 0.63693291858,
+            "byproduct_supply": 0.712954,
+            "nitrogen_supply": 1.08241466096
+          },
+          "evaluation": {
+            "total_energy": -4.656846712691731e-07,
+            "maintenance_energy": 31.44792601186738,
+            "lactation_energy": 10.547883681381126,
+            "growth_energy": 22.881391431519308,
+            "metabolizable_protein": -0.00023147694491854054,
+            "calcium": 39.16652379724819,
+            "phosphorus": 3.3291934018706115,
+            "dry_matter": 0.0,
+            "ndf_percent": 5.008423045183008e-07,
+            "forage_ndf_percent": 30.000000500842305,
+            "fat_percent": 4.895660730818944
+          },
+          "report": {
+            "is_valid_heifer_ration": false,
+            "is_valid_cow_ration": false,
+            "total_energy_acceptable": false,
+            "maintenance_energy_acceptable": true,
+            "lactation_energy_acceptable": false,
+            "growth_energy_acceptable": true,
+            "metabolizable_protein_acceptable": false,
+            "calcium_acceptable": true,
+            "phosphorus_acceptable": true,
+            "dry_matter_acceptable": true,
+            "ndf_percent_acceptable": true,
+            "forage_ndf_percent_acceptable": true,
+            "fat_percent_acceptable": false
+          }
+        }
+      },
+      "status": "0",
+      "converged": true,
+      "seconds": 0.22837929999968765,
+      "multipliers": [
+        0.0008673550785126473,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.00011821257567580317,
+        0.0,
+        0.0,
+        0.012769150634614212,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "active": [
+        "min_44",
+        "min_50",
+        "NE_total_constraint",
+        "protein_constraint_lower",
+        "NDF_constraint_upper"
+      ]
+    },
+    "trust-constr": {
+      "raw": {
+        "objective": 0.39523745523740567,
+        "independent_cost": 0.39523745523740567,
+        "cost_delta": 0.0,
+        "strictly_feasible": true,
+        "feasible": true,
+        "max_violation_by_unit": {
+          "kg MS": 0,
+          "g": 0,
+          "Mcal": 0,
+          "p.p.": 0
+        },
+        "max_normalized_violation": 0.0,
+        "residuals": [
+          {
+            "name": "min_23",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.7122856958682301,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_23",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 99.28771430413177,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_44",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 1.3658842786213607e-05,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_44",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 99.99998634115721,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_50",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.0031985676070858593,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_50",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 99.99680143239291,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_104",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 23.02969363993095,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_104",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 76.97030636006905,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_110",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 7.806094512817431,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_110",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 92.19390548718258,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_total_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 0.007405738971591802,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_maintenance_and_activity_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 31.455712637333527,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_lactation_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 10.55528988603739,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_growth_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 22.886476471466935,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "calcium_constraint",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 39.188157162610395,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "phosphorus_constraint",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 3.338154667809036,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "protein_constraint_lower",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 0.054141247632742306,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "protein_constraint_upper",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 1421.674327735519,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NDF_constraint_lower",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 19.999498686648252,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NDF_constraint_upper",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 0.0005013133517479673,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "forage_NDF_constraint",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 29.99949457401062,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "fat_constraint",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 4.895535508908325,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "DMI_constraint_upper",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 2.085772904539084,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "DMI_constraint_lower",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 13.439023547586565,
+            "violation": 0,
+            "tolerance": 1e-06
+          }
+        ],
+        "ingredients": [
+          {
+            "id": 23,
+            "kg_ms": 0.7122856958682301,
+            "kg_mn": 0.7896737204747561,
+            "preco_usd_kg_ms": 0.1,
+            "custo_usd": 0.07122856958682301,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 44,
+            "kg_ms": 1.3658842786213607e-05,
+            "kg_mn": 1.550379430898253e-05,
+            "preco_usd_kg_ms": 0.5,
+            "custo_usd": 6.8294213931068034e-06,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 50,
+            "kg_ms": 0.0031985676070858593,
+            "kg_mn": 0.013610925987599403,
+            "preco_usd_kg_ms": 0.01,
+            "custo_usd": 3.198567607085859e-05,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 104,
+            "kg_ms": 23.02969363993095,
+            "kg_mn": 53.186359445568016,
+            "preco_usd_kg_ms": 0.01,
+            "custo_usd": 0.2302969363993095,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 110,
+            "kg_ms": 7.806094512817431,
+            "kg_mn": 18.196024505401937,
+            "preco_usd_kg_ms": 0.012,
+            "custo_usd": 0.09367313415380918,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          }
+        ],
+        "requirements": {
+          "maintenance_energy": 10.044666609092559,
+          "growth_energy": 0.4861444783003782,
+          "pregnancy_energy": 0.3135575095405326,
+          "lactation_energy": 31.448122133059535,
+          "metabolizable_protein": 2843.456937966303,
+          "calcium": 72.7071609827518,
+          "phosphorus": 65.76085204612939,
+          "process_based_phosphorus": 0.0,
+          "dry_matter": 25.874660753542745,
+          "activity_energy": 0.017073059672858302,
+          "essential_amino_acids": {
+            "histidine": 0.0,
+            "isoleucine": 0.0,
+            "leucine": 0.0,
+            "lysine": 0.0,
+            "methionine": 0.0,
+            "phenylalanine": 0.0,
+            "threonine": 0.0,
+            "thryptophan": 0.0,
+            "valine": 0.0
+          }
+        },
+        "nutrition_at_pen_means": {
+          "approved": false,
+          "supply": {
+            "metabolizable_energy": 68.72221023377693,
+            "maintenance_energy": 41.517452306098946,
+            "lactation_energy": 42.31696952863746,
+            "growth_energy": 23.372620949767313,
+            "metabolizable_protein": 2843.5110792139353,
+            "calcium": 111.8953181453622,
+            "phosphorus": 69.09900671393842,
+            "dry_matter": 31.551286075066486,
+            "wet_matter": 72.18568410122661,
+            "ndf_supply": 14.197920562970177,
+            "forage_ndf_supply": 14.197919265380111,
+            "fat_supply": 0.6639856119325265,
+            "crude_protein": 6.765720874437167,
+            "adf_supply": 10.901347993001963,
+            "digestible_energy_supply": 82.09929593283172,
+            "tdn_supply": 17.631995013854453,
+            "lignin_supply": 2.251124607946465,
+            "ash_supply": 3.3482259990213135,
+            "potassium_supply": 0.8998301937569313,
+            "starch_supply": 0.6379217314462575,
+            "byproduct_supply": 0.7122856958682301,
+            "nitrogen_supply": 1.0825153399099467
+          },
+          "evaluation": {
+            "total_energy": 0.007405738971591802,
+            "maintenance_energy": 31.455712637333527,
+            "lactation_energy": 10.55528988603739,
+            "growth_energy": 22.886476471466935,
+            "metabolizable_protein": 0.0,
+            "calcium": 39.188157162610395,
+            "phosphorus": 3.338154667809036,
+            "dry_matter": 0.0,
+            "ndf_percent": 0.0,
+            "forage_ndf_percent": 29.99949457401062,
+            "fat_percent": 4.895535508908324
+          },
+          "report": {
+            "is_valid_heifer_ration": false,
+            "is_valid_cow_ration": false,
+            "total_energy_acceptable": true,
+            "maintenance_energy_acceptable": true,
+            "lactation_energy_acceptable": true,
+            "growth_energy_acceptable": true,
+            "metabolizable_protein_acceptable": true,
+            "calcium_acceptable": true,
+            "phosphorus_acceptable": true,
+            "dry_matter_acceptable": true,
+            "ndf_percent_acceptable": true,
+            "forage_ndf_percent_acceptable": true,
+            "fat_percent_acceptable": false
+          }
+        }
+      },
+      "rounded": {
+        "objective": 0.39523767,
+        "independent_cost": 0.39523767,
+        "cost_delta": 0.0,
+        "strictly_feasible": true,
+        "feasible": true,
+        "max_violation_by_unit": {
+          "kg MS": 0,
+          "g": 0,
+          "Mcal": 0,
+          "p.p.": 0
+        },
+        "max_normalized_violation": 0.0,
+        "residuals": [
+          {
+            "name": "min_23",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.712286,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_23",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 99.287714,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_44",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 1.4e-05,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_44",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 99.999986,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_50",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.003199,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_50",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 99.996801,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_104",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 23.029694,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_104",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 76.970306,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_110",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 7.806095,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_110",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 92.193905,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_total_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 0.007408962083914616,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_maintenance_and_activity_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 31.455715952251488,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_lactation_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 10.555293109149712,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_growth_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 22.8864785829508,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "calcium_constraint",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 39.188161387248186,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "phosphorus_constraint",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 3.338158561870614,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "protein_constraint_lower",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 0.054499411821780086,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "protein_constraint_upper",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 1421.67396957133,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NDF_constraint_lower",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 19.99949798879843,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NDF_constraint_upper",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 0.000502011201568564,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "forage_NDF_constraint",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 29.99949377343961,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "fat_constraint",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 4.895535488123337,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "DMI_constraint_upper",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 2.08577097960557,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "DMI_constraint_lower",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 13.439025472520079,
+            "violation": 0,
+            "tolerance": 1e-06
+          }
+        ],
+        "ingredients": [
+          {
+            "id": 23,
+            "kg_ms": 0.712286,
+            "kg_mn": 0.7896740576496674,
+            "preco_usd_kg_ms": 0.1,
+            "custo_usd": 0.0712286,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 44,
+            "kg_ms": 1.4e-05,
+            "kg_mn": 1.5891032917139616e-05,
+            "preco_usd_kg_ms": 0.5,
+            "custo_usd": 7e-06,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 50,
+            "kg_ms": 0.003199,
+            "kg_mn": 0.01361276595744681,
+            "preco_usd_kg_ms": 0.01,
+            "custo_usd": 3.1990000000000004e-05,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 104,
+            "kg_ms": 23.029694,
+            "kg_mn": 53.18636027713626,
+            "preco_usd_kg_ms": 0.01,
+            "custo_usd": 0.23029694,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 110,
+            "kg_ms": 7.806095,
+            "kg_mn": 18.196025641025642,
+            "preco_usd_kg_ms": 0.012,
+            "custo_usd": 0.09367314,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          }
+        ],
+        "requirements": {
+          "maintenance_energy": 10.044666609092559,
+          "growth_energy": 0.4861444783003782,
+          "pregnancy_energy": 0.3135575095405326,
+          "lactation_energy": 31.448122133059535,
+          "metabolizable_protein": 2843.456937966303,
+          "calcium": 72.7071609827518,
+          "phosphorus": 65.76085204612939,
+          "process_based_phosphorus": 0.0,
+          "dry_matter": 25.874660753542745,
+          "activity_energy": 0.017073059672858302,
+          "essential_amino_acids": {
+            "histidine": 0.0,
+            "isoleucine": 0.0,
+            "leucine": 0.0,
+            "lysine": 0.0,
+            "methionine": 0.0,
+            "phenylalanine": 0.0,
+            "threonine": 0.0,
+            "thryptophan": 0.0,
+            "valine": 0.0
+          }
+        },
+        "nutrition_at_pen_means": {
+          "approved": false,
+          "supply": {
+            "metabolizable_energy": 68.72221533567999,
+            "maintenance_energy": 41.51745562101691,
+            "lactation_energy": 42.31697275174978,
+            "growth_energy": 23.37262306125118,
+            "metabolizable_protein": 2843.511437378125,
+            "calcium": 111.89532236999999,
+            "phosphorus": 69.09901060800001,
+            "dry_matter": 31.551288,
+            "wet_matter": 72.18568863280193,
+            "ndf_supply": 14.197921209,
+            "forage_ndf_supply": 14.197919879,
+            "fat_supply": 0.6639856590000001,
+            "crude_protein": 6.765721414,
+            "adf_supply": 10.901348451,
+            "digestible_energy_supply": 82.09930184,
+            "tdn_supply": 17.6319962759,
+            "lignin_supply": 2.251124688,
+            "ash_supply": 3.3482261240000004,
+            "potassium_supply": 0.8998302267999999,
+            "starch_supply": 0.63792211915,
+            "byproduct_supply": 0.712286,
+            "nitrogen_supply": 1.08251542624
+          },
+          "evaluation": {
+            "total_energy": 0.007408962083914616,
+            "maintenance_energy": 31.455715952251488,
+            "lactation_energy": 10.555293109149712,
+            "growth_energy": 22.8864785829508,
+            "metabolizable_protein": 0.0,
+            "calcium": 39.188161387248186,
+            "phosphorus": 3.338158561870628,
+            "dry_matter": 0.0,
+            "ndf_percent": 0.0,
+            "forage_ndf_percent": 29.99949377343961,
+            "fat_percent": 4.895535488123337
+          },
+          "report": {
+            "is_valid_heifer_ration": false,
+            "is_valid_cow_ration": false,
+            "total_energy_acceptable": true,
+            "maintenance_energy_acceptable": true,
+            "lactation_energy_acceptable": true,
+            "growth_energy_acceptable": true,
+            "metabolizable_protein_acceptable": true,
+            "calcium_acceptable": true,
+            "phosphorus_acceptable": true,
+            "dry_matter_acceptable": true,
+            "ndf_percent_acceptable": true,
+            "forage_ndf_percent_acceptable": true,
+            "fat_percent_acceptable": false
+          }
+        }
+      },
+      "status": "1",
+      "converged": true,
+      "seconds": 0.5208350000002611,
+      "multipliers": [
+        [
+          -0.0008644055760532306,
+          -2.0346067016981453e-07,
+          -6.063311538659149e-07,
+          -2.7964113741130467e-07,
+          -1.6331467225607215e-07,
+          -1.9172285073497554e-06,
+          -0.00011821817725754898,
+          -4.5017342276517694e-09,
+          -3.2000802152561273e-07,
+          -0.012765973899766199,
+          -2.13336927657118e-07,
+          -1.307313565450021e-06,
+          -3.0684050961570374e-06,
+          -4.762251189994537e-07
+        ],
+        [
+          -8.920697172807822e-06,
+          -0.46856268238382065,
+          -0.0020010283694412677,
+          -1.9475310382554764e-07,
+          -7.504537362179894e-07
+        ]
+      ],
+      "active": []
+    },
+    "HiGHS-SLP": {
+      "raw": {
+        "objective": 0.39520543216274884,
+        "independent_cost": 0.39520543216274884,
+        "cost_delta": 0.0,
+        "strictly_feasible": false,
+        "feasible": true,
+        "max_violation_by_unit": {
+          "kg MS": 0,
+          "g": 0,
+          "Mcal": 0,
+          "p.p.": 7.105427357601002e-15
+        },
+        "max_normalized_violation": 7.105427357601002e-09,
+        "residuals": [
+          {
+            "name": "min_23",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.7129543736252043,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_23",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 99.28704562637479,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_44",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_44",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 100.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_50",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_50",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 100.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_104",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 23.048413152333836,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_104",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 76.95158684766616,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_110",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 7.785488606407503,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_110",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 92.2145113935925,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_total_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 7.105427357601002e-15,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_maintenance_and_activity_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 31.447926533547992,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_lactation_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 10.547884147065805,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_growth_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 22.881391831619148,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "calcium_constraint",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 39.166523384897886,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "phosphorus_constraint",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 3.329193636314784,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "protein_constraint_lower",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 1.737134880386293e-10,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "protein_constraint_upper",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 1421.728468982978,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NDF_constraint_lower",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 20.000000000000007,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NDF_constraint_upper",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": -7.105427357601002e-15,
+            "violation": 7.105427357601002e-15,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "forage_NDF_constraint",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 30.000000000000007,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "fat_constraint",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 4.895660742743946,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "DMI_constraint_upper",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 2.090202847239027,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "DMI_constraint_lower",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 13.434593604886622,
+            "violation": 0,
+            "tolerance": 1e-06
+          }
+        ],
+        "ingredients": [
+          {
+            "id": 23,
+            "kg_ms": 0.7129543736252043,
+            "kg_mn": 0.7904150483649715,
+            "preco_usd_kg_ms": 0.1,
+            "custo_usd": 0.07129543736252043,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 44,
+            "kg_ms": 0.0,
+            "kg_mn": 0.0,
+            "preco_usd_kg_ms": 0.5,
+            "custo_usd": 0.0,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 50,
+            "kg_ms": 0.0,
+            "kg_mn": 0.0,
+            "preco_usd_kg_ms": 0.01,
+            "custo_usd": 0.0,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 104,
+            "kg_ms": 23.048413152333836,
+            "kg_mn": 53.22959157582872,
+            "preco_usd_kg_ms": 0.01,
+            "custo_usd": 0.23048413152333835,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 110,
+            "kg_ms": 7.785488606407503,
+            "kg_mn": 18.14799208952798,
+            "preco_usd_kg_ms": 0.012,
+            "custo_usd": 0.09342586327689004,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          }
+        ],
+        "requirements": {
+          "maintenance_energy": 10.044666609092559,
+          "growth_energy": 0.4861444783003782,
+          "pregnancy_energy": 0.3135575095405326,
+          "lactation_energy": 31.448122133059535,
+          "metabolizable_protein": 2843.456937966303,
+          "calcium": 72.7071609827518,
+          "phosphorus": 65.76085204612939,
+          "process_based_phosphorus": 0.0,
+          "dry_matter": 25.874660753542745,
+          "activity_energy": 0.017073059672858302,
+          "essential_amino_acids": {
+            "histidine": 0.0,
+            "isoleucine": 0.0,
+            "leucine": 0.0,
+            "lysine": 0.0,
+            "methionine": 0.0,
+            "phenylalanine": 0.0,
+            "threonine": 0.0,
+            "thryptophan": 0.0,
+            "valine": 0.0
+          }
+        },
+        "nutrition_at_pen_means": {
+          "approved": false,
+          "supply": {
+            "metabolizable_energy": 68.7104785985996,
+            "maintenance_energy": 41.50966620231341,
+            "lactation_energy": 42.30956378966587,
+            "growth_energy": 23.367536309919526,
+            "metabolizable_protein": 2843.4569379664767,
+            "calcium": 111.87368436764969,
+            "phosphorus": 69.09004568244417,
+            "dry_matter": 31.546856132366543,
+            "wet_matter": 72.16799871372167,
+            "ndf_supply": 14.196085259564946,
+            "forage_ndf_supply": 14.196085259564946,
+            "fat_supply": 0.663852878023478,
+            "crude_protein": 6.765091930558741,
+            "adf_supply": 10.899630245381617,
+            "digestible_energy_supply": 82.08570679026192,
+            "tdn_supply": 17.628979325215962,
+            "lignin_supply": 2.2508748283881177,
+            "ash_supply": 3.347885249284695,
+            "potassium_supply": 0.8997117064124027,
+            "starch_supply": 0.6369329140088605,
+            "byproduct_supply": 0.7129543736252043,
+            "nitrogen_supply": 1.0824147088893985
+          },
+          "evaluation": {
+            "total_energy": 7.105427357601002e-15,
+            "maintenance_energy": 31.447926533547992,
+            "lactation_energy": 10.547884147065805,
+            "growth_energy": 22.881391831619148,
+            "metabolizable_protein": 0.0,
+            "calcium": 39.166523384897886,
+            "phosphorus": 3.329193636314784,
+            "dry_matter": 0.0,
+            "ndf_percent": 7.105427357601002e-15,
+            "forage_ndf_percent": 30.000000000000007,
+            "fat_percent": 4.895660742743946
+          },
+          "report": {
+            "is_valid_heifer_ration": false,
+            "is_valid_cow_ration": false,
+            "total_energy_acceptable": true,
+            "maintenance_energy_acceptable": true,
+            "lactation_energy_acceptable": true,
+            "growth_energy_acceptable": true,
+            "metabolizable_protein_acceptable": true,
+            "calcium_acceptable": true,
+            "phosphorus_acceptable": true,
+            "dry_matter_acceptable": true,
+            "ndf_percent_acceptable": true,
+            "forage_ndf_percent_acceptable": true,
+            "fat_percent_acceptable": false
+          }
+        }
+      },
+      "rounded": {
+        "objective": 0.39520539800000004,
+        "independent_cost": 0.395205398,
+        "cost_delta": -5.551115123125783e-17,
+        "strictly_feasible": false,
+        "feasible": false,
+        "max_violation_by_unit": {
+          "kg MS": 0,
+          "g": 0.0002314769453732879,
+          "Mcal": 4.656846712691731e-07,
+          "p.p.": 5.008423045183008e-07
+        },
+        "max_normalized_violation": 231.4769453732879,
+        "residuals": [
+          {
+            "name": "min_23",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.712954,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_23",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 99.287046,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_44",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_44",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 100.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_50",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 0.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_50",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 100.0,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_104",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 23.048413,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_104",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 76.951587,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "min_110",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 7.785489,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "max_110",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 92.214511,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_total_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": -4.656846712691731e-07,
+            "violation": 4.656846712691731e-07,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_maintenance_and_activity_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 31.44792601186738,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_lactation_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 10.547883681381126,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NE_growth_constraint",
+            "unit": "Mcal",
+            "type": "ineq",
+            "residual": 22.881391431519308,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "calcium_constraint",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 39.166523797248175,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "phosphorus_constraint",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 3.3291934018706115,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "protein_constraint_lower",
+            "unit": "g",
+            "type": "ineq",
+            "residual": -0.0002314769453732879,
+            "violation": 0.0002314769453732879,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "protein_constraint_upper",
+            "unit": "g",
+            "type": "ineq",
+            "residual": 1421.7287004600971,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NDF_constraint_lower",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 20.000000500842305,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "NDF_constraint_upper",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": -5.008423045183008e-07,
+            "violation": 5.008423045183008e-07,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "forage_NDF_constraint",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 30.000000500842305,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "fat_constraint",
+            "unit": "p.p.",
+            "type": "ineq",
+            "residual": 4.895660730818944,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "DMI_constraint_upper",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 2.0902029796055714,
+            "violation": 0,
+            "tolerance": 1e-06
+          },
+          {
+            "name": "DMI_constraint_lower",
+            "unit": "kg MS",
+            "type": "ineq",
+            "residual": 13.434593472520078,
+            "violation": 0,
+            "tolerance": 1e-06
+          }
+        ],
+        "ingredients": [
+          {
+            "id": 23,
+            "kg_ms": 0.712954,
+            "kg_mn": 0.7904146341463414,
+            "preco_usd_kg_ms": 0.1,
+            "custo_usd": 0.0712954,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 44,
+            "kg_ms": 0.0,
+            "kg_mn": 0.0,
+            "preco_usd_kg_ms": 0.5,
+            "custo_usd": 0.0,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 50,
+            "kg_ms": 0.0,
+            "kg_mn": 0.0,
+            "preco_usd_kg_ms": 0.01,
+            "custo_usd": 0.0,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 104,
+            "kg_ms": 23.048413,
+            "kg_mn": 53.22959122401848,
+            "preco_usd_kg_ms": 0.01,
+            "custo_usd": 0.23048413,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          },
+          {
+            "id": 110,
+            "kg_ms": 7.785489,
+            "kg_mn": 18.14799300699301,
+            "preco_usd_kg_ms": 0.012,
+            "custo_usd": 0.09342586800000001,
+            "lower_kg_ms": 0.0,
+            "upper_kg_ms": 100.0
+          }
+        ],
+        "requirements": {
+          "maintenance_energy": 10.044666609092559,
+          "growth_energy": 0.4861444783003782,
+          "pregnancy_energy": 0.3135575095405326,
+          "lactation_energy": 31.448122133059535,
+          "metabolizable_protein": 2843.456937966303,
+          "calcium": 72.7071609827518,
+          "phosphorus": 65.76085204612939,
+          "process_based_phosphorus": 0.0,
+          "dry_matter": 25.874660753542745,
+          "activity_energy": 0.017073059672858302,
+          "essential_amino_acids": {
+            "histidine": 0.0,
+            "isoleucine": 0.0,
+            "leucine": 0.0,
+            "lysine": 0.0,
+            "methionine": 0.0,
+            "phenylalanine": 0.0,
+            "threonine": 0.0,
+            "thryptophan": 0.0,
+            "valine": 0.0
+          }
+        },
+        "nutrition_at_pen_means": {
+          "approved": false,
+          "supply": {
+            "metabolizable_energy": 68.7104779004,
+            "maintenance_energy": 41.5096656806328,
+            "lactation_energy": 42.309563323981195,
+            "growth_energy": 23.367535909819686,
+            "metabolizable_protein": 2843.456706489358,
+            "calcium": 111.87368477999999,
+            "phosphorus": 69.090045448,
+            "dry_matter": 31.546856000000002,
+            "wet_matter": 72.16799886515783,
+            "ndf_supply": 14.196085358000001,
+            "forage_ndf_supply": 14.196085358000001,
+            "fat_supply": 0.663852879,
+            "crude_protein": 6.765091631000001,
+            "adf_supply": 10.899630329999999,
+            "digestible_energy_supply": 82.08570603999999,
+            "tdn_supply": 17.6289792183,
+            "lignin_supply": 2.2508748460000003,
+            "ash_supply": 3.3478852660000005,
+            "potassium_supply": 0.8997117125999999,
+            "starch_supply": 0.63693291858,
+            "byproduct_supply": 0.712954,
+            "nitrogen_supply": 1.08241466096
+          },
+          "evaluation": {
+            "total_energy": -4.656846712691731e-07,
+            "maintenance_energy": 31.44792601186738,
+            "lactation_energy": 10.547883681381126,
+            "growth_energy": 22.881391431519308,
+            "metabolizable_protein": -0.00023147694491854054,
+            "calcium": 39.16652379724819,
+            "phosphorus": 3.3291934018706115,
+            "dry_matter": 0.0,
+            "ndf_percent": 5.008423045183008e-07,
+            "forage_ndf_percent": 30.000000500842305,
+            "fat_percent": 4.895660730818944
+          },
+          "report": {
+            "is_valid_heifer_ration": false,
+            "is_valid_cow_ration": false,
+            "total_energy_acceptable": false,
+            "maintenance_energy_acceptable": true,
+            "lactation_energy_acceptable": false,
+            "growth_energy_acceptable": true,
+            "metabolizable_protein_acceptable": false,
+            "calcium_acceptable": true,
+            "phosphorus_acceptable": true,
+            "dry_matter_acceptable": true,
+            "ndf_percent_acceptable": true,
+            "forage_ndf_percent_acceptable": true,
+            "fat_percent_acceptable": false
+          }
+        }
+      },
+      "status": "estagnacao",
+      "converged": false,
+      "seconds": 0.34070630000042,
+      "multipliers": null,
+      "active": [
+        "min_44",
+        "min_50",
+        "NE_total_constraint",
+        "protein_constraint_lower",
+        "NDF_constraint_upper"
+      ]
+    }
+  },
+  "kind": "price",
+  "parameter": 4,
+  "old": 0.01,
+  "new": 0.012,
+  "percent": 20,
+  "warning_messages": []
+}

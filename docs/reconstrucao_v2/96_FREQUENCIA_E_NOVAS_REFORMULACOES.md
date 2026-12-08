@@ -1,0 +1,7 @@
+# Frequência de reformulação
+
+SimulationEngine._execute_ration_planning chama a formulação quando current_date ≥ next_ration_reformulation e agenda a próxima data somando o intervalo. SimulationEngine._execute_daily_animal_operations também pode reformular após falha de atendimento diário. A Etapa 05A usou animals_only e intervalo de 30 dias. Por isso, as três janelas repetiram o problema inicial e avançaram a biologia nativa sem novas formulações.
+
+HerdManager.formulate_rations limpa e reagrupa os animais, pula currais vazios, carrega os IDs previstos por categoria e chama a via específica de bezerros ou a otimização do curral. Mudanças de peso, categoria e exigências após atualizações diárias alteram o problema quando há nova formulação. Um ingrediente diferente muda a configuração no próximo preparo. Pen._attempt_formulation recebe a dieta anterior e a seleção pode preservar dieta anterior ou aplicar dieta definida pelo usuário em caso de falha, de acordo com o modo.
+
+No cenário de três dias de intervalo, a janela de sete dias alcançou as formulações de 1, 4 e 7 de janeiro. O arquivo de entrada de cada tentativa registra o instante, dados do curral, oferta, requisitos, x0 e limites. A identificação de problema distinto usa assinatura ordenada da instância, excluindo x0. A janela de um dia está contida na de sete dias e suas observações não contam duas vezes. [Código do motor](../../RUFAS/simulation_engine.py#L713) · [Agrupamento e seleção](../../RUFAS/biophysical/animal/herd_manager.py#L1955) · [Resultados](etapa05b/resultados/7d/resumo.json).

@@ -1,0 +1,11 @@
+# Telemetria e reprodução
+
+Cada JSON de instância inclui SHA-256 da captura, grupo de desenvolvimento ou validação, protocolo executado, cinco repetições por método, resultado completo da primeira repetição, tempos, resíduos, limites, parecer e contagens. O CSV de resumo permite filtrar por método e estado. O CSV de iterações contém os mesmos campos da trajetória principal, com vetores e estruturas em células JSON.
+
+O traço SLP inclui fase, ponto corrente, direção LP, eventual projeção na caixa, custo previsto e efetivo, resíduos atuais, previstos, observados e arredondados, Jacobiano, diferença entre derivadas, raio atual e seguinte, status HiGHS, tempo interno, folgas artificiais, decisão e custo do incumbente. Os nomes das linhas estão no JSON. O motivo de término do método externo é separado do status do LP. `evaluations` conta vetores de resíduos avaliados dentro de `optimize`, incluindo sondas e arredondamento. Reconstrução afim, validação final e parecer individual são operações adicionais. `highs_internal_iterations` soma `nit` dos LPs, separado das iterações SLP.
+
+A prova de independência vem do código, dos testes com a interface não linear bloqueada, e das contagens zero para SLSQP e Trust-Constr dentro da rotina SLP. O comando de comparação invoca as referências separadamente, sem passar seus vetores ao SLP.
+
+Somando o traço de uma repetição por caso, o SLP fez 768 chamadas HiGHS, resolveu todos esses LPs, fez 941 iterações internas e 10.714 avaliações vetoriais. Foram 481 iterações elásticas, 170 aceites, 598 rejeições, seis cruzamentos de ramo e quatro cruzamentos aceitos. Na fase de custo, 134 candidatas foram rejeitadas por inviabilidade nas funções originais. Os JSONs incluem todas as cinco medições por método em cada caso. [CSV do traço](etapa03/experimento/iteracoes.csv) · [Diagnósticos](etapa03/experimento/diagnosticos.json)
+
+A pasta de saída precisa ser nova e cada instância é escrita após a execução, para preservar os resultados já produzidos se houver interrupção. O arquivo de ambiente inclui versões, opções, repetições e hashes do código e dos problemas. Os arquivos agregados são definidos depois de completar os casos. [Ambiente](etapa03/experimento/ambiente.json) · [Registro de andamento](etapa03/ACOMPANHAMENTO.md)

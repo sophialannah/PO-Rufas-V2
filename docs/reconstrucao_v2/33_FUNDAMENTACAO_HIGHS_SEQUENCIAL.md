@@ -1,0 +1,7 @@
+# Fundamentação da PL sequencial para estudo posterior
+
+Em uma vizinhança diferenciável de um ponto \(x_k\), a função \(g_j(x_k+d)\) pode ser aproximada por \(g_j(x_k)+\nabla g_j(x_k)^\top d\). \(x_k\) é a dieta do iterado e \(d\) a mudança proposta em kg MS. O gradiente contém sensibilidades locais do fornecimento ou do resíduo a cada ingrediente. Quando essas aproximações entram como desigualdades, o custo e as margens de caixa permanecem lineares, e HiGHS pode resolver o subproblema. Um limite \(\lVert d\rVert_\infty\le\Delta\) restringe a distância dos pontos considerados.
+
+Para que a direção seja aceita, é preciso reavaliar \(x_k+d\) nos limites físicos e em todos os callbacks originais, em suas unidades e no vetor arredondado quando aplicável. O erro de primeira ordem pode ser grande próximo aos limiares NRC e aos ramos da proteína. Uma direção que reduz o custo linear e viola uma função original requer redução do raio, rejeição ou um procedimento documentado de recuperação de viabilidade. A solução obtida no LP descreve somente o subproblema local. Para usar uma relaxação como limite inferior, é necessário conservar as linhas afins e equivalentes e provar que a região relaxada contém a região original.
+
+A etapa atual executou exclusivamente programação não linear. Uma eventual PL sequencial deve primeiro ser validada nas mesmas instâncias congeladas, com o mesmo critério externo. O caso NRC com dieta definida tem uma prova de inviabilidade na caixa por Ca, que nenhuma técnica de solução pode superar mantendo os dados originais.

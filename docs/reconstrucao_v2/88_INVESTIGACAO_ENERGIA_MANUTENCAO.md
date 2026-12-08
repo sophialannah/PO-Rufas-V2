@@ -1,0 +1,15 @@
+# Investigação da energia de manutenção
+
+Os nove diagnósticos das Etapas 04 e 04B pertencem ao freestall NASEM. NutritionSupplyCalculator.calculate_nutrient_supply atribui zero a maintenance_energy e growth_energy nesse ramo. Calcula separadamente EM e energia líquida NASEM no campo lactation_energy. RationOptimizer.NASEM_net_energy_constraint compara a energia líquida NASEM à exigência total. NutritionEvaluator._calculate_activity_maintenance_energy_supplied ainda subtrai manutenção e atividade da oferta específica de manutenção. Assim, no replay histórico, a folga é exatamente 0 − (manutenção + atividade). Os três currais repetem −7,44617, −12,02680 e −11,94370 Mcal/animal/dia, respectivamente, em todos os métodos. A oferta zerada nessa representação comprova a origem do diagnóstico, sem demonstrar insuficiência biológica da dieta.
+
+| Etapa | Fonte | Operação e contexto |
+|---|---|---|
+| Exigência, antes de formular | Animal.calculate_nutrition_requirements e NRCRequirementsCalculator._calculate_maintenance_energy_requirements | Para vacas NRC, 0,08 × (peso − concepto)^0,75. Para novilhas, a fórmula depende também de condição corporal e temperatura. A atividade é calculada à parte. Unidade Mcal/animal/dia. |
+| Agregação | Pen.average_nutrition_requirements e Pen.set_animal_nutritional_requirements | Média dos requisitos dos animais do curral. O solver recebe peso médio e demais parâmetros agregados. |
+| Restrição e solução | RationOptimizer.NE_maintenance_and_activity_constraint, ou NASEM_net_energy_constraint | NRC usa Σ xᵢ ELmᵢ − (manutenção + atividade). NASEM usa EL total menos exigência total. EM deriva de energia digestível ajustada e é entrada para calcular EL, com conversões dependentes do ingrediente. |
+| Processamento e seleção | RationOptimizer.make_ration_from_solution e Pen._finalize_ration_outcome | Vetor em kg MS a seis casas, seleção nativa e possibilidade de dieta anterior. O observador registra vetor, custo e resíduos sem publicar sua candidata. |
+| Distribuição | Pen.set_animal_nutritional_supply | Recalcula suprimento com peso, CH₄ e N urinário individuais. Atualiza MS e P de cada animal. |
+| Uso diário | Animal._daily_digestive_system_update e HerdManager.collect_daily_feed_request | Usa o suprimento da dieta nativa no balanço animal. O pedido agregado é a massa simulada, sem medida física de ingestão. |
+| Parecer | NutritionEvaluator._calculate_activity_maintenance_energy_supplied | Compara o suprimento médio recalculado e os requisitos médios. O replay reconstitui ofertas individuais e o parecer agregado do curral. |
+
+No NRC de um dia, a dieta nativa do curral em crescimento teve oferta de 7,047234 e exigência de 6,847407 Mcal, folga de +0,199827. Na candidata HiGHS, a folga individual agregada foi −2,90 × 10⁻⁷ Mcal. A tolerância matemática e a comparação exata do parecer diferem. Esse caso é distinto dos zeros estruturais NASEM. [Valores históricos](etapa05a/evidencias/consolidado.json) · [Valores NRC por tentativa](etapa05a/evidencias/1d/grupo-000-tentativa-00-resultado.json).

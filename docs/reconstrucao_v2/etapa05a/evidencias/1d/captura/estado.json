@@ -1,0 +1,2334 @@
+{
+  "transactions": [],
+  "groups": [
+    {
+      "date": "2013-01-01",
+      "day": 0,
+      "pen": 1,
+      "animals": 82,
+      "attempts": [
+        {
+          "instance": {
+            "scipy": "1.18.1",
+            "method": "SLSQP",
+            "solver_options_passed": {},
+            "slsqp_defaults": {
+              "ftol": 1e-06,
+              "maxiter": 100,
+              "eps": 1.4901161193847656e-08
+            },
+            "standard": "NRC",
+            "category": "GROWING",
+            "body_weight_kg": 350.37368617371885,
+            "enteric_methane_g": null,
+            "urine_nitrogen_kg": null,
+            "requirements": {
+              "maintenance_energy": 6.84740650244517,
+              "growth_energy": 0.0,
+              "pregnancy_energy": 0.1073466288399588,
+              "lactation_energy": 0.0,
+              "metabolizable_protein": 283.15052240667666,
+              "calcium": 5.811162351597008,
+              "phosphorus": 6.722422322823184,
+              "process_based_phosphorus": 0.0,
+              "dry_matter": 7.407965908894033,
+              "activity_energy": 0.0,
+              "essential_amino_acids": {
+                "histidine": 0.0,
+                "isoleucine": 0.0,
+                "leucine": 0.0,
+                "lysine": 0.0,
+                "methionine": 0.0,
+                "phenylalanine": 0.0,
+                "threonine": 0.0,
+                "thryptophan": 0.0,
+                "valine": 0.0
+              }
+            },
+            "initial_dmi_kg": 7.407965908894033,
+            "initial_protein_g": 283.15052240667666,
+            "dmi_constraint_fraction": 0.3,
+            "feeds": [
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 44,
+                  "Fd_Category": "ENERGY_SOURCE",
+                  "feed_type": "CONC",
+                  "DM": 88.1,
+                  "ash": 1.5,
+                  "CP": 9.4,
+                  "N_A": 23.9,
+                  "N_B": 72.5,
+                  "N_C": 3.6,
+                  "Kd": 4.9,
+                  "dRUP": 90,
+                  "ADICP": 0.3,
+                  "NDICP": 0.7,
+                  "ADF": 3.4,
+                  "NDF": 9.5,
+                  "lignin": 0.9,
+                  "starch": 70.367,
+                  "EE": 4.2,
+                  "calcium": 0.04,
+                  "phosphorus": 0.3,
+                  "magnesium": 0.12,
+                  "potassium": 0.42,
+                  "sodium": 0.02,
+                  "chlorine": 0.08,
+                  "sulfur": 0.1,
+                  "is_fat": false,
+                  "is_wetforage": false,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 88.69,
+                  "DE": 3.85,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.005,
+                  "purchase_cost": 0.5,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 76.1,
+                  "PAF": 1.0
+                }
+              },
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 50,
+                  "Fd_Category": "GRAIN_CROP_FORAGE",
+                  "feed_type": "FORAGE",
+                  "DM": 23.5,
+                  "ash": 4.8,
+                  "CP": 9.7,
+                  "N_A": 57.8,
+                  "N_B": 23.7,
+                  "N_C": 18.5,
+                  "Kd": 4.0,
+                  "dRUP": 70,
+                  "ADICP": 0.9,
+                  "NDICP": 1.4,
+                  "ADF": 34.1,
+                  "NDF": 54.1,
+                  "lignin": 3.5,
+                  "starch": 30.176,
+                  "EE": 2.5,
+                  "calcium": 0.29,
+                  "phosphorus": 0.24,
+                  "magnesium": 0.19,
+                  "potassium": 1.3,
+                  "sodium": 0.01,
+                  "chlorine": 0.3,
+                  "sulfur": 0.14,
+                  "is_fat": false,
+                  "is_wetforage": true,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 65.6,
+                  "DE": 2.87,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.0001,
+                  "purchase_cost": 0.01,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 30.3,
+                  "PAF": 1.0
+                }
+              },
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 95,
+                  "Fd_Category": "GRASS_LEGUME_FORAGE",
+                  "feed_type": "FORAGE",
+                  "DM": 84.7,
+                  "ash": 7.9,
+                  "CP": 13.3,
+                  "N_A": 31.0,
+                  "N_B": 52.1,
+                  "N_C": 16.9,
+                  "Kd": 7.25,
+                  "dRUP": 60,
+                  "ADICP": 1.3,
+                  "NDICP": 4.4,
+                  "ADF": 42.1,
+                  "NDF": 62.5,
+                  "lignin": 5.5,
+                  "starch": 2.535,
+                  "EE": 2.3,
+                  "calcium": 0.73,
+                  "phosphorus": 0.27,
+                  "magnesium": 0.21,
+                  "potassium": 2.09,
+                  "sodium": 0.1,
+                  "chlorine": 0.71,
+                  "sulfur": 0.29,
+                  "is_fat": false,
+                  "is_wetforage": false,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 57.05,
+                  "DE": 2.55,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.0001,
+                  "purchase_cost": 0.01,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 18.4,
+                  "PAF": 1.0
+                }
+              },
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 104,
+                  "Fd_Category": "GRASS_LEGUME_FORAGE",
+                  "feed_type": "FORAGE",
+                  "DM": 43.3,
+                  "ash": 10.8,
+                  "CP": 19.0,
+                  "N_A": 58.1,
+                  "N_B": 34.2,
+                  "N_C": 7.7,
+                  "Kd": 10.4,
+                  "dRUP": 65,
+                  "ADICP": 1.7,
+                  "NDICP": 2.7,
+                  "ADF": 35.4,
+                  "NDF": 47.0,
+                  "lignin": 7.3,
+                  "starch": 2.097,
+                  "EE": 2.1,
+                  "calcium": 1.14,
+                  "phosphorus": 0.34,
+                  "magnesium": 0.28,
+                  "potassium": 2.88,
+                  "sodium": 0.01,
+                  "chlorine": 0.6,
+                  "sulfur": 0.25,
+                  "is_fat": false,
+                  "is_wetforage": true,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 55.28,
+                  "DE": 2.55,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.0001,
+                  "purchase_cost": 0.01,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 23.8,
+                  "PAF": 1.0
+                }
+              },
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 110,
+                  "Fd_Category": "GRASS_LEGUME_FORAGE",
+                  "feed_type": "FORAGE",
+                  "DM": 42.9,
+                  "ash": 10.8,
+                  "CP": 21.9,
+                  "N_A": 57.3,
+                  "N_B": 35.3,
+                  "N_C": 7.4,
+                  "Kd": 12.2,
+                  "dRUP": 65,
+                  "ADICP": 1.8,
+                  "NDICP": 3.1,
+                  "ADF": 35.2,
+                  "NDF": 43.2,
+                  "lignin": 7.3,
+                  "starch": 1.973,
+                  "EE": 2.2,
+                  "calcium": 1.36,
+                  "phosphorus": 0.35,
+                  "magnesium": 0.28,
+                  "potassium": 3.0,
+                  "sodium": 0.02,
+                  "chlorine": 0.61,
+                  "sulfur": 0.28,
+                  "is_fat": false,
+                  "is_wetforage": true,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 56.75,
+                  "DE": 2.65,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.0001,
+                  "purchase_cost": 0.01,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 25.0,
+                  "PAF": 1.0
+                }
+              }
+            ],
+            "quantity_units": "kg MS/animal/dia",
+            "price_units": "UM/kg MS",
+            "constraints": [
+              {
+                "name": "NE_maintenance_and_activity_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "NE_growth_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "calcium_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "phosphorus_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "protein_constraint_lower",
+                "type": "ineq"
+              },
+              {
+                "name": "protein_constraint_upper",
+                "type": "ineq"
+              },
+              {
+                "name": "NDF_constraint_lower",
+                "type": "ineq"
+              },
+              {
+                "name": "NDF_constraint_upper",
+                "type": "ineq"
+              },
+              {
+                "name": "forage_NDF_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "fat_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "DMI_constraint_upper",
+                "type": "ineq"
+              },
+              {
+                "name": "DMI_constraint_lower",
+                "type": "ineq"
+              }
+            ],
+            "x0": [
+              1.0,
+              2.4373090607513834,
+              5.512650768804697,
+              3.835860132471499,
+              9.218681499315618
+            ],
+            "bounds": [
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ]
+          },
+          "result": {
+            "x": [
+              4.440892098500626e-16,
+              0.09416762251533803,
+              0.22129186887414473,
+              0.15337282728142737,
+              4.716743817554915
+            ],
+            "fun": 0.051855761362258466,
+            "jac": [
+              0.5,
+              0.01000000024214387,
+              0.01000000024214387,
+              0.01000000024214387,
+              0.01000000024214387
+            ],
+            "nit": 4,
+            "nfev": 24,
+            "njev": 4,
+            "status": 0,
+            "message": "Optimization terminated successfully",
+            "success": true,
+            "multipliers": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.010000000242143729
+            ]
+          },
+          "elapsed_seconds": 0.014239099999940663
+        }
+      ],
+      "previous_ration": {},
+      "user_defined": false,
+      "native_application_feed_order": [
+        44,
+        50,
+        95,
+        104,
+        110
+      ],
+      "application": {
+        "ration": {
+          "44": 0.0,
+          "50": 0.094168,
+          "95": 0.221292,
+          "104": 0.153373,
+          "110": 4.716744
+        },
+        "animals": [
+          {
+            "body_weight": 221.4622736604794,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 401.1210643649607,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 336.3836054289585,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 202.4487433518021,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 438.23037346074216,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 335.23048060358474,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 159.15306950860753,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 176.44413749246388,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 311.75541435583284,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 192.13925470330378,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 123.26844613018729,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 391.6249107718472,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 127.03283343144312,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 142.6052483813285,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 281.78394488633194,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 350.1186011984891,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 95.00703919945514,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 306.50759420749375,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 394.7487527369361,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 391.85417237573324,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 115.91700316676082,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 177.7829616539635,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 121.16543466593826,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 143.46840988352747,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 186.91203025367375,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 90.8007192487334,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 218.6898071932503,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 197.5042553734252,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 119.90646096095409,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 171.64039034051603,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 115.41749163929026,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 153.7257491363569,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 134.73818941634192,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 329.72378683398347,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 372.13695690533746,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 309.41221531221396,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 339.39851120501964,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 310.4823992088742,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 329.9510892667399,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 332.80435128888894,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 165.9059554760858,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 282.74188977625926,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 276.76166995413195,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 349.81924648068275,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 528.0477793449553,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 402.11782714645256,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 363.54164220426344,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 505.96617842754074,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 488.750997114078,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 483.82724392469754,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 541.481446500252,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 465.8199567150158,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 379.0303338672423,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 460.7129703616862,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 516.4638656928324,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 466.3887161238858,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 481.9312765335319,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 470.2570728556769,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 522.6983865761454,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 540.987455035234,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 561.3461405519154,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 414.1521422084681,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 581.924174995681,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 424.9987946575402,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 357.5277188428686,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 559.0644562311561,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 435.65851531970145,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 471.23432210709086,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 369.9158056628415,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 508.1087168758789,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 506.7667094934089,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 491.6455659696086,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 444.1439205238567,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 528.0154769364174,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 390.4360590144815,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 415.4493514828942,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 465.6745857298334,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 428.28035680208137,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 406.6116077546999,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 439.4458705353271,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 663.9864664330379,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 522.5054248017329,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          }
+        ],
+        "requirements": {
+          "maintenance_energy": 6.84740650244517,
+          "growth_energy": 0.0,
+          "pregnancy_energy": 0.1073466288399588,
+          "lactation_energy": 0.0,
+          "metabolizable_protein": 283.15052240667666,
+          "calcium": 5.811162351597008,
+          "phosphorus": 6.722422322823184,
+          "process_based_phosphorus": 0.0,
+          "dry_matter": 7.407965908894033,
+          "activity_energy": 0.0,
+          "essential_amino_acids": {
+            "histidine": 0.0,
+            "isoleucine": 0.0,
+            "leucine": 0.0,
+            "lysine": 0.0,
+            "methionine": 0.0,
+            "phenylalanine": 0.0,
+            "threonine": 0.0,
+            "thryptophan": 0.0,
+            "valine": 0.0
+          }
+        },
+        "average_supply": {
+          "metabolizable_energy": 11.528770155100004,
+          "maintenance_energy": 7.047233967238076,
+          "lactation_energy": 7.119465789035301,
+          "growth_energy": 4.0492604994235135,
+          "metabolizable_protein": 391.3301990554331,
+          "calcium": 20.335406820000046,
+          "phosphorus": 11.426280831999984,
+          "dry_matter": 5.185577000000007,
+          "wet_matter": 12.01093195746855,
+          "ndf_supply": 2.298971106000003,
+          "forage_ndf_supply": 2.298971106000003,
+          "fat_supply": 0.11443311700000007,
+          "crude_protein": 1.100673938,
+          "adf_supply": 1.8398631500000018,
+          "digestible_energy_supply": 13.72502951000001,
+          "tdn_supply": 2.949558108399999,
+          "lignin_supply": 0.37098548100000084,
+          "ash_supply": 0.5479747680000007,
+          "potassium_supply": 0.15176864919999977,
+          "starch_supply": 0.1303034788099999,
+          "byproduct_supply": 0.0,
+          "nitrogen_supply": 0.17610783008
+        }
+      },
+      "applied_ration": {
+        "44": 0.0,
+        "50": 0.094168,
+        "95": 0.221292,
+        "104": 0.153373,
+        "110": 4.716744
+      },
+      "applied_evaluation": {
+        "total_energy": null,
+        "maintenance_energy": 0.19982746479290547,
+        "lactation_energy": null,
+        "growth_energy": 4.0492604994235135,
+        "metabolizable_protein": 0.0,
+        "calcium": 14.524244468403037,
+        "phosphorus": 4.7038585091768,
+        "dry_matter": 0.0,
+        "ndf_percent": 0.0,
+        "forage_ndf_percent": 29.333949838176153,
+        "fat_percent": 4.793242352779645
+      },
+      "approved": false,
+      "selection": "solver"
+    },
+    {
+      "date": "2013-01-01",
+      "day": 0,
+      "pen": 2,
+      "animals": 20,
+      "attempts": [
+        {
+          "instance": {
+            "scipy": "1.18.1",
+            "method": "SLSQP",
+            "solver_options_passed": {},
+            "slsqp_defaults": {
+              "ftol": 1e-06,
+              "maxiter": 100,
+              "eps": 1.4901161193847656e-08
+            },
+            "standard": "NRC",
+            "category": "CLOSE_UP",
+            "body_weight_kg": 690.4604302263267,
+            "enteric_methane_g": null,
+            "urine_nitrogen_kg": null,
+            "requirements": {
+              "maintenance_energy": 10.212389764610275,
+              "growth_energy": 0.35020970936627666,
+              "pregnancy_energy": 3.59914784148907,
+              "lactation_energy": 0.0,
+              "metabolizable_protein": 789.8937895687692,
+              "calcium": 19.590871448594136,
+              "phosphorus": 16.269837685849257,
+              "process_based_phosphorus": 0.0,
+              "dry_matter": 12.421390863242449,
+              "activity_energy": 0.01455843072471567,
+              "essential_amino_acids": {
+                "histidine": 0.0,
+                "isoleucine": 0.0,
+                "leucine": 0.0,
+                "lysine": 0.0,
+                "methionine": 0.0,
+                "phenylalanine": 0.0,
+                "threonine": 0.0,
+                "thryptophan": 0.0,
+                "valine": 0.0
+              }
+            },
+            "initial_dmi_kg": 12.421390863242449,
+            "initial_protein_g": 789.8937895687692,
+            "dmi_constraint_fraction": 0.3,
+            "feeds": [
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 44,
+                  "Fd_Category": "ENERGY_SOURCE",
+                  "feed_type": "CONC",
+                  "DM": 88.1,
+                  "ash": 1.5,
+                  "CP": 9.4,
+                  "N_A": 23.9,
+                  "N_B": 72.5,
+                  "N_C": 3.6,
+                  "Kd": 4.9,
+                  "dRUP": 90,
+                  "ADICP": 0.3,
+                  "NDICP": 0.7,
+                  "ADF": 3.4,
+                  "NDF": 9.5,
+                  "lignin": 0.9,
+                  "starch": 70.367,
+                  "EE": 4.2,
+                  "calcium": 0.04,
+                  "phosphorus": 0.3,
+                  "magnesium": 0.12,
+                  "potassium": 0.42,
+                  "sodium": 0.02,
+                  "chlorine": 0.08,
+                  "sulfur": 0.1,
+                  "is_fat": false,
+                  "is_wetforage": false,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 88.69,
+                  "DE": 3.85,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.005,
+                  "purchase_cost": 0.5,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 76.1,
+                  "PAF": 1.0
+                }
+              },
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 50,
+                  "Fd_Category": "GRAIN_CROP_FORAGE",
+                  "feed_type": "FORAGE",
+                  "DM": 23.5,
+                  "ash": 4.8,
+                  "CP": 9.7,
+                  "N_A": 57.8,
+                  "N_B": 23.7,
+                  "N_C": 18.5,
+                  "Kd": 4.0,
+                  "dRUP": 70,
+                  "ADICP": 0.9,
+                  "NDICP": 1.4,
+                  "ADF": 34.1,
+                  "NDF": 54.1,
+                  "lignin": 3.5,
+                  "starch": 30.176,
+                  "EE": 2.5,
+                  "calcium": 0.29,
+                  "phosphorus": 0.24,
+                  "magnesium": 0.19,
+                  "potassium": 1.3,
+                  "sodium": 0.01,
+                  "chlorine": 0.3,
+                  "sulfur": 0.14,
+                  "is_fat": false,
+                  "is_wetforage": true,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 65.6,
+                  "DE": 2.87,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.0001,
+                  "purchase_cost": 0.01,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 30.3,
+                  "PAF": 1.0
+                }
+              },
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 95,
+                  "Fd_Category": "GRASS_LEGUME_FORAGE",
+                  "feed_type": "FORAGE",
+                  "DM": 84.7,
+                  "ash": 7.9,
+                  "CP": 13.3,
+                  "N_A": 31.0,
+                  "N_B": 52.1,
+                  "N_C": 16.9,
+                  "Kd": 7.25,
+                  "dRUP": 60,
+                  "ADICP": 1.3,
+                  "NDICP": 4.4,
+                  "ADF": 42.1,
+                  "NDF": 62.5,
+                  "lignin": 5.5,
+                  "starch": 2.535,
+                  "EE": 2.3,
+                  "calcium": 0.73,
+                  "phosphorus": 0.27,
+                  "magnesium": 0.21,
+                  "potassium": 2.09,
+                  "sodium": 0.1,
+                  "chlorine": 0.71,
+                  "sulfur": 0.29,
+                  "is_fat": false,
+                  "is_wetforage": false,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 57.05,
+                  "DE": 2.55,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.0001,
+                  "purchase_cost": 0.01,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 18.4,
+                  "PAF": 1.0
+                }
+              },
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 104,
+                  "Fd_Category": "GRASS_LEGUME_FORAGE",
+                  "feed_type": "FORAGE",
+                  "DM": 43.3,
+                  "ash": 10.8,
+                  "CP": 19.0,
+                  "N_A": 58.1,
+                  "N_B": 34.2,
+                  "N_C": 7.7,
+                  "Kd": 10.4,
+                  "dRUP": 65,
+                  "ADICP": 1.7,
+                  "NDICP": 2.7,
+                  "ADF": 35.4,
+                  "NDF": 47.0,
+                  "lignin": 7.3,
+                  "starch": 2.097,
+                  "EE": 2.1,
+                  "calcium": 1.14,
+                  "phosphorus": 0.34,
+                  "magnesium": 0.28,
+                  "potassium": 2.88,
+                  "sodium": 0.01,
+                  "chlorine": 0.6,
+                  "sulfur": 0.25,
+                  "is_fat": false,
+                  "is_wetforage": true,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 55.28,
+                  "DE": 2.55,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.0001,
+                  "purchase_cost": 0.01,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 23.8,
+                  "PAF": 1.0
+                }
+              },
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 110,
+                  "Fd_Category": "GRASS_LEGUME_FORAGE",
+                  "feed_type": "FORAGE",
+                  "DM": 42.9,
+                  "ash": 10.8,
+                  "CP": 21.9,
+                  "N_A": 57.3,
+                  "N_B": 35.3,
+                  "N_C": 7.4,
+                  "Kd": 12.2,
+                  "dRUP": 65,
+                  "ADICP": 1.8,
+                  "NDICP": 3.1,
+                  "ADF": 35.2,
+                  "NDF": 43.2,
+                  "lignin": 7.3,
+                  "starch": 1.973,
+                  "EE": 2.2,
+                  "calcium": 1.36,
+                  "phosphorus": 0.35,
+                  "magnesium": 0.28,
+                  "potassium": 3.0,
+                  "sodium": 0.02,
+                  "chlorine": 0.61,
+                  "sulfur": 0.28,
+                  "is_fat": false,
+                  "is_wetforage": true,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 56.75,
+                  "DE": 2.65,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.0001,
+                  "purchase_cost": 0.01,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 25.0,
+                  "PAF": 1.0
+                }
+              }
+            ],
+            "quantity_units": "kg MS/animal/dia",
+            "price_units": "UM/kg MS",
+            "constraints": [
+              {
+                "name": "NE_maintenance_and_activity_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "NE_growth_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "calcium_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "phosphorus_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "protein_constraint_lower",
+                "type": "ineq"
+              },
+              {
+                "name": "protein_constraint_upper",
+                "type": "ineq"
+              },
+              {
+                "name": "NDF_constraint_lower",
+                "type": "ineq"
+              },
+              {
+                "name": "NDF_constraint_upper",
+                "type": "ineq"
+              },
+              {
+                "name": "forage_NDF_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "fat_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "DMI_constraint_upper",
+                "type": "ineq"
+              },
+              {
+                "name": "DMI_constraint_lower",
+                "type": "ineq"
+              }
+            ],
+            "x0": [
+              1.0,
+              5.08240891592894,
+              8.79326255146476,
+              8.640269344285882,
+              2.7624740282204097
+            ],
+            "bounds": [
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ]
+          },
+          "result": {
+            "x": [
+              1.3049973414102039e-14,
+              1.7238161909304832,
+              3.652633751016765e-14,
+              2.0547804102303975e-13,
+              8.71485039544645
+            ],
+            "fun": 0.10438666586377827,
+            "jac": [
+              0.5000000000000001,
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "nit": 25,
+            "nfev": 150,
+            "njev": 25,
+            "status": 0,
+            "message": "Optimization terminated successfully",
+            "success": true,
+            "multipliers": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.00012880035423706678,
+              0.0,
+              0.0,
+              0.0006232970241626924,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "elapsed_seconds": 0.08070640000005369
+        }
+      ],
+      "previous_ration": {},
+      "user_defined": false,
+      "native_application_feed_order": [
+        44,
+        50,
+        95,
+        104,
+        110
+      ],
+      "application": {
+        "ration": {
+          "44": 0.0,
+          "50": 1.723816,
+          "95": 0.0,
+          "104": 0.0,
+          "110": 8.71485
+        },
+        "animals": [
+          {
+            "body_weight": 612.8101033995985,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 699.8860151517447,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 620.4726863865916,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 545.6170178294441,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 546.9391834117467,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 615.6714563222193,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 676.4119069317719,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 650.4932460453579,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 782.9809685848794,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 657.9063542488361,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 744.9384692399111,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 791.1291983598052,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 711.5563627039676,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 772.9040227664303,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 730.9480478643659,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 613.6873161284469,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 737.881909272965,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 853.1143290879224,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 747.421775012584,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 696.4382357779454,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          }
+        ],
+        "requirements": {
+          "maintenance_energy": 10.212389764610275,
+          "growth_energy": 0.35020970936627666,
+          "pregnancy_energy": 3.59914784148907,
+          "lactation_energy": 0.0,
+          "metabolizable_protein": 789.8937895687692,
+          "calcium": 19.590871448594136,
+          "phosphorus": 16.269837685849257,
+          "process_based_phosphorus": 0.0,
+          "dry_matter": 12.421390863242449,
+          "activity_energy": 0.01455843072471567,
+          "essential_amino_acids": {
+            "histidine": 0.0,
+            "isoleucine": 0.0,
+            "leucine": 0.0,
+            "lysine": 0.0,
+            "methionine": 0.0,
+            "phenylalanine": 0.0,
+            "threonine": 0.0,
+            "thryptophan": 0.0,
+            "valine": 0.0
+          }
+        },
+        "average_supply": {
+          "metabolizable_energy": 23.624721764199993,
+          "maintenance_energy": 14.56201631483646,
+          "lactation_energy": 14.624832860232596,
+          "growth_energy": 8.489927812103293,
+          "metabolizable_protein": 790.1670152589443,
+          "calcium": 37.05630792,
+          "phosphorus": 22.169045375999993,
+          "dry_matter": 10.438666000000003,
+          "wet_matter": 27.649722898378222,
+          "ndf_supply": 4.697399656000001,
+          "forage_ndf_supply": 4.697399656000001,
+          "fat_supply": 0.23482210000000006,
+          "crude_protein": 2.0757623020000007,
+          "adf_supply": 3.655448456000001,
+          "digestible_energy_supply": 28.041704419999984,
+          "tdn_supply": 6.0765006710000025,
+          "lignin_supply": 0.6965176100000003,
+          "ash_supply": 1.0239469680000004,
+          "potassium_supply": 0.2838551080000001,
+          "starch_supply": 0.6921227066599998,
+          "byproduct_supply": 0.0,
+          "nitrogen_supply": 0.3321219683200001
+        }
+      },
+      "applied_ration": {
+        "44": 0.0,
+        "50": 1.723816,
+        "95": 0.0,
+        "104": 0.0,
+        "110": 8.71485
+      },
+      "applied_evaluation": {
+        "total_energy": null,
+        "maintenance_energy": 4.33506811950147,
+        "lactation_energy": null,
+        "growth_energy": 8.139718102737016,
+        "metabolizable_protein": 0.0,
+        "calcium": 17.465436471405866,
+        "phosphorus": 5.899207690150735,
+        "dry_matter": 0.0,
+        "ndf_percent": 0.0,
+        "forage_ndf_percent": 29.999999578490197,
+        "fat_percent": 4.750458727197518
+      },
+      "approved": false,
+      "selection": "solver"
+    },
+    {
+      "date": "2013-01-01",
+      "day": 0,
+      "pen": 3,
+      "animals": 76,
+      "attempts": [
+        {
+          "instance": {
+            "scipy": "1.18.1",
+            "method": "SLSQP",
+            "solver_options_passed": {},
+            "slsqp_defaults": {
+              "ftol": 1e-06,
+              "maxiter": 100,
+              "eps": 1.4901161193847656e-08
+            },
+            "standard": "NRC",
+            "category": "LAC_COW",
+            "body_weight_kg": 632.3039290330852,
+            "enteric_methane_g": null,
+            "urine_nitrogen_kg": null,
+            "requirements": {
+              "maintenance_energy": 10.044666609092559,
+              "growth_energy": 0.4861444783003782,
+              "pregnancy_energy": 0.3135575095405326,
+              "lactation_energy": 31.448122133059535,
+              "metabolizable_protein": 2843.456937966303,
+              "calcium": 72.7071609827518,
+              "phosphorus": 65.76085204612939,
+              "process_based_phosphorus": 0.0,
+              "dry_matter": 25.874660753542745,
+              "activity_energy": 0.017073059672858302,
+              "essential_amino_acids": {
+                "histidine": 0.0,
+                "isoleucine": 0.0,
+                "leucine": 0.0,
+                "lysine": 0.0,
+                "methionine": 0.0,
+                "phenylalanine": 0.0,
+                "threonine": 0.0,
+                "thryptophan": 0.0,
+                "valine": 0.0
+              }
+            },
+            "initial_dmi_kg": 25.874660753542745,
+            "initial_protein_g": 2843.456937966303,
+            "dmi_constraint_fraction": 0.3,
+            "feeds": [
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 23,
+                  "Fd_Category": "BY_PRODUCT_OTHER",
+                  "feed_type": "CONC",
+                  "DM": 90.2,
+                  "ash": 2.5,
+                  "CP": 95.5,
+                  "N_A": 10.1,
+                  "N_B": 60.9,
+                  "N_C": 29.0,
+                  "Kd": 1.9,
+                  "dRUP": 80,
+                  "ADICP": 0.0,
+                  "NDICP": 0.0,
+                  "ADF": 0.0,
+                  "NDF": 0.0,
+                  "lignin": 0.0,
+                  "starch": 0.0,
+                  "EE": 1.2,
+                  "calcium": 0.3,
+                  "phosphorus": 0.3,
+                  "magnesium": 0.03,
+                  "potassium": 0.33,
+                  "sodium": 0.4,
+                  "chlorine": 0.33,
+                  "sulfur": 0.77,
+                  "is_fat": false,
+                  "is_wetforage": false,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 65.86,
+                  "DE": 3.76,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.001,
+                  "purchase_cost": 0.1,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 0.8,
+                  "PAF": 1.0
+                }
+              },
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 44,
+                  "Fd_Category": "ENERGY_SOURCE",
+                  "feed_type": "CONC",
+                  "DM": 88.1,
+                  "ash": 1.5,
+                  "CP": 9.4,
+                  "N_A": 23.9,
+                  "N_B": 72.5,
+                  "N_C": 3.6,
+                  "Kd": 4.9,
+                  "dRUP": 90,
+                  "ADICP": 0.3,
+                  "NDICP": 0.7,
+                  "ADF": 3.4,
+                  "NDF": 9.5,
+                  "lignin": 0.9,
+                  "starch": 70.367,
+                  "EE": 4.2,
+                  "calcium": 0.04,
+                  "phosphorus": 0.3,
+                  "magnesium": 0.12,
+                  "potassium": 0.42,
+                  "sodium": 0.02,
+                  "chlorine": 0.08,
+                  "sulfur": 0.1,
+                  "is_fat": false,
+                  "is_wetforage": false,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 88.69,
+                  "DE": 3.85,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.005,
+                  "purchase_cost": 0.5,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 76.1,
+                  "PAF": 1.0
+                }
+              },
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 50,
+                  "Fd_Category": "GRAIN_CROP_FORAGE",
+                  "feed_type": "FORAGE",
+                  "DM": 23.5,
+                  "ash": 4.8,
+                  "CP": 9.7,
+                  "N_A": 57.8,
+                  "N_B": 23.7,
+                  "N_C": 18.5,
+                  "Kd": 4.0,
+                  "dRUP": 70,
+                  "ADICP": 0.9,
+                  "NDICP": 1.4,
+                  "ADF": 34.1,
+                  "NDF": 54.1,
+                  "lignin": 3.5,
+                  "starch": 30.176,
+                  "EE": 2.5,
+                  "calcium": 0.29,
+                  "phosphorus": 0.24,
+                  "magnesium": 0.19,
+                  "potassium": 1.3,
+                  "sodium": 0.01,
+                  "chlorine": 0.3,
+                  "sulfur": 0.14,
+                  "is_fat": false,
+                  "is_wetforage": true,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 65.6,
+                  "DE": 2.87,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.0001,
+                  "purchase_cost": 0.01,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 30.3,
+                  "PAF": 1.0
+                }
+              },
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 104,
+                  "Fd_Category": "GRASS_LEGUME_FORAGE",
+                  "feed_type": "FORAGE",
+                  "DM": 43.3,
+                  "ash": 10.8,
+                  "CP": 19.0,
+                  "N_A": 58.1,
+                  "N_B": 34.2,
+                  "N_C": 7.7,
+                  "Kd": 10.4,
+                  "dRUP": 65,
+                  "ADICP": 1.7,
+                  "NDICP": 2.7,
+                  "ADF": 35.4,
+                  "NDF": 47.0,
+                  "lignin": 7.3,
+                  "starch": 2.097,
+                  "EE": 2.1,
+                  "calcium": 1.14,
+                  "phosphorus": 0.34,
+                  "magnesium": 0.28,
+                  "potassium": 2.88,
+                  "sodium": 0.01,
+                  "chlorine": 0.6,
+                  "sulfur": 0.25,
+                  "is_fat": false,
+                  "is_wetforage": true,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 55.28,
+                  "DE": 2.55,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.0001,
+                  "purchase_cost": 0.01,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 23.8,
+                  "PAF": 1.0
+                }
+              },
+              {
+                "type": "NRCFeed",
+                "fields": {
+                  "rufas_id": 110,
+                  "Fd_Category": "GRASS_LEGUME_FORAGE",
+                  "feed_type": "FORAGE",
+                  "DM": 42.9,
+                  "ash": 10.8,
+                  "CP": 21.9,
+                  "N_A": 57.3,
+                  "N_B": 35.3,
+                  "N_C": 7.4,
+                  "Kd": 12.2,
+                  "dRUP": 65,
+                  "ADICP": 1.8,
+                  "NDICP": 3.1,
+                  "ADF": 35.2,
+                  "NDF": 43.2,
+                  "lignin": 7.3,
+                  "starch": 1.973,
+                  "EE": 2.2,
+                  "calcium": 1.36,
+                  "phosphorus": 0.35,
+                  "magnesium": 0.28,
+                  "potassium": 3.0,
+                  "sodium": 0.02,
+                  "chlorine": 0.61,
+                  "sulfur": 0.28,
+                  "is_fat": false,
+                  "is_wetforage": true,
+                  "units": "KILOGRAMS",
+                  "limit": 100,
+                  "lower_limit": 0,
+                  "TDN": 56.75,
+                  "DE": 2.65,
+                  "amount_available": 0.0,
+                  "on_farm_cost": 0.0001,
+                  "purchase_cost": 0.01,
+                  "buffer": 0.15,
+                  "non_fiber_carb": 25.0,
+                  "PAF": 1.0
+                }
+              }
+            ],
+            "quantity_units": "kg MS/animal/dia",
+            "price_units": "UM/kg MS",
+            "constraints": [
+              {
+                "name": "NE_total_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "NE_maintenance_and_activity_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "NE_lactation_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "NE_growth_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "calcium_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "phosphorus_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "protein_constraint_lower",
+                "type": "ineq"
+              },
+              {
+                "name": "protein_constraint_upper",
+                "type": "ineq"
+              },
+              {
+                "name": "NDF_constraint_lower",
+                "type": "ineq"
+              },
+              {
+                "name": "NDF_constraint_upper",
+                "type": "ineq"
+              },
+              {
+                "name": "forage_NDF_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "fat_constraint",
+                "type": "ineq"
+              },
+              {
+                "name": "DMI_constraint_upper",
+                "type": "ineq"
+              },
+              {
+                "name": "DMI_constraint_lower",
+                "type": "ineq"
+              }
+            ],
+            "x0": [
+              1.0,
+              7.9000618200311346,
+              4.149424235513451,
+              9.3424839368252,
+              5.077376758096564
+            ],
+            "bounds": [
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ]
+          },
+          "result": {
+            "x": [
+              0.2552795058626534,
+              7.407880179419405e-13,
+              6.566493652883376,
+              6.974224036255887e-13,
+              26.81528582085755
+            ],
+            "fun": 0.35934574532405195,
+            "jac": [
+              0.09999999776482582,
+              0.5,
+              0.009999997913837433,
+              0.009999997913837433,
+              0.009999997913837433
+            ],
+            "nit": 25,
+            "nfev": 151,
+            "njev": 25,
+            "status": 0,
+            "message": "Optimization terminated successfully",
+            "success": true,
+            "multipliers": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.00014952251303590184,
+              0.0,
+              0.0,
+              0.0009678405288806886,
+              0.0,
+              0.0,
+              0.0027601926385580357,
+              0.0
+            ]
+          },
+          "elapsed_seconds": 0.09649799999988318
+        }
+      ],
+      "previous_ration": {},
+      "user_defined": false,
+      "native_application_feed_order": [
+        23,
+        44,
+        50,
+        104,
+        110
+      ],
+      "application": {
+        "ration": {
+          "23": 0.25528,
+          "44": 0.0,
+          "50": 6.566494,
+          "104": 0.0,
+          "110": 26.815286
+        },
+        "animals": [
+          {
+            "body_weight": 483.68441884859567,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 612.8169767370889,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 625.323914575073,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 516.129032678219,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 713.7040464894459,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 678.510150532548,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 591.2654650980345,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 502.9815744749146,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 630.1788707399306,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 549.2334564015952,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 619.7655639746279,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 503.410053146096,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 669.8465817152397,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 666.1286343205362,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 672.904889459272,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 557.3483417954669,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 617.8876878362647,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 639.7600366560532,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 638.2075311367724,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 580.6048091395477,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 643.5668873418437,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 620.3652441753987,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 594.2870126159085,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 603.4234857479389,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 622.6469615771363,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 576.2034675900707,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 554.9437170457716,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 535.124504443871,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 566.2726299987412,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 617.1934987451683,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 553.7533501539308,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 550.0468813597328,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 543.4647274399628,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 684.5199761272862,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 710.3071173714675,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 595.1437537895162,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 554.5413687128944,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 692.8762101008776,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 635.788147813624,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 662.6298754778511,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 654.1222067645841,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 724.0102389442847,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 572.999184446763,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 682.6620001072298,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 598.1414143395232,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 537.8344424716711,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 623.1284933501547,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 699.7657858821965,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 678.9755674469534,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 517.2606050212778,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 582.2811535794908,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 645.5342401025499,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 673.7337058645184,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 624.6232328864365,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 604.4585339824288,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 679.7310574848121,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 577.7388714878035,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 709.8744434800975,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 680.9162924881595,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 576.6079410372045,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 628.4008629477229,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 650.1487562682582,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 628.3484526909796,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 685.5964973050739,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 750.5628259168333,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 774.2706575227554,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 752.3070001710526,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 699.2342386925505,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 769.648176840153,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 777.3144486318664,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 686.2158760725928,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 643.3789134916143,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 672.0122247155659,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 621.5212412990086,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 761.8874464093171,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          },
+          {
+            "body_weight": 723.0607229866779,
+            "enteric_methane": 0.0,
+            "urinary_nitrogen": 0.0
+          }
+        ],
+        "requirements": {
+          "maintenance_energy": 10.044666609092559,
+          "growth_energy": 0.4861444783003782,
+          "pregnancy_energy": 0.3135575095405326,
+          "lactation_energy": 31.448122133059535,
+          "metabolizable_protein": 2843.456937966303,
+          "calcium": 72.7071609827518,
+          "phosphorus": 65.76085204612939,
+          "process_based_phosphorus": 0.0,
+          "dry_matter": 25.874660753542745,
+          "activity_energy": 0.017073059672858302,
+          "essential_amino_acids": {
+            "histidine": 0.0,
+            "isoleucine": 0.0,
+            "leucine": 0.0,
+            "lysine": 0.0,
+            "methionine": 0.0,
+            "phenylalanine": 0.0,
+            "threonine": 0.0,
+            "thryptophan": 0.0,
+            "valine": 0.0
+          }
+        },
+        "average_supply": {
+          "metabolizable_energy": 76.63818346480001,
+          "maintenance_energy": 47.368529921389964,
+          "lactation_energy": 47.48560157575445,
+          "growth_energy": 27.75016450358834,
+          "metabolizable_protein": 2845.1656907243323,
+          "calcium": 115.57872065999986,
+          "phosphorus": 70.6884634239999,
+          "dry_matter": 33.63706000000001,
+          "wet_matter": 90.73203735313292,
+          "ndf_supply": 15.13667680599999,
+          "forage_ndf_supply": 15.13667680599999,
+          "fat_supply": 0.7571620020000008,
+          "crude_protein": 6.753289951999993,
+          "adf_supply": 11.678155125999986,
+          "digestible_energy_supply": 90.86619848000007,
+          "tdn_supply": 19.693422277000018,
+          "lignin_supply": 2.1873431680000017,
+          "ash_supply": 3.2176245999999953,
+          "potassium_supply": 0.8906654259999988,
+          "starch_supply": 2.5105708222199983,
+          "byproduct_supply": 0.2552800000000002,
+          "nitrogen_supply": 1.080526392319999
+        }
+      },
+      "applied_ration": {
+        "23": 0.25528,
+        "44": 0.0,
+        "50": 6.566494,
+        "104": 0.0,
+        "110": 26.815286
+      },
+      "applied_evaluation": {
+        "total_energy": 5.176037786088585,
+        "maintenance_energy": 37.306790252624545,
+        "lactation_energy": 15.723921933154383,
+        "growth_energy": 27.264020025287962,
+        "metabolizable_protein": 0.0,
+        "calcium": 42.87155967724806,
+        "phosphorus": 4.9276113778705195,
+        "dry_matter": 1.0203944427189526e-06,
+        "ndf_percent": 0.0,
+        "forage_ndf_percent": 29.99999942325514,
+        "fat_percent": 4.749024433169842
+      },
+      "approved": false,
+      "selection": "solver"
+    }
+  ],
+  "movements": []
+}

@@ -1,0 +1,1169 @@
+{
+  "CALF/NRC/calf_ration_manager.py/calculate_intake": {
+    "arguments": {
+      "birth_weight": 44.413749782677044,
+      "body_weight": 61.43902053270324,
+      "wean_day": 60,
+      "wean_length": 7,
+      "available_feeds": [
+        {
+          "rufas_id": 23,
+          "Fd_Category": "BY_PRODUCT_OTHER",
+          "feed_type": "CONC",
+          "DM": 90.2,
+          "ash": 2.5,
+          "CP": 95.5,
+          "N_A": 10.1,
+          "N_B": 60.9,
+          "N_C": 29.0,
+          "Kd": 1.9,
+          "dRUP": 80,
+          "ADICP": 0.0,
+          "NDICP": 0.0,
+          "ADF": 0.0,
+          "NDF": 0.0,
+          "lignin": 0.0,
+          "starch": 0.0,
+          "EE": 1.2,
+          "calcium": 0.3,
+          "phosphorus": 0.3,
+          "magnesium": 0.03,
+          "potassium": 0.33,
+          "sodium": 0.4,
+          "chlorine": 0.33,
+          "sulfur": 0.77,
+          "is_fat": false,
+          "is_wetforage": false,
+          "units": "KILOGRAMS",
+          "limit": 100,
+          "lower_limit": 0,
+          "TDN": 65.86,
+          "DE": 3.76,
+          "amount_available": 0.0,
+          "on_farm_cost": 0.001,
+          "purchase_cost": 0.1,
+          "buffer": 0.15,
+          "non_fiber_carb": 0.8,
+          "PAF": 1.0
+        },
+        {
+          "rufas_id": 44,
+          "Fd_Category": "ENERGY_SOURCE",
+          "feed_type": "CONC",
+          "DM": 88.1,
+          "ash": 1.5,
+          "CP": 9.4,
+          "N_A": 23.9,
+          "N_B": 72.5,
+          "N_C": 3.6,
+          "Kd": 4.9,
+          "dRUP": 90,
+          "ADICP": 0.3,
+          "NDICP": 0.7,
+          "ADF": 3.4,
+          "NDF": 9.5,
+          "lignin": 0.9,
+          "starch": 70.367,
+          "EE": 4.2,
+          "calcium": 0.04,
+          "phosphorus": 0.3,
+          "magnesium": 0.12,
+          "potassium": 0.42,
+          "sodium": 0.02,
+          "chlorine": 0.08,
+          "sulfur": 0.1,
+          "is_fat": false,
+          "is_wetforage": false,
+          "units": "KILOGRAMS",
+          "limit": 100,
+          "lower_limit": 0,
+          "TDN": 88.69,
+          "DE": 3.85,
+          "amount_available": 0.0,
+          "on_farm_cost": 0.005,
+          "purchase_cost": 0.5,
+          "buffer": 0.15,
+          "non_fiber_carb": 76.1,
+          "PAF": 1.0
+        },
+        {
+          "rufas_id": 50,
+          "Fd_Category": "GRAIN_CROP_FORAGE",
+          "feed_type": "FORAGE",
+          "DM": 23.5,
+          "ash": 4.8,
+          "CP": 9.7,
+          "N_A": 57.8,
+          "N_B": 23.7,
+          "N_C": 18.5,
+          "Kd": 4.0,
+          "dRUP": 70,
+          "ADICP": 0.9,
+          "NDICP": 1.4,
+          "ADF": 34.1,
+          "NDF": 54.1,
+          "lignin": 3.5,
+          "starch": 30.176,
+          "EE": 2.5,
+          "calcium": 0.29,
+          "phosphorus": 0.24,
+          "magnesium": 0.19,
+          "potassium": 1.3,
+          "sodium": 0.01,
+          "chlorine": 0.3,
+          "sulfur": 0.14,
+          "is_fat": false,
+          "is_wetforage": true,
+          "units": "KILOGRAMS",
+          "limit": 100,
+          "lower_limit": 0,
+          "TDN": 65.6,
+          "DE": 2.87,
+          "amount_available": 0.0,
+          "on_farm_cost": 0.0001,
+          "purchase_cost": 0.01,
+          "buffer": 0.15,
+          "non_fiber_carb": 30.3,
+          "PAF": 1.0
+        },
+        {
+          "rufas_id": 95,
+          "Fd_Category": "GRASS_LEGUME_FORAGE",
+          "feed_type": "FORAGE",
+          "DM": 84.7,
+          "ash": 7.9,
+          "CP": 13.3,
+          "N_A": 31.0,
+          "N_B": 52.1,
+          "N_C": 16.9,
+          "Kd": 7.25,
+          "dRUP": 60,
+          "ADICP": 1.3,
+          "NDICP": 4.4,
+          "ADF": 42.1,
+          "NDF": 62.5,
+          "lignin": 5.5,
+          "starch": 2.535,
+          "EE": 2.3,
+          "calcium": 0.73,
+          "phosphorus": 0.27,
+          "magnesium": 0.21,
+          "potassium": 2.09,
+          "sodium": 0.1,
+          "chlorine": 0.71,
+          "sulfur": 0.29,
+          "is_fat": false,
+          "is_wetforage": false,
+          "units": "KILOGRAMS",
+          "limit": 100,
+          "lower_limit": 0,
+          "TDN": 57.05,
+          "DE": 2.55,
+          "amount_available": 0.0,
+          "on_farm_cost": 0.0001,
+          "purchase_cost": 0.01,
+          "buffer": 0.15,
+          "non_fiber_carb": 18.4,
+          "PAF": 1.0
+        },
+        {
+          "rufas_id": 104,
+          "Fd_Category": "GRASS_LEGUME_FORAGE",
+          "feed_type": "FORAGE",
+          "DM": 43.3,
+          "ash": 10.8,
+          "CP": 19.0,
+          "N_A": 58.1,
+          "N_B": 34.2,
+          "N_C": 7.7,
+          "Kd": 10.4,
+          "dRUP": 65,
+          "ADICP": 1.7,
+          "NDICP": 2.7,
+          "ADF": 35.4,
+          "NDF": 47.0,
+          "lignin": 7.3,
+          "starch": 2.097,
+          "EE": 2.1,
+          "calcium": 1.14,
+          "phosphorus": 0.34,
+          "magnesium": 0.28,
+          "potassium": 2.88,
+          "sodium": 0.01,
+          "chlorine": 0.6,
+          "sulfur": 0.25,
+          "is_fat": false,
+          "is_wetforage": true,
+          "units": "KILOGRAMS",
+          "limit": 100,
+          "lower_limit": 0,
+          "TDN": 55.28,
+          "DE": 2.55,
+          "amount_available": 0.0,
+          "on_farm_cost": 0.0001,
+          "purchase_cost": 0.01,
+          "buffer": 0.15,
+          "non_fiber_carb": 23.8,
+          "PAF": 1.0
+        },
+        {
+          "rufas_id": 110,
+          "Fd_Category": "GRASS_LEGUME_FORAGE",
+          "feed_type": "FORAGE",
+          "DM": 42.9,
+          "ash": 10.8,
+          "CP": 21.9,
+          "N_A": 57.3,
+          "N_B": 35.3,
+          "N_C": 7.4,
+          "Kd": 12.2,
+          "dRUP": 65,
+          "ADICP": 1.8,
+          "NDICP": 3.1,
+          "ADF": 35.2,
+          "NDF": 43.2,
+          "lignin": 7.3,
+          "starch": 1.973,
+          "EE": 2.2,
+          "calcium": 1.36,
+          "phosphorus": 0.35,
+          "magnesium": 0.28,
+          "potassium": 3.0,
+          "sodium": 0.02,
+          "chlorine": 0.61,
+          "sulfur": 0.28,
+          "is_fat": false,
+          "is_wetforage": true,
+          "units": "KILOGRAMS",
+          "limit": 100,
+          "lower_limit": 0,
+          "TDN": 56.75,
+          "DE": 2.65,
+          "amount_available": 0.0,
+          "on_farm_cost": 0.0001,
+          "purchase_cost": 0.01,
+          "buffer": 0.15,
+          "non_fiber_carb": 25.0,
+          "PAF": 1.0
+        },
+        {
+          "rufas_id": 202,
+          "Fd_Category": "CALF_LIQUID_FEED",
+          "feed_type": "MILK",
+          "DM": 12.5,
+          "ash": 6.3,
+          "CP": 25.4,
+          "N_A": 0.0,
+          "N_B": 0.0,
+          "N_C": 0.0,
+          "Kd": 0.0,
+          "dRUP": 0,
+          "ADICP": 0.0,
+          "NDICP": 0.0,
+          "ADF": 0.0,
+          "NDF": 0.0,
+          "lignin": 0.0,
+          "starch": 0.0,
+          "EE": 30.8,
+          "calcium": 1.0,
+          "phosphorus": 0.75,
+          "magnesium": 0.0,
+          "potassium": 0.0,
+          "sodium": 0.0,
+          "chlorine": 0.0,
+          "sulfur": 0.0,
+          "is_fat": false,
+          "is_wetforage": false,
+          "units": "KILOGRAMS",
+          "limit": 100,
+          "lower_limit": 0,
+          "TDN": 0.0,
+          "DE": 5.59,
+          "amount_available": 0.0,
+          "on_farm_cost": 0.001,
+          "purchase_cost": 0.1,
+          "buffer": 0.15,
+          "non_fiber_carb": 0.0,
+          "PAF": 0.0
+        },
+        {
+          "rufas_id": 216,
+          "Fd_Category": "ENERGY_SOURCE",
+          "feed_type": "STARTER",
+          "DM": 90.0,
+          "ash": 0.0,
+          "CP": 18.0,
+          "N_A": 0.0,
+          "N_B": 0.0,
+          "N_C": 0.0,
+          "Kd": 0.0,
+          "dRUP": 0,
+          "ADICP": 0.0,
+          "NDICP": 0.0,
+          "ADF": 0.0,
+          "NDF": 0.0,
+          "lignin": 0.0,
+          "starch": 32.19,
+          "EE": 3.0,
+          "calcium": 0.7,
+          "phosphorus": 0.45,
+          "magnesium": 0.0,
+          "potassium": 0.0,
+          "sodium": 0.0,
+          "chlorine": 0.0,
+          "sulfur": 0.0,
+          "is_fat": false,
+          "is_wetforage": false,
+          "units": "KILOGRAMS",
+          "limit": 100,
+          "lower_limit": 0,
+          "TDN": 0.0,
+          "DE": 3.69,
+          "amount_available": 0.0,
+          "on_farm_cost": 0.001,
+          "purchase_cost": 0.1,
+          "buffer": 0.15,
+          "non_fiber_carb": 0.0,
+          "PAF": 0.0
+        }
+      ],
+      "nutrient_standard": "NRC"
+    },
+    "result": {
+      "whole_milk_intake": 0.5551718722834631,
+      "milk_replacer_intake": 0.0,
+      "starter_intake": 0.056704793074450144,
+      "wean_start": 52,
+      "milk_reduction": 4,
+      "milk_intake_wean": 0.27758593614173155,
+      "dry_matter_intake": 0.6118766653579133,
+      "me_intake": 3.1652702528608603,
+      "milk_cp_intake": 0.14101365555999962,
+      "starter_cp_intake": 0.010206862753401026,
+      "cp_intake": 0.15122051831340064,
+      "adp_intake": 917.850621621303,
+      "milk_me_proportion": 0.9412385349179029,
+      "starter_me_proportion": 0.05876146508209706,
+      "milk_proportion": 0.9073264331116777,
+      "starter_proportion": 0.09267356688832225
+    }
+  },
+  "CALF/NRC/calf_ration_manager.py/calculate_requirements": {
+    "arguments": {
+      "days_born": 23,
+      "body_weight": 61.43902053270324,
+      "temp": -14.0,
+      "animal_intake": {
+        "whole_milk_intake": 0.5551718722834631,
+        "milk_replacer_intake": 0.0,
+        "starter_intake": 0.056704793074450144,
+        "wean_start": 52,
+        "milk_reduction": 4,
+        "milk_intake_wean": 0.27758593614173155,
+        "dry_matter_intake": 0.6118766653579133,
+        "me_intake": 3.1652702528608603,
+        "milk_cp_intake": 0.14101365555999962,
+        "starter_cp_intake": 0.010206862753401026,
+        "cp_intake": 0.15122051831340064,
+        "adp_intake": 917.850621621303,
+        "milk_me_proportion": 0.9412385349179029,
+        "starter_me_proportion": 0.05876146508209706,
+        "milk_proportion": 0.9073264331116777,
+        "starter_proportion": 0.09267356688832225
+      }
+    },
+    "result": {
+      "ne_maint": 3.502565258455306,
+      "me_maint": 4.121606153777962,
+      "biological_value": 0.7932503453451684,
+      "endo_urine_N": 4.388976022985534,
+      "meta_fecal_N": 1.2419523744842653,
+      "adp_maint": 36.603744287422835,
+      "me_gain": -0.9563359009171015,
+      "ne_gain": -0.6531282877949804,
+      "energy_allow_gain": 0,
+      "adp_allow_gain": 3.7183478179758067,
+      "live_weight_change": 0
+    }
+  },
+  "HEIFER_I/NRC/nrc_requirements_calculator.py/_calculate_maintenance_energy_requirements": {
+    "arguments": {
+      "body_weight": 221.4622736604794,
+      "mature_body_weight": 721.1068468845691,
+      "day_of_pregnancy": null,
+      "body_condition_score_5": 3.0,
+      "previous_temperature": -14.0,
+      "animal_type": "HEIFER_I"
+    },
+    "result": [
+      4.960915268806039,
+      0.0,
+      0.0
+    ]
+  },
+  "HEIFER_I/NRC/nrc_requirements_calculator.py/_calculate_growth_energy_requirements": {
+    "arguments": {
+      "body_weight": 221.4622736604794,
+      "mature_body_weight": 721.1068468845691,
+      "conceptus_weight": 0.0,
+      "animal_type": "HEIFER_I",
+      "parity": 0,
+      "calving_interval": 0,
+      "average_daily_gain_heifer": 0.0
+    },
+    "result": [
+      0.0,
+      0.0,
+      130.79939517277825
+    ]
+  },
+  "HEIFER_I/NRC/nrc_requirements_calculator.py/_calculate_pregnancy_energy_requirements": {
+    "arguments": {
+      "day_of_pregnancy": null,
+      "calf_birth_weight": 0.0
+    },
+    "result": 0.0
+  },
+  "HEIFER_I/NRC/nutrition_requirements_calculator.py/_calculate_lactation_energy_requirements": {
+    "arguments": {
+      "animal_type": "HEIFER_I",
+      "milk_fat": 4,
+      "milk_true_protein": 3.2,
+      "milk_lactose": 4.85,
+      "milk_production": 0.0
+    },
+    "result": 0.0
+  },
+  "HEIFER_I/NRC/nrc_requirements_calculator.py/_calculate_dry_matter_intake": {
+    "arguments": {
+      "animal_type": "HEIFER_I",
+      "body_weight": 221.4622736604794,
+      "day_of_pregnancy": null,
+      "days_in_milk": null,
+      "milk_production": 0.0,
+      "milk_fat": 4,
+      "net_energy_diet_concentration": 1.0,
+      "days_born": 213
+    },
+    "result": 6.314914878705399
+  },
+  "HEIFER_I/NRC/nrc_requirements_calculator.py/_calculate_protein_requirement": {
+    "arguments": {
+      "body_weight": 221.4622736604794,
+      "conceptus_weight": 0.0,
+      "day_of_pregnancy": null,
+      "animal_type": "HEIFER_I",
+      "milk_production": 0.0,
+      "milk_true_protein": 3.2,
+      "calf_birth_weight": 0.0,
+      "net_energy_growth": 0.0,
+      "average_daily_gain": 0.0,
+      "equivalent_shrunk_body_weight": 130.79939517277825,
+      "dry_matter_intake_estimate": 6.314914878705399,
+      "TDN_conc": 0.7
+    },
+    "result": 230.77832227448704
+  },
+  "HEIFER_I/NRC/nrc_requirements_calculator.py/_calculate_calcium_requirement": {
+    "arguments": {
+      "body_weight": 221.4622736604794,
+      "mature_body_weight": 721.1068468845691,
+      "day_of_pregnancy": null,
+      "animal_type": "HEIFER_I",
+      "average_daily_gain": 0.0,
+      "milk_production": 0.0
+    },
+    "result": 3.5876888332997665
+  },
+  "HEIFER_I/NRC/nrc_requirements_calculator.py/_calculate_phosphorus_requirement": {
+    "arguments": {
+      "body_weight": 221.4622736604794,
+      "mature_body_weight": 721.1068468845691,
+      "day_of_pregnancy": null,
+      "milk_production": 0.0,
+      "animal_type": "HEIFER_I",
+      "average_daily_gain": 0.0,
+      "dry_matter_intake_estimate": 6.314914878705399
+    },
+    "result": 5.494856450285279
+  },
+  "HEIFER_I/NRC/nrc_requirements_calculator.py/_calculate_activity_energy_requirements": {
+    "arguments": {
+      "body_weight": 221.4622736604794,
+      "housing": "open air barn",
+      "distance": 0.0
+    },
+    "result": 0.0
+  },
+  "HEIFER_I/NRC/nrc_requirements_calculator.py/calculate_requirements": {
+    "arguments": {
+      "body_weight": 221.4622736604794,
+      "mature_body_weight": 721.1068468845691,
+      "day_of_pregnancy": null,
+      "body_condition_score_5": 3.0,
+      "days_in_milk": null,
+      "average_daily_gain_heifer": 0.0,
+      "animal_type": "HEIFER_I",
+      "parity": 0,
+      "calving_interval": 0,
+      "milk_fat": 4,
+      "milk_true_protein": 3.2,
+      "milk_lactose": 4.85,
+      "milk_production": 0.0,
+      "housing": "open air barn",
+      "distance": 0.0,
+      "previous_temperature": -14.0,
+      "net_energy_diet_concentration": 1.0,
+      "days_born": 213,
+      "TDN_fraction": 0.7,
+      "process_based_phosphorus_requirement": 0.0
+    },
+    "result": {
+      "maintenance_energy": 4.960915268806039,
+      "growth_energy": 0.0,
+      "pregnancy_energy": 0.0,
+      "lactation_energy": 0.0,
+      "metabolizable_protein": 230.77832227448704,
+      "calcium": 3.5876888332997665,
+      "phosphorus": 5.494856450285279,
+      "process_based_phosphorus": 0.0,
+      "dry_matter": 6.314914878705399,
+      "activity_energy": 0.0,
+      "essential_amino_acids": {
+        "histidine": 0.0,
+        "isoleucine": 0.0,
+        "leucine": 0.0,
+        "lysine": 0.0,
+        "methionine": 0.0,
+        "phenylalanine": 0.0,
+        "threonine": 0.0,
+        "thryptophan": 0.0,
+        "valine": 0.0
+      }
+    }
+  },
+  "HEIFER_II/NRC/nrc_requirements_calculator.py/_calculate_maintenance_energy_requirements": {
+    "arguments": {
+      "body_weight": 528.0477793449553,
+      "mature_body_weight": 778.6009995237066,
+      "day_of_pregnancy": 131,
+      "body_condition_score_5": 3.0,
+      "previous_temperature": -14.0,
+      "animal_type": "HEIFER_II"
+    },
+    "result": [
+      9.497145282694538,
+      0.0,
+      48.85721272011259
+    ]
+  },
+  "HEIFER_II/NRC/nrc_requirements_calculator.py/_calculate_growth_energy_requirements": {
+    "arguments": {
+      "body_weight": 528.0477793449553,
+      "mature_body_weight": 778.6009995237066,
+      "conceptus_weight": 0.0,
+      "animal_type": "HEIFER_II",
+      "parity": 0,
+      "calving_interval": 0,
+      "average_daily_gain_heifer": 0.0
+    },
+    "result": [
+      0.0,
+      0.0,
+      288.84434166541325
+    ]
+  },
+  "HEIFER_II/NRC/nrc_requirements_calculator.py/_calculate_pregnancy_energy_requirements": {
+    "arguments": {
+      "day_of_pregnancy": 131,
+      "calf_birth_weight": 48.85721272011259
+    },
+    "result": 0.0
+  },
+  "HEIFER_II/NRC/nutrition_requirements_calculator.py/_calculate_lactation_energy_requirements": {
+    "arguments": {
+      "animal_type": "HEIFER_II",
+      "milk_fat": 4,
+      "milk_true_protein": 3.2,
+      "milk_lactose": 4.85,
+      "milk_production": 0.0
+    },
+    "result": 0.0
+  },
+  "HEIFER_II/NRC/nrc_requirements_calculator.py/_calculate_dry_matter_intake": {
+    "arguments": {
+      "animal_type": "HEIFER_II",
+      "body_weight": 528.0477793449553,
+      "day_of_pregnancy": 131,
+      "days_in_milk": null,
+      "milk_production": 0.0,
+      "milk_fat": 4,
+      "net_energy_diet_concentration": 1.0,
+      "days_born": 533
+    },
+    "result": 9.264050445053613
+  },
+  "HEIFER_II/NRC/nrc_requirements_calculator.py/_calculate_protein_requirement": {
+    "arguments": {
+      "body_weight": 528.0477793449553,
+      "conceptus_weight": 0.0,
+      "day_of_pregnancy": 131,
+      "animal_type": "HEIFER_II",
+      "milk_production": 0.0,
+      "milk_true_protein": 3.2,
+      "calf_birth_weight": 48.85721272011259,
+      "net_energy_growth": 0.0,
+      "average_daily_gain": 0.0,
+      "equivalent_shrunk_body_weight": 288.84434166541325,
+      "dry_matter_intake_estimate": 9.264050445053613,
+      "TDN_conc": 0.7
+    },
+    "result": 344.92521555605106
+  },
+  "HEIFER_II/NRC/nrc_requirements_calculator.py/_calculate_calcium_requirement": {
+    "arguments": {
+      "body_weight": 528.0477793449553,
+      "mature_body_weight": 778.6009995237066,
+      "day_of_pregnancy": 131,
+      "animal_type": "HEIFER_II",
+      "average_daily_gain": 0.0,
+      "milk_production": 0.0
+    },
+    "result": 8.554374025388276
+  },
+  "HEIFER_II/NRC/nrc_requirements_calculator.py/_calculate_phosphorus_requirement": {
+    "arguments": {
+      "body_weight": 528.0477793449553,
+      "mature_body_weight": 778.6009995237066,
+      "day_of_pregnancy": 131,
+      "milk_production": 0.0,
+      "animal_type": "HEIFER_II",
+      "average_daily_gain": 0.0,
+      "dry_matter_intake_estimate": 9.264050445053613
+    },
+    "result": 8.467335914732802
+  },
+  "HEIFER_II/NRC/nrc_requirements_calculator.py/_calculate_activity_energy_requirements": {
+    "arguments": {
+      "body_weight": 528.0477793449553,
+      "housing": "open air barn",
+      "distance": 0.0
+    },
+    "result": 0.0
+  },
+  "HEIFER_II/NRC/nrc_requirements_calculator.py/calculate_requirements": {
+    "arguments": {
+      "body_weight": 528.0477793449553,
+      "mature_body_weight": 778.6009995237066,
+      "day_of_pregnancy": 131,
+      "body_condition_score_5": 3.0,
+      "days_in_milk": null,
+      "average_daily_gain_heifer": 0.0,
+      "animal_type": "HEIFER_II",
+      "parity": 0,
+      "calving_interval": 0,
+      "milk_fat": 4,
+      "milk_true_protein": 3.2,
+      "milk_lactose": 4.85,
+      "milk_production": 0.0,
+      "housing": "open air barn",
+      "distance": 0.0,
+      "previous_temperature": -14.0,
+      "net_energy_diet_concentration": 1.0,
+      "days_born": 533,
+      "TDN_fraction": 0.7,
+      "process_based_phosphorus_requirement": 0.0
+    },
+    "result": {
+      "maintenance_energy": 9.497145282694538,
+      "growth_energy": 0.0,
+      "pregnancy_energy": 0.0,
+      "lactation_energy": 0.0,
+      "metabolizable_protein": 344.92521555605106,
+      "calcium": 8.554374025388276,
+      "phosphorus": 8.467335914732802,
+      "process_based_phosphorus": 0.0,
+      "dry_matter": 9.264050445053613,
+      "activity_energy": 0.0,
+      "essential_amino_acids": {
+        "histidine": 0.0,
+        "isoleucine": 0.0,
+        "leucine": 0.0,
+        "lysine": 0.0,
+        "methionine": 0.0,
+        "phenylalanine": 0.0,
+        "threonine": 0.0,
+        "thryptophan": 0.0,
+        "valine": 0.0
+      }
+    }
+  },
+  "HEIFER_III/NRC/nrc_requirements_calculator.py/_calculate_maintenance_energy_requirements": {
+    "arguments": {
+      "body_weight": 612.8101033995985,
+      "mature_body_weight": 740.2553486103346,
+      "day_of_pregnancy": 274,
+      "body_condition_score_5": 3.0,
+      "previous_temperature": -14.0,
+      "animal_type": "HEIFER_III"
+    },
+    "result": [
+      9.6115637814365,
+      76.24161262298993,
+      46.4510231252985
+    ]
+  },
+  "HEIFER_III/NRC/nrc_requirements_calculator.py/_calculate_growth_energy_requirements": {
+    "arguments": {
+      "body_weight": 612.8101033995985,
+      "mature_body_weight": 740.2553486103346,
+      "conceptus_weight": 76.24161262298993,
+      "animal_type": "HEIFER_III",
+      "parity": 0,
+      "calving_interval": 0,
+      "average_daily_gain_heifer": 0.0
+    },
+    "result": [
+      0.0,
+      0.0,
+      306.8812443085131
+    ]
+  },
+  "HEIFER_III/NRC/nrc_requirements_calculator.py/_calculate_pregnancy_energy_requirements": {
+    "arguments": {
+      "day_of_pregnancy": 274,
+      "calf_birth_weight": 46.4510231252985
+    },
+    "result": 3.94551156373583
+  },
+  "HEIFER_III/NRC/nutrition_requirements_calculator.py/_calculate_lactation_energy_requirements": {
+    "arguments": {
+      "animal_type": "HEIFER_III",
+      "milk_fat": 4,
+      "milk_true_protein": 3.2,
+      "milk_lactose": 4.85,
+      "milk_production": 0.0
+    },
+    "result": 0.0
+  },
+  "HEIFER_III/NRC/nrc_requirements_calculator.py/_calculate_dry_matter_intake": {
+    "arguments": {
+      "animal_type": "HEIFER_III",
+      "body_weight": 612.8101033995985,
+      "day_of_pregnancy": 274,
+      "days_in_milk": null,
+      "milk_production": 0.0,
+      "milk_fat": 4,
+      "net_energy_diet_concentration": 1.0,
+      "days_born": 691
+    },
+    "result": 9.518346472256834
+  },
+  "HEIFER_III/NRC/nrc_requirements_calculator.py/_calculate_protein_requirement": {
+    "arguments": {
+      "body_weight": 612.8101033995985,
+      "conceptus_weight": 76.24161262298993,
+      "day_of_pregnancy": 274,
+      "animal_type": "HEIFER_III",
+      "milk_production": 0.0,
+      "milk_true_protein": 3.2,
+      "calf_birth_weight": 46.4510231252985,
+      "net_energy_growth": 0.0,
+      "average_daily_gain": 0.0,
+      "equivalent_shrunk_body_weight": 306.8812443085131,
+      "dry_matter_intake_estimate": 9.518346472256834,
+      "TDN_conc": 0.7
+    },
+    "result": 727.2584491425096
+  },
+  "HEIFER_III/NRC/nrc_requirements_calculator.py/_calculate_calcium_requirement": {
+    "arguments": {
+      "body_weight": 612.8101033995985,
+      "mature_body_weight": 740.2553486103346,
+      "day_of_pregnancy": 274,
+      "animal_type": "HEIFER_III",
+      "average_daily_gain": 0.0,
+      "milk_production": 0.0
+    },
+    "result": 19.67320670102057
+  },
+  "HEIFER_III/NRC/nrc_requirements_calculator.py/_calculate_phosphorus_requirement": {
+    "arguments": {
+      "body_weight": 612.8101033995985,
+      "mature_body_weight": 740.2553486103346,
+      "day_of_pregnancy": 274,
+      "milk_production": 0.0,
+      "animal_type": "HEIFER_III",
+      "average_daily_gain": 0.0,
+      "dry_matter_intake_estimate": 9.518346472256834
+    },
+    "result": 14.09276858094412
+  },
+  "HEIFER_III/NRC/nrc_requirements_calculator.py/_calculate_activity_energy_requirements": {
+    "arguments": {
+      "body_weight": 612.8101033995985,
+      "housing": "open air barn",
+      "distance": 0.0
+    },
+    "result": 0.0
+  },
+  "HEIFER_III/NRC/nrc_requirements_calculator.py/calculate_requirements": {
+    "arguments": {
+      "body_weight": 612.8101033995985,
+      "mature_body_weight": 740.2553486103346,
+      "day_of_pregnancy": 274,
+      "body_condition_score_5": 3.0,
+      "days_in_milk": null,
+      "average_daily_gain_heifer": 0.0,
+      "animal_type": "HEIFER_III",
+      "parity": 0,
+      "calving_interval": 0,
+      "milk_fat": 4,
+      "milk_true_protein": 3.2,
+      "milk_lactose": 4.85,
+      "milk_production": 0.0,
+      "housing": "open air barn",
+      "distance": 0.0,
+      "previous_temperature": -14.0,
+      "net_energy_diet_concentration": 1.0,
+      "days_born": 691,
+      "TDN_fraction": 0.7,
+      "process_based_phosphorus_requirement": 0.0
+    },
+    "result": {
+      "maintenance_energy": 9.6115637814365,
+      "growth_energy": 0.0,
+      "pregnancy_energy": 3.94551156373583,
+      "lactation_energy": 0.0,
+      "metabolizable_protein": 727.2584491425096,
+      "calcium": 19.67320670102057,
+      "phosphorus": 14.09276858094412,
+      "process_based_phosphorus": 0.0,
+      "dry_matter": 9.518346472256834,
+      "activity_energy": 0.0,
+      "essential_amino_acids": {
+        "histidine": 0.0,
+        "isoleucine": 0.0,
+        "leucine": 0.0,
+        "lysine": 0.0,
+        "methionine": 0.0,
+        "phenylalanine": 0.0,
+        "threonine": 0.0,
+        "thryptophan": 0.0,
+        "valine": 0.0
+      }
+    }
+  },
+  "DRY_COW/NRC/nrc_requirements_calculator.py/_calculate_maintenance_energy_requirements": {
+    "arguments": {
+      "body_weight": 615.6714563222193,
+      "mature_body_weight": 658.4398956564198,
+      "day_of_pregnancy": 227,
+      "body_condition_score_5": 3.0,
+      "previous_temperature": -14.0,
+      "animal_type": "DRY_COW"
+    },
+    "result": [
+      9.412816813488421,
+      39.11811539091602,
+      41.31710345244034
+    ]
+  },
+  "DRY_COW/NRC/nrc_requirements_calculator.py/_calculate_growth_energy_requirements": {
+    "arguments": {
+      "body_weight": 615.6714563222193,
+      "mature_body_weight": 658.4398956564198,
+      "conceptus_weight": 39.11811539091602,
+      "animal_type": "DRY_COW",
+      "parity": 1,
+      "calving_interval": 400,
+      "average_daily_gain_heifer": 0.0
+    },
+    "result": [
+      0.6763002771716976,
+      0.1580255749575409,
+      371.877123660094
+    ]
+  },
+  "DRY_COW/NRC/nrc_requirements_calculator.py/_calculate_pregnancy_energy_requirements": {
+    "arguments": {
+      "day_of_pregnancy": 227,
+      "calf_birth_weight": 41.31710345244034
+    },
+    "result": 2.8821132451202724
+  },
+  "DRY_COW/NRC/nutrition_requirements_calculator.py/_calculate_lactation_energy_requirements": {
+    "arguments": {
+      "animal_type": "DRY_COW",
+      "milk_fat": 4,
+      "milk_true_protein": 3.2,
+      "milk_lactose": 4.85,
+      "milk_production": 0.0
+    },
+    "result": 0.0
+  },
+  "DRY_COW/NRC/nrc_requirements_calculator.py/_calculate_dry_matter_intake": {
+    "arguments": {
+      "animal_type": "DRY_COW",
+      "body_weight": 615.6714563222193,
+      "day_of_pregnancy": 227,
+      "days_in_milk": null,
+      "milk_production": 0.0,
+      "milk_fat": 4,
+      "net_energy_diet_concentration": 1.0,
+      "days_born": 977
+    },
+    "result": 12.127769187431193
+  },
+  "DRY_COW/NRC/nrc_requirements_calculator.py/_calculate_protein_requirement": {
+    "arguments": {
+      "body_weight": 615.6714563222193,
+      "conceptus_weight": 39.11811539091602,
+      "day_of_pregnancy": 227,
+      "animal_type": "DRY_COW",
+      "milk_production": 0.0,
+      "milk_true_protein": 3.2,
+      "calf_birth_weight": 41.31710345244034,
+      "net_energy_growth": 0.6763002771716976,
+      "average_daily_gain": 0.1580255749575409,
+      "equivalent_shrunk_body_weight": 371.877123660094,
+      "dry_matter_intake_estimate": 12.127769187431193,
+      "TDN_conc": 0.7
+    },
+    "result": 721.4143121577273
+  },
+  "DRY_COW/NRC/nrc_requirements_calculator.py/_calculate_calcium_requirement": {
+    "arguments": {
+      "body_weight": 615.6714563222193,
+      "mature_body_weight": 658.4398956564198,
+      "day_of_pregnancy": 227,
+      "animal_type": "DRY_COW",
+      "average_daily_gain": 0.1580255749575409,
+      "milk_production": 0.0
+    },
+    "result": 16.657230829166238
+  },
+  "DRY_COW/NRC/nrc_requirements_calculator.py/_calculate_phosphorus_requirement": {
+    "arguments": {
+      "body_weight": 615.6714563222193,
+      "mature_body_weight": 658.4398956564198,
+      "day_of_pregnancy": 227,
+      "milk_production": 0.0,
+      "animal_type": "DRY_COW",
+      "average_daily_gain": 0.1580255749575409,
+      "dry_matter_intake_estimate": 12.127769187431193
+    },
+    "result": 15.311573725723868
+  },
+  "DRY_COW/NRC/nrc_requirements_calculator.py/_calculate_activity_energy_requirements": {
+    "arguments": {
+      "body_weight": 615.6714563222193,
+      "housing": "open air barn",
+      "distance": 60.00299992500375
+    },
+    "result": 0.016623960456388084
+  },
+  "DRY_COW/NRC/nrc_requirements_calculator.py/calculate_requirements": {
+    "arguments": {
+      "body_weight": 615.6714563222193,
+      "mature_body_weight": 658.4398956564198,
+      "day_of_pregnancy": 227,
+      "body_condition_score_5": 3.0,
+      "days_in_milk": null,
+      "average_daily_gain_heifer": 0.0,
+      "animal_type": "DRY_COW",
+      "parity": 1,
+      "calving_interval": 400,
+      "milk_fat": 4,
+      "milk_true_protein": 3.2,
+      "milk_lactose": 4.85,
+      "milk_production": 0.0,
+      "housing": "open air barn",
+      "distance": 60.00299992500375,
+      "previous_temperature": -14.0,
+      "net_energy_diet_concentration": 1.0,
+      "days_born": 977,
+      "TDN_fraction": 0.7,
+      "process_based_phosphorus_requirement": 0.0
+    },
+    "result": {
+      "maintenance_energy": 9.412816813488421,
+      "growth_energy": 0.6763002771716976,
+      "pregnancy_energy": 2.8821132451202724,
+      "lactation_energy": 0.0,
+      "metabolizable_protein": 721.4143121577273,
+      "calcium": 16.657230829166238,
+      "phosphorus": 15.311573725723868,
+      "process_based_phosphorus": 0.0,
+      "dry_matter": 12.127769187431193,
+      "activity_energy": 0.016623960456388084,
+      "essential_amino_acids": {
+        "histidine": 0.0,
+        "isoleucine": 0.0,
+        "leucine": 0.0,
+        "lysine": 0.0,
+        "methionine": 0.0,
+        "phenylalanine": 0.0,
+        "threonine": 0.0,
+        "thryptophan": 0.0,
+        "valine": 0.0
+      }
+    }
+  },
+  "LAC_COW/NRC/nrc_requirements_calculator.py/_calculate_maintenance_energy_requirements": {
+    "arguments": {
+      "body_weight": 483.68441884859567,
+      "mature_body_weight": 603.9463395504085,
+      "day_of_pregnancy": null,
+      "body_condition_score_5": 3.0,
+      "previous_temperature": -14.0,
+      "animal_type": "LAC_COW"
+    },
+    "result": [
+      8.251094480523635,
+      0.0,
+      0.0
+    ]
+  },
+  "LAC_COW/NRC/nrc_requirements_calculator.py/_calculate_growth_energy_requirements": {
+    "arguments": {
+      "body_weight": 483.68441884859567,
+      "mature_body_weight": 603.9463395504085,
+      "conceptus_weight": 0.0,
+      "animal_type": "LAC_COW",
+      "parity": 2,
+      "calving_interval": 345,
+      "average_daily_gain_heifer": 0.0
+    },
+    "result": [
+      0.5308807115372897,
+      0.1344437068912213,
+      341.090280921531
+    ]
+  },
+  "LAC_COW/NRC/nrc_requirements_calculator.py/_calculate_pregnancy_energy_requirements": {
+    "arguments": {
+      "day_of_pregnancy": null,
+      "calf_birth_weight": 0.0
+    },
+    "result": 0.0
+  },
+  "LAC_COW/NRC/nutrition_requirements_calculator.py/_calculate_lactation_energy_requirements": {
+    "arguments": {
+      "animal_type": "LAC_COW",
+      "milk_fat": 4,
+      "milk_true_protein": 3.2,
+      "milk_lactose": 4.85,
+      "milk_production": 0.0
+    },
+    "result": 0.0
+  },
+  "LAC_COW/NRC/nrc_requirements_calculator.py/_calculate_dry_matter_intake": {
+    "arguments": {
+      "animal_type": "LAC_COW",
+      "body_weight": 483.68441884859567,
+      "day_of_pregnancy": null,
+      "days_in_milk": 6,
+      "milk_production": 0.0,
+      "milk_fat": 4,
+      "net_energy_diet_concentration": 1.0,
+      "days_born": 1078
+    },
+    "result": 5.797785965497586
+  },
+  "LAC_COW/NRC/nrc_requirements_calculator.py/_calculate_protein_requirement": {
+    "arguments": {
+      "body_weight": 483.68441884859567,
+      "conceptus_weight": 0.0,
+      "day_of_pregnancy": null,
+      "animal_type": "LAC_COW",
+      "milk_production": 0.0,
+      "milk_true_protein": 3.2,
+      "calf_birth_weight": 0.0,
+      "net_energy_growth": 0.5308807115372897,
+      "average_daily_gain": 0.1344437068912213,
+      "equivalent_shrunk_body_weight": 341.090280921531,
+      "dry_matter_intake_estimate": 5.797785965497586,
+      "TDN_conc": 0.7
+    },
+    "result": 297.1188632009035
+  },
+  "LAC_COW/NRC/nrc_requirements_calculator.py/_calculate_calcium_requirement": {
+    "arguments": {
+      "body_weight": 483.68441884859567,
+      "mature_body_weight": 603.9463395504085,
+      "day_of_pregnancy": null,
+      "animal_type": "LAC_COW",
+      "average_daily_gain": 0.1344437068912213,
+      "milk_production": 0.0
+    },
+    "result": 16.826733230397487
+  },
+  "LAC_COW/NRC/nrc_requirements_calculator.py/_calculate_phosphorus_requirement": {
+    "arguments": {
+      "body_weight": 483.68441884859567,
+      "mature_body_weight": 603.9463395504085,
+      "day_of_pregnancy": null,
+      "milk_production": 0.0,
+      "animal_type": "LAC_COW",
+      "average_daily_gain": 0.1344437068912213,
+      "dry_matter_intake_estimate": 5.797785965497586
+    },
+    "result": 7.614817877860817
+  },
+  "LAC_COW/NRC/nrc_requirements_calculator.py/_calculate_activity_energy_requirements": {
+    "arguments": {
+      "body_weight": 483.68441884859567,
+      "housing": "open air barn",
+      "distance": 60.00299992500375
+    },
+    "result": 0.013060132266553994
+  },
+  "LAC_COW/NRC/nrc_requirements_calculator.py/calculate_requirements": {
+    "arguments": {
+      "body_weight": 483.68441884859567,
+      "mature_body_weight": 603.9463395504085,
+      "day_of_pregnancy": null,
+      "body_condition_score_5": 3.0,
+      "days_in_milk": 6,
+      "average_daily_gain_heifer": 0.0,
+      "animal_type": "LAC_COW",
+      "parity": 2,
+      "calving_interval": 345,
+      "milk_fat": 4,
+      "milk_true_protein": 3.2,
+      "milk_lactose": 4.85,
+      "milk_production": 0.0,
+      "housing": "open air barn",
+      "distance": 60.00299992500375,
+      "previous_temperature": -14.0,
+      "net_energy_diet_concentration": 1.0,
+      "days_born": 1078,
+      "TDN_fraction": 0.7,
+      "process_based_phosphorus_requirement": 0.0
+    },
+    "result": {
+      "maintenance_energy": 8.251094480523635,
+      "growth_energy": 0.5308807115372897,
+      "pregnancy_energy": 0.0,
+      "lactation_energy": 0.0,
+      "metabolizable_protein": 297.1188632009035,
+      "calcium": 16.826733230397487,
+      "phosphorus": 7.614817877860817,
+      "process_based_phosphorus": 0.0,
+      "dry_matter": 5.797785965497586,
+      "activity_energy": 0.013060132266553994,
+      "essential_amino_acids": {
+        "histidine": 0.0,
+        "isoleucine": 0.0,
+        "leucine": 0.0,
+        "lysine": 0.0,
+        "methionine": 0.0,
+        "phenylalanine": 0.0,
+        "threonine": 0.0,
+        "thryptophan": 0.0,
+        "valine": 0.0
+      }
+    }
+  }
+}

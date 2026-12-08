@@ -1,0 +1,99 @@
+{
+  "methods": {
+    "SLSQP": {
+      "instances": 1,
+      "raw_feasible": 1,
+      "rounded_feasible": 0,
+      "native_evaluated": 1,
+      "native_approved": 0,
+      "converged": 1,
+      "feasible_without_convergence": 0,
+      "statuses": {
+        "0": 1
+      },
+      "median_of_solver_medians": 0.2377058000129182
+    },
+    "trust-constr": {
+      "instances": 1,
+      "raw_feasible": 1,
+      "rounded_feasible": 1,
+      "native_evaluated": 1,
+      "native_approved": 0,
+      "converged": 1,
+      "feasible_without_convergence": 0,
+      "statuses": {
+        "2": 1
+      },
+      "median_of_solver_medians": 0.8046229000028688
+    },
+    "HiGHS-SLP": {
+      "instances": 1,
+      "raw_feasible": 1,
+      "rounded_feasible": 0,
+      "native_evaluated": 1,
+      "native_approved": 0,
+      "converged": 0,
+      "feasible_without_convergence": 1,
+      "statuses": {
+        "limite_iteracoes": 1
+      },
+      "median_of_solver_medians": 0.4802021999785211
+    }
+  },
+  "economic": {
+    "SLSQP__HiGHS-SLP__raw": {
+      "pairs": 1,
+      "left_cheaper": 1,
+      "right_cheaper": 0,
+      "equivalent": 0,
+      "median_right_minus_left": 0.00835171866514789,
+      "excluded": {}
+    },
+    "SLSQP__HiGHS-SLP__rounded": {
+      "pairs": 0,
+      "left_cheaper": 0,
+      "right_cheaper": 0,
+      "equivalent": 0,
+      "median_right_minus_left": null,
+      "excluded": {
+        "both": 1
+      }
+    },
+    "trust-constr__HiGHS-SLP__raw": {
+      "pairs": 1,
+      "left_cheaper": 0,
+      "right_cheaper": 1,
+      "equivalent": 0,
+      "median_right_minus_left": -0.5711030379701107,
+      "excluded": {}
+    },
+    "trust-constr__HiGHS-SLP__rounded": {
+      "pairs": 0,
+      "left_cheaper": 0,
+      "right_cheaper": 0,
+      "equivalent": 0,
+      "median_right_minus_left": null,
+      "excluded": {
+        "HiGHS-SLP": 1
+      }
+    },
+    "SLSQP__trust-constr__raw": {
+      "pairs": 1,
+      "left_cheaper": 1,
+      "right_cheaper": 0,
+      "equivalent": 0,
+      "median_right_minus_left": 0.5794547566352587,
+      "excluded": {}
+    },
+    "SLSQP__trust-constr__rounded": {
+      "pairs": 0,
+      "left_cheaper": 0,
+      "right_cheaper": 0,
+      "equivalent": 0,
+      "median_right_minus_left": null,
+      "excluded": {
+        "SLSQP": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Gerenciamento original de alimentos
+
+O motor organiza a formulação em [SimulationEngine._formulate_ration](../../RUFAS/simulation_engine.py#L725). AvailableFeedsBuilder carrega a tabela NRC ou NASEM, valida os IDs configurados e fornece preços e composição. RationConfig usa limites inferiores e superiores por ingrediente, com possível ajuste da formulação definida pelo usuário.
+
+[Pen.formulate_optimized_ration](../../RUFAS/biophysical/animal/pen.py#L1110) recebe a disponibilidade e a autorização de compra antecipada. Nesta revisão, esses parâmetros ficam fora das restrições de [Pen._attempt_formulation](../../RUFAS/biophysical/animal/pen.py#L1307). O solver recebe ingredientes, limites nutricionais e por ingrediente, vetor inicial e contexto do curral. A disponibilidade efetiva aparece depois, no planejamento de compras do intervalo e no atendimento diário.
+
+[HerdManager.collect_daily_feed_request](../../RUFAS/biophysical/animal/herd_manager.py#L478) agrega as dietas dos currais, ponderadas pela população. [FeedManager.manage_daily_feed_request](../../RUFAS/biophysical/feed_storage/feed_manager.py#L473) confronta pedido, estoque disponível e autorização de compra diária. Compra o déficit permitido, debita primeiro o estoque produzido na fazenda em ordem FIFO e depois o estoque comprado na ordem de armazenamento. Recebimentos, perdas e compras do intervalo são movimentos separados. O estoque projetado serve ao planejamento e a consulta diária soma massas secas em lotes ativos.

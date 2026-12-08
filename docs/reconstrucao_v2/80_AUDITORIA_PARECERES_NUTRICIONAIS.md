@@ -1,0 +1,9 @@
+# Auditoria do parecer nutricional
+
+O diagnóstico reutiliza o suprimento médio agregado a partir dos animais congelados e o parecer oficial do RuFaS. Cada registro detalha o valor observado, a exigência, a equação, o resíduo, a unidade, a comparação com zero, a tolerância e a função de origem. As tolerâncias do avaliador são de comparação exata, separadas das tolerâncias do solver. As avaliações de alerta mantêm seus valores oficiais.
+
+Nos nove candidatos de referência, a gordura observada variou de 3,0513% a 3,6494% da MS frente ao teto de 7%. O método original calcula teto menos teor. O operador da propriedade de aprovação exige que essa margem seja igual a zero. Assim, todos os nove receberam reprovação nesse critério com margem positiva abaixo do teto. A hipótese diagnóstica é interpretar a margem positiva como compatível com um teto. Ela não muda o parecer oficial e não autoriza nenhuma dieta.
+
+Todos os nove também registraram déficit de energia de manutenção, seis registraram déficit de crescimento, seis exibiram desvio de PM e um acumulou déficit de MS. Os currais de lactação passaram na energia total e lactação do replay, porém continuaram abaixo das exigências oficiais de manutenção e crescimento. Nessa amostra, FDN, FDN de forragem, Ca e P não acrescentaram reprovação. Os déficits identificados pertencem ao modelo e contexto congelados. Avaliar adequação real exigiria evidência externa. [Auditoria por critério, curral de lactação](etapa04b/evidencias/caso-freestall-dia0-curral3-2.json).
+
+O replay cruzou o vetor bruto com os animais congelados, o vetor processado com os mesmos animais e o vetor processado com as características médias da formulação. Nos nove pares, o parecer continuou negativo em todas as combinações. Os resíduos mudam entre contextos e vetores, mas, nestes casos, o arredondamento e o contexto médio não explicam a decisão binária. [Comparação de resíduos por contexto](etapa04b/diagnostico-contexto.json).
