@@ -158,7 +158,10 @@ else:
         filtered = filtered[filtered.kind == kind]
         name = st.selectbox("Parâmetro", filtered.parameter.unique())
         selected = filtered[filtered.parameter == name]
-        st.dataframe(selected, hide_index=True)
+        st.caption("O diagnóstico usa o avaliador oficial nas médias do curral e no contexto nutricional de referência. A viabilidade usa as restrições perturbadas. O replay individual e a aprovação operacional são avaliações distintas.")
+        st.dataframe(selected, hide_index=True, column_config={
+            "official": "Diagnóstico nutricional de referência (médias do curral)",
+        })
         viable = selected[selected.raw_feasible]
         if not viable.empty:
             st.line_chart(viable.pivot(index="percent", columns="method", values="raw_cost_usd_animal_day"))

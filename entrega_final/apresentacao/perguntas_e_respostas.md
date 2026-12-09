@@ -1,8 +1,6 @@
 # Perguntas e respostas para a arguição
 
-**Por que a primeira versão apresentou custos menores?** Mudanças de insumos, protocolos e condições de viabilidade impedem uma atribuição causal. A nova comparação exige as mesmas entradas e a mesma validação.
-
-**Havia arquivos ausentes?** A auditoria achou seis caminhos ausentes na importação inicial e quatro ainda ausentes no HEAD anterior comparado à revisão candidata. O achado não mede um efeito causal nos custos. A matriz da Etapa 01B preserva os detalhes. [Relatório 01B](../../docs/reconstrucao_v2/24_RELATORIO_FINAL_ETAPA_01B.md).
+**O que torna uma comparação de custos válida?** Os métodos devem partir do mesmo problema e as candidatas devem passar pelo mesmo critério externo de viabilidade. Para comparar custos operacionais, é preciso conferir também o processamento da dieta e a disponibilidade de estoque.
 
 **Por que o problema é não linear?** Ingestão e composição afetam as densidades de energia e a oferta de proteína. As funções incluem razões, mínimos e mudanças de ramo.
 

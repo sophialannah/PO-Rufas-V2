@@ -106,7 +106,7 @@ def slides():
             assert height < 72, (title, content)
             part.drawOn(pdf, 55, 540-y-height)
 
-        text("PO-RuFaS V2  /  " + ("DEFESA" if number <= 4 else "ARGUIÇÃO"), 37, 15, AMBER)
+        text("PO-RuFaS  /  " + ("DEFESA" if number <= 4 else "ARGUIÇÃO"), 37, 15, AMBER)
         text(title.removeprefix("# "), 80, 39, GREEN)
         text(lead, 157, 25, GREEN)
         for index, point in enumerate(points):

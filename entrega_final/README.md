@@ -1,4 +1,4 @@
-# PO-RuFaS V2 — entrega acadêmica
+# PO-RuFaS — entrega acadêmica
 
 **Sophia Lannah Beatriz Ferreira de Sousa e Anderson Alberto da Costa Silva.** Pesquisa comparativa da formulação de dietas em Pesquisa Operacional. O RuFaS aplica suas dietas nativas. O módulo acadêmico usa HiGHS para resolver LPs em uma estratégia sequencial, com restauração, região de confiança, validação e reparação. A dupla desenvolveu a estratégia e o protocolo observacional. O HiGHS e as equações do simulador são de seus respectivos projetos.
 

@@ -1,4 +1,4 @@
-# PO-RuFaS V2
+# PO-RuFaS
 
 **Pesquisa Operacional · Otimização de dietas em modo observador**
 
@@ -20,7 +20,7 @@ O projeto compara SLSQP, Trust-Constr e programação linear sequencial com HiGH
 | [Análise de sensibilidade](entrega_final/ANALISE_DE_SENSIBILIDADE.md) | Preços, limites, estoque e marginais |
 | [Apresentação em PDF](entrega_final/apresentacao/PO-RuFaS-V2.pdf) · [PPTX](entrega_final/apresentacao/PO-RuFaS-V2.pptx) | Defesa e slides de arguição |
 | [Manual de execução](entrega_final/manual/EXECUCAO.md) · [Guia da demonstração](entrega_final/manual/guia_demonstracao.md) | Instalação, terminal e interface |
-| [Histórico da reconstrução](docs/reconstrucao_v2/00_INDICE.md) · [Evidências experimentais](entrega_final/evidencias/README.md) | Relatórios por etapa, capturas e resultados |
+| [Evidências experimentais](entrega_final/evidencias/README.md) | Protocolos, capturas e resultados |
 
 ## Índice
 
@@ -39,17 +39,11 @@ O projeto compara SLSQP, Trust-Constr e programação linear sequencial com HiGH
 
 ## Contexto, problema e objetivos
 
+A formulação de dietas para bovinos leiteiros combina decisões de custo com requisitos nutricionais e disponibilidade de ingredientes. O PO-RuFaS investiga esse problema com instâncias reais de um simulador de fazendas leiteiras, separando a solução matemática da avaliação nutricional e do atendimento pelo estoque.
+
 **Pergunta de pesquisa.** Sob a mesma função objetivo e as mesmas restrições, como os métodos diferem em custo, viabilidade e tempo? Quais candidatas passam também no arredondamento, na conferência de estoque e no parecer nutricional?
 
 **Objetivo geral.** Avaliar uma estratégia de programação linear sequencial no problema de formulação do RuFaS. Os objetivos específicos foram reproduzir a formulação nativa, comparar os três métodos em instâncias congeladas, verificar o processamento e avaliar as candidatas em um cenário dinâmico com estoque ativo.
-
-A reconstrução partiu da necessidade de tornar rastreáveis os custos e as equações discutidos na primeira apresentação. A auditoria identificou diferenças de conteúdo e caminhos ausentes na importação histórica da V1. A revisão exata dessa importação permaneceu incerta, e a contribuição de cada diferença ao custo anterior ficou sem atribuição causal. [Auditoria da V1](docs/reconstrucao_v2/13_RELATORIO_FINAL_ETAPA_01.md).
-
-| Aspecto | V1 | V2 |
-| --- | --- | --- |
-| Proveniência | Importação histórica com diferenças perante a referência candidata | Commit oficial identificado e integridade verificada |
-| Comparação | Resultados associados a dados e protocolos históricos | Instâncias congeladas, critérios comuns e resíduos rastreáveis |
-| Integração | Evidência histórica com limitações de reprodução | Controle e observador comparados sobre as saídas científicas |
 
 ## Arquitetura e tecnologias
 
@@ -148,6 +142,8 @@ Nesse par de lactação, o HiGHS reparado custou **0,07390654 USD/animal/dia a m
 
 ## Análise de sensibilidade
 
+O campo `official` do CSV registra o diagnóstico com o avaliador oficial nas médias do curral e no contexto nutricional de referência. Viabilidade do cenário perturbado, replay individual e aprovação operacional são avaliações distintas.
+
 A pesquisa executou **250 cenários**, com **750 saídas de solver** e **84 verificações operacionais de estoque**, a partir de dois problemas reais congelados, um NRC e outro NASEM. Preços e limites mudaram um por vez. O estoque foi avaliado em replay separado.
 
 Na instância NASEM, o preço do ingrediente 44 teve o maior efeito observado no custo bruto nos três métodos. O Trust-Constr preservou mais vetores viáveis após arredondamento nas duas instâncias. As verificações dos marginais dizem respeito aos LPs locais no regime testado. [Análise completa](entrega_final/ANALISE_DE_SENSIBILIDADE.md) · [Dados em CSV](entrega_final/evidencias/sensibilidade/comparacao.csv).
@@ -168,14 +164,36 @@ Os totais se referem a execuções distintas. [Relatório acadêmico](entrega_fi
 
 A interface apresenta oito páginas: Visão geral, Modelo matemático, Exemplo didático, Instâncias reais, Evolução do algoritmo, Integração observacional, Comparação e conclusão e Análise de Sensibilidade. A navegação consulta evidências arquivadas. [Guia de demonstração](entrega_final/manual/guia_demonstracao.md).
 
+<details>
+<summary>Ver capturas reais das oito páginas</summary>
+
++![Streamlit: visao-geral](entrega_final/interface/capturas/visao-geral.png)
+
+![Streamlit: modelo-matematico](entrega_final/interface/capturas/modelo-matematico.png)
+
+![Streamlit: exemplo-didatico](entrega_final/interface/capturas/exemplo-didatico.png)
+
+![Streamlit: instancias-reais](entrega_final/interface/capturas/instancias-reais.png)
+
+![Streamlit: evolucao](entrega_final/interface/capturas/evolucao.png)
+
+![Streamlit: integracao-observacional](entrega_final/interface/capturas/integracao-observacional.png)
+
+![Streamlit: sensibilidade](entrega_final/interface/capturas/sensibilidade.png)
+
+![Streamlit: comparacao](entrega_final/interface/capturas/comparacao.png)
+
+</details>
+
 ## Estrutura, instalação e execução
+
 
 | Diretório | Conteúdo |
 | --- | --- |
 | [RUFAS](RUFAS/) e [input](input/) | Simulador e entradas oficiais |
 | [po_rufas_v2](po_rufas_v2/) | SLP, validação acadêmica e observador |
 | [academic_tests](academic_tests/) | Testes acadêmicos |
-| [docs/reconstrucao_v2](docs/reconstrucao_v2/00_INDICE.md) | Histórico e protocolos |
+| [Documentação técnica](docs/reconstrucao_v2/00_INDICE.md) | Protocolos, equações e evidências por etapa |
 | [entrega_final](entrega_final/README.md) | Relatórios, apresentação, interface e evidências |
 
 Com Python 3.12, abra o PowerShell na raiz:
@@ -183,7 +201,7 @@ Com Python 3.12, abra o PowerShell na raiz:
 ~~~powershell
 python -m venv .venv-academica
 $p = '.venv-academica/Scripts/python.exe'
-& $p -m pip install -e . streamlit==1.68.0
+& $p -m pip install -e . -r entrega_final/requirements.txt
 & $p -m streamlit run entrega_final/app.py --server.address 127.0.0.1
 ~~~
 

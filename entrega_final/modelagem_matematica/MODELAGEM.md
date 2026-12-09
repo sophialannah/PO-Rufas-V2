@@ -31,6 +31,8 @@ Um vetor é matematicamente viável pela avaliação externa quando todas as fol
 
 ## Programação linear sequencial da dupla
 
+A reprodução da energia NASEM mantém a expressão oficial `total_starch - 26`. A interpretação dimensional da constante 26 ainda carece de validação científica independente. A comparação com os callbacks verifica a implementação acadêmica. A validação nutricional da equação requer evidência própria.
+
 No ponto xₖ calcula-se Jₖ por diferenças unilaterais h e h/2 dentro da caixa e do ramo de TDN. As linhas afins entram exatamente. As razões são multiplicadas por D positivo e seus numeradores entram afins. Para as outras linhas gⱼ(xₖ+d) ≈ αⱼ+Jⱼd, com αⱼ = gⱼ(xₖ). Define-se d=diag(s)z, onde s parte de max(1,|x₀|) truncado pela amplitude útil da caixa. Os limites de z são a interseção da caixa deslocada com [−Δ,Δ]. Coluna sem derivada confiável fica bloqueada naquela iteração.
 
 Montagem de cada desigualdade do LP: Aⱼ = −Jⱼdiag(s)/qⱼ e bⱼ = αⱼ/qⱼ. qⱼ combina escala física da unidade e, para linhas de razão transformadas, ingestão atual. Em fase de custo, minimizar (diag(s)c)ᵀz. Em restauração, incluir z e uma folga vⱼ ≥ 0 por linha, usar Aⱼz − vⱼ ≤ bⱼ e minimizar Σⱼvⱼ. O piso de segurança de D positivo é rendido como uma linha adicional quando as razões são transformadas. HiGHS dual simplex resolve apenas esses LPs.

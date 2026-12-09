@@ -48,3 +48,15 @@ git push -u origin HEAD:refs/heads/main
 ```
 
 Confira a identidade do destino e a lista de arquivos antes do commit. Exclua credenciais e qualquer saída local acidental. A regra oficial de ignore cobre .venv*, caches e artefatos comuns. Preserve os arquivos de licenças, os documentos históricos e as evidências de reprodução. A publicação usa o histórico existente e não requer force push.
+## Publica??o acad?mica
+
+O remoto academic aponta para o reposit?rio da dupla. O remoto origin aponta para o upstream oficial. Consulte a lista de arquivos antes de preparar o commit.
+
+```powershell
+git remote get-url --push academic
+git status --short
+git add -- .gitignore README.md entrega_final
+git diff --cached --stat
+git commit -m "docs: aplica corre??es finais da auditoria acad?mica"
+git push academic HEAD:main
+```

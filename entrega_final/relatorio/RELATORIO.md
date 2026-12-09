@@ -1,4 +1,4 @@
-# PO-RuFaS V2
+# PO-RuFaS
 
 ## Resumo
 
@@ -6,7 +6,7 @@ Sophia Lannah Beatriz Ferreira de Sousa e Anderson Alberto da Costa Silva. Traba
 
 ## 1. Introdução
 
-A reconstrução partiu do simulador oficial integral para tornar verificáveis os resultados e as fórmulas discutidos na primeira apresentação. As versões anteriores da pesquisa levantaram hipóteses sobre entradas ausentes, limites e protocolos. As diferenças entre execuções não identificam isoladamente o efeito de qualquer arquivo.
+A formulação de dietas para bovinos leiteiros combina a minimização do custo dos ingredientes com restrições de consumo e oferta de nutrientes. Este estudo usa instâncias do simulador RuFaS para comparar métodos de resolução, verificar a viabilidade após o arredondamento e avaliar a disponibilidade dos alimentos no contexto de uma simulação.
 
 ## 2. Problema de pesquisa
 
@@ -64,6 +64,10 @@ O wrapper captura o problema em torno da chamada nativa e devolve seu resultado 
 ![Tornado NASEM, SLSQP](../evidencias/sensibilidade/tornado-nasem-freestall-lactacao-SLSQP.png)
 
 ## 13. Discussão
+
+Os métodos compartilham problema matemático e critérios externos. Cada método mantém condições de parada e orçamento próprios. O protocolo dinâmico compara SLSQP nativo e HiGHS em replay, com tempos de alcance local. Para interpretar os custos, consulte também viabilidade, convergência e tempos no CSV dinâmico.
+
+O ramo NASEM preserva a expressão original total_starch - 26. A interpretação dimensional da constante carece de validação científica independente das verificações da implementação acadêmica.
 
 Viabilidade das equações, convergência, atendimento do pedido e parecer nutricional respondem a perguntas diferentes. Em NASEM a oferta líquida agregada é calculada e os campos específicos de manutenção e crescimento permanecem zerados. O avaliador usa esses campos nas subtrações. Gordura abaixo do teto pode reprovar porque a margem é comparada à igualdade. Essas divergências são verificáveis e pedem revisão especializada antes de uma decisão zootécnica.
 

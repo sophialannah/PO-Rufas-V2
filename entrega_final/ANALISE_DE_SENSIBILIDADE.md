@@ -10,6 +10,8 @@ Para estoque, variou-se em −50%, −25%, +25% e +50% a massa inicial e de lote
 
 ## Resultados
 
+O campo histórico `official` registra o diagnóstico com o avaliador oficial nas médias do curral e no contexto nutricional de referência. A viabilidade matemática usa o cenário perturbado. O replay individual usa os estados observados dos animais. A aprovação operacional exige viabilidade, estoque e parecer positivo.
+
 | Instância | Método | Brutas viáveis | Arredondadas viáveis | Convergências |
 | --- | --- | ---: | ---: | ---: |
 | NRC, 107 cenários | SLSQP | 107 | 13 | 107 |
