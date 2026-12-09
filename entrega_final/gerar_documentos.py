@@ -18,6 +18,8 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.platypus import Image, Paragraph, SimpleDocTemplate, Table, TableStyle
 
+from entrega_final.verificar_texto import check
+
 ROOT = Path(__file__).resolve().parent
 GREEN = "173C34"
 TEXT = "243D35"
@@ -25,6 +27,11 @@ AMBER = "9A5626"
 
 
 def paragraph(text, size=10, color=TEXT):
+    check("Texto para exportação", text)
+    glyphs = pdfmetrics.getFont("Academico").face.charToGlyph
+    missing = sorted({char for char in text if not char.isspace() and not glyphs.get(ord(char))})
+    if missing:
+        raise ValueError(f"A fonte de exportação não contém os glifos: {missing}")
     style = ParagraphStyle("Academico", fontName="Academico", fontSize=size, leading=size*1.27,
                            spaceAfter=8, textColor=colors.HexColor("#" + color))
     return Paragraph(escape(text), style)
@@ -74,7 +81,7 @@ def report():
                 story.append(paragraph(line))
     document.save(source.with_suffix(".docx"))
     SimpleDocTemplate(str(source.with_suffix(".pdf")), pagesize=A4, leftMargin=60, rightMargin=60,
-                      topMargin=45, bottomMargin=45, title="PO-RuFaS V2 — Relatório acadêmico").build(story)
+                      topMargin=45, bottomMargin=45, title="PO-RuFaS — Relatório acadêmico").build(story)
 
 
 def slides():
